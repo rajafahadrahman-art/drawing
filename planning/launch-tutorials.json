@@ -306,5 +306,75 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 44
+  },
+  {
+    "focus": "monkey drawing",
+    "slug": "monkey-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 45
+  },
+  {
+    "focus": "basketball drawing",
+    "slug": "basketball-drawing",
+    "category": "sports-drawings",
+    "difficulty": "beginner",
+    "priority": 46
+  },
+  {
+    "focus": "jellyfish drawing",
+    "slug": "jellyfish-drawing",
+    "category": "sea-animal-drawings",
+    "difficulty": "beginner",
+    "priority": 47
+  },
+  {
+    "focus": "wolf drawing",
+    "slug": "wolf-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 48
+  },
+  {
+    "focus": "elephant drawing",
+    "slug": "elephant-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 49
+  },
+  {
+    "focus": "tiger drawing",
+    "slug": "tiger-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 50
+  },
+  {
+    "focus": "penguin drawing",
+    "slug": "penguin-drawing",
+    "category": "bird-drawings",
+    "difficulty": "beginner",
+    "priority": 51
+  },
+  {
+    "focus": "spider drawing",
+    "slug": "spider-drawing",
+    "category": "insect-drawings",
+    "difficulty": "beginner",
+    "priority": 52
+  },
+  {
+    "focus": "lily drawing",
+    "slug": "lily-drawing",
+    "category": "flower-drawings",
+    "difficulty": "beginner",
+    "priority": 53
+  },
+  {
+    "focus": "cherry blossom drawing",
+    "slug": "cherry-blossom-drawing",
+    "category": "flower-drawings",
+    "difficulty": "beginner",
+    "priority": 54
   }
 ]

@@ -8,6 +8,10 @@
 export const C = {
   dark: '#2b2620',
   gray: '#c8bfa9',
+  // Clarity-pass grey: paler than `gray`, used ONLY for the previous layers of
+  // modules that opt in with `clarity: true` (see buildCards). Unflagged modules
+  // keep `gray` and full opacity, so existing tutorials' cards never change.
+  clarityGray: '#d6cdb4',
   guide: '#ddd2bd',
   ink: '#22302a',
   green: '#0e6b45',
@@ -49,7 +53,12 @@ export function buildCards(mod) {
     } else if (isClean || cleaned) {
       art = mod.layers.slice(0, k).map((l) => l(C.dark)).join('');
     } else {
-      const prev = mod.layers.slice(0, k - 1).map((l) => l(C.gray)).join('');
+      // Clarity pass (opt-in per module via `clarity: true`): previous layers
+      // render in the paler clarityGray inside a 45%-opacity group so the new
+      // step is the only dark thing on the card. Unflagged modules render
+      // exactly as before.
+      const prevRaw = mod.layers.slice(0, k - 1).map((l) => l(mod.clarity ? C.clarityGray : C.gray)).join('');
+      const prev = mod.clarity && prevRaw ? `<g opacity="0.45">${prevRaw}</g>` : prevRaw;
       const cur = mod.layers[k - 1] ? mod.layers[k - 1](C.dark) : '';
       const g = mod.guides === null ? '' : (mod.guides || guides());
       art = g + prev + cur;

@@ -39,9 +39,28 @@ function flowerColorArt() {
 
 // Featured (1200x800) + OG (1200x630) images from the tutorial's own final artwork,
 // replacing the shared category-template art from generate-images.mjs.
-async function writeFeatured(slug, colorArt, outDir) {
+async function writeFeatured(slug, colorArt, outDir, mod) {
   const m = meta[slug];
   if (!m || !colorArt) return;
+  // Clarity-pass modules (`clarity: true`) keep the featured/OG card text from
+  // the checked workspace renders (subject + step-count badge/label), so the
+  // built images match those renders byte-for-byte. All other tutorials keep
+  // the meta-derived text below.
+  if (mod?.clarity) {
+    const n = mod.captions.length;
+    const common = {
+      subject: mod.subject,
+      badge: `${n} easy steps · Step-by-step`,
+      label: `${n} steps · Free printable worksheet`,
+      art: colorArt,
+    };
+    await sharp(Buffer.from(featuredCard({ ...common })))
+      .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}.webp`));
+    await sharp(Buffer.from(featuredCard({ ...common, og: true })))
+      .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-og.webp`));
+    written += 2;
+    return;
+  }
   const common = { subject: shortSubject(m.focus), label: m.focus, art: colorArt };
   await sharp(Buffer.from(featuredCard({ ...common, badge: `${m.difficulty} step-by-step` })))
     .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}.webp`));
@@ -51,18 +70,21 @@ async function writeFeatured(slug, colorArt, outDir) {
 }
 
 const slugs = [
-  'bee-drawing', 'bird-drawing', 'bunny-drawing', 'butterfly-drawing',
-  'car-drawing', 'cat-drawing', 'christmas-tree-drawing', 'cloud-drawing',
+  'basketball-drawing', 'bee-drawing', 'bird-drawing', 'bunny-drawing',
+  'butterfly-drawing', 'car-drawing', 'cat-drawing',
+  'cherry-blossom-drawing', 'christmas-tree-drawing', 'cloud-drawing',
   'deer-drawing', 'dog-drawing', 'dolphin-drawing', 'dragon-drawing',
-  'eye-drawing', 'fire-drawing', 'fish-drawing', 'flower-drawing',
-  'fox-drawing', 'frog-drawing', 'heart-drawing', 'hello-kitty-drawing',
-  'hibiscus-flower-drawing', 'horse-drawing', 'lion-drawing',
-  'mountain-drawing', 'owl-drawing', 'plane-drawing', 'pumpkin-drawing',
-  'rose-drawing', 'shark-drawing', 'skull-drawing', 'snake-drawing',
-  'snowman-drawing', 'soccer-ball-drawing', 'star-drawing', 'sun-drawing',
-  'sunflower-drawing', 'sunset-drawing', 'train-drawing', 'tree-drawing',
+  'elephant-drawing', 'eye-drawing', 'fire-drawing', 'fish-drawing',
+  'flower-drawing', 'fox-drawing', 'frog-drawing', 'heart-drawing',
+  'hello-kitty-drawing', 'hibiscus-flower-drawing', 'horse-drawing',
+  'jellyfish-drawing', 'lily-drawing', 'lion-drawing', 'monkey-drawing',
+  'mountain-drawing', 'owl-drawing', 'penguin-drawing', 'plane-drawing',
+  'pumpkin-drawing', 'rose-drawing', 'shark-drawing', 'skull-drawing',
+  'snake-drawing', 'snowman-drawing', 'soccer-ball-drawing',
+  'spider-drawing', 'star-drawing', 'sun-drawing', 'sunflower-drawing',
+  'sunset-drawing', 'tiger-drawing', 'train-drawing', 'tree-drawing',
   'tulip-drawing', 'turkey-drawing', 'turtle-drawing', 'unicorn-drawing',
-  'volleyball-drawing',
+  'volleyball-drawing', 'wolf-drawing',
 ];
 
 let written = 0;
@@ -90,6 +112,6 @@ for (const slug of slugs) {
     await sharp(Buffer.from(cards[i])).webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-step-${i + 1}.webp`));
     written++;
   }
-  await writeFeatured(slug, mod.colorArt, outDir);
+  await writeFeatured(slug, mod.colorArt, outDir, mod);
 }
 console.log(`step-art: wrote ${written} progressive step + featured images`);
