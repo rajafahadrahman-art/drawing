@@ -30,11 +30,11 @@ const THIN_3 = `M482 410 C492 484 468 554 482 634 C490 682 476 710 484 742`;
 const THIN_4 = `M564 406 C576 478 550 548 566 626 C576 676 560 706 568 738`;
 
 // Spots on the bell
-const SPOTS = `<circle cx="362" cy="282" r="13"/><circle cx="450" cy="252" r="10"/><circle cx="538" cy="282" r="13"/><circle cx="330" cy="338" r="9"/><circle cx="570" cy="338" r="9"/>`;
+const SPOTS = `<circle cx="362" cy="282" r="16"/><circle cx="450" cy="252" r="13"/><circle cx="538" cy="282" r="16"/><circle cx="330" cy="338" r="11"/><circle cx="570" cy="338" r="11"/>`;
 
 // Face
-const EYE_L = `<circle cx="408" cy="336" r="11"/>`;
-const EYE_R = `<circle cx="492" cy="336" r="11"/>`;
+const EYE_L = `<circle cx="408" cy="336" r="14"/>`;
+const EYE_R = `<circle cx="492" cy="336" r="14"/>`;
 const SMILE = `M428 366 Q450 384 472 366`;
 
 // Bubbles around
@@ -45,11 +45,11 @@ const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-lineca
 // Step 2 — bell frill: the scalloped bottom edge line
 const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="${WAVY}"/></g>`;
 // Step 3 — long tentacles: thick outer tentacles + thin tentacles together
-const L3 = (s) => `<g fill="none" stroke="${s}" stroke-linecap="round"><g stroke-width="5"><path d="${TENT_1}"/><path d="${TENT_2}"/><path d="${TENT_3}"/><path d="${TENT_4}"/></g><g stroke-width="3.5"><path d="${THIN_1}"/><path d="${THIN_2}"/><path d="${THIN_3}"/><path d="${THIN_4}"/></g></g>`;
+const L3 = (s) => `<g fill="none" stroke="${s}" stroke-linecap="round"><g stroke-width="7"><path d="${TENT_1}"/><path d="${TENT_2}"/><path d="${TENT_3}"/><path d="${TENT_4}"/></g><g stroke-width="5"><path d="${THIN_1}"/><path d="${THIN_2}"/><path d="${THIN_3}"/><path d="${THIN_4}"/></g></g>`;
 // Step 4 — wavy oral arms: frilly centre ribbons
-const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round"><path d="${ORAL_L}"/><path d="${ORAL_C}"/><path d="${ORAL_R}"/><path d="${ORAL_FRILLS}" stroke-width="3.5"/></g>`;
+const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="6" stroke-linecap="round"><path d="${ORAL_L}"/><path d="${ORAL_C}"/><path d="${ORAL_R}"/><path d="${ORAL_FRILLS}" stroke-width="3.5"/></g>`;
 // Step 5 — cute face: eyes + smile (cheek blush is colour-only, in colorArt)
-const L5 = (s) => `<g stroke="${s}" stroke-width="4" stroke-linecap="round"><g fill="${s}" stroke="none">${EYE_L}${EYE_R}</g><circle cx="412" cy="331" r="3.5" fill="#fff9ee" stroke="none"/><circle cx="496" cy="331" r="3.5" fill="#fff9ee" stroke="none"/><path d="${SMILE}" fill="none"/></g>`;
+const L5 = (s) => `<g stroke="${s}" stroke-width="5" stroke-linecap="round"><g fill="${s}" stroke="none">${EYE_L}${EYE_R}</g><circle cx="413" cy="330" r="4.5" fill="#fff9ee" stroke="none"/><circle cx="497" cy="330" r="4.5" fill="#fff9ee" stroke="none"/><path d="${SMILE}" fill="none"/></g>`;
 // Step 6 — spots on the bell + bubbles around it
 const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="4">${SPOTS}${BUBBLES}</g>`;
 // Step 7 — clean the guide lines (empty layer; kit renders all previous layers dark, no guides)
@@ -58,25 +58,27 @@ const L7 = (s) => ``;
 const L8 = (s) => ``;
 
 const colorArt = `<g stroke-linejoin="round" stroke-linecap="round">
-<g fill="none" stroke="#c99ae0" stroke-width="5"><path d="${TENT_1}"/><path d="${TENT_2}"/><path d="${TENT_3}"/><path d="${TENT_4}"/></g>
-<g fill="none" stroke="#d9b3ec" stroke-width="3.5"><path d="${THIN_1}"/><path d="${THIN_2}"/><path d="${THIN_3}"/><path d="${THIN_4}"/></g>
-<g fill="none" stroke="#e58bb8" stroke-width="5"><path d="${ORAL_L}"/><path d="${ORAL_C}"/><path d="${ORAL_R}"/></g>
+<g fill="none" stroke="#c99ae0" stroke-width="7"><path d="${TENT_1}"/><path d="${TENT_2}"/><path d="${TENT_3}"/><path d="${TENT_4}"/></g>
+<g fill="none" stroke="#d9b3ec" stroke-width="5"><path d="${THIN_1}"/><path d="${THIN_2}"/><path d="${THIN_3}"/><path d="${THIN_4}"/></g>
+<g fill="none" stroke="#e58bb8" stroke-width="6"><path d="${ORAL_L}"/><path d="${ORAL_C}"/><path d="${ORAL_R}"/></g>
 <g fill="none" stroke="#e58bb8" stroke-width="3.5"><path d="${ORAL_FRILLS}"/></g>
 <path d="${BELL_FILL}" fill="#e6aee0" stroke="#2b2620" stroke-width="5.5"/>
 <g fill="#f7d9f2" stroke="none">${SPOTS}</g>
 <g fill="#cfeef7" stroke="#2b2620" stroke-width="3.5">${BUBBLES}</g>
-<circle cx="408" cy="336" r="11" fill="#2b2620"/>
-<circle cx="492" cy="336" r="11" fill="#2b2620"/>
-<circle cx="412" cy="331" r="3.5" fill="#ffffff"/>
-<circle cx="496" cy="331" r="3.5" fill="#ffffff"/>
-<path d="${SMILE}" fill="none" stroke="#2b2620" stroke-width="4"/>
+<circle cx="408" cy="336" r="14" fill="#2b2620"/>
+<circle cx="492" cy="336" r="14" fill="#2b2620"/>
+<circle cx="413" cy="330" r="4.5" fill="#ffffff"/>
+<circle cx="497" cy="330" r="4.5" fill="#ffffff"/>
+<path d="${SMILE}" fill="none" stroke="#2b2620" stroke-width="5"/>
 <ellipse cx="378" cy="362" rx="14" ry="8" fill="#f28bb4" opacity="0.75"/>
 <ellipse cx="522" cy="362" rx="14" ry="8" fill="#f28bb4" opacity="0.75"/>
 </g>`;
 
 export default {
+  clarity: true,
   slug: 'jellyfish-drawing',
   subject: 'Jellyfish Drawing',
+  guides: null,
   captions: [
     'Draw the bell dome.',
     'Add the bell frill.',

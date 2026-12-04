@@ -27,40 +27,42 @@ const LEG_BR = `M490 510 L580 530 L645 585`;
 const LEG_B2R = `M505 600 L560 625 L595 690`;
 // Details
 const SPOTS = `<ellipse cx="412" cy="540" rx="15" ry="11"/><ellipse cx="488" cy="540" rx="15" ry="11"/><ellipse cx="450" cy="585" rx="17" ry="13"/><ellipse cx="418" cy="622" rx="13" ry="10"/><ellipse cx="482" cy="622" rx="13" ry="10"/>`;
-const FANGS = `M434 482 L441 504 L449 484 M466 482 L459 504 L451 484`;
+const FANGS = `M428 480 L439 518 L449 482 M472 480 L461 518 L451 482`;
 
 // ---- Layers, mapped exactly to the written steps ----
 // L1: web radial strands/spokes + the hanging strand the spider sits on.
 const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="3" stroke-linecap="round"><path d="${SPOKES}"/><path d="${STRAND}"/></g>`;
-// L2: spiral web rings.
-const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="3" stroke-linecap="round">${RINGS.map((r) => `<path d="${r}"/>`).join('')}</g>`;
+// L2: spiral web rings (outer ring slightly thicker so it survives at small size).
+const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="3" stroke-linecap="round">${RINGS.slice(0, 3).map((r) => `<path d="${r}"/>`).join('')}</g><g fill="none" stroke="${s}" stroke-width="4" stroke-linecap="round"><path d="${RING4}"/></g>`;
 // L3: round abdomen.
-const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5">${ABDOMEN}</g>`;
+const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="6">${ABDOMEN}</g>`;
 // L4: head / cephalothorax section.
-const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round">${HEAD}</g>`;
+const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="6" stroke-linecap="round">${HEAD}</g>`;
 // L5: all eight legs (front + back pairs together, as written).
-const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="${LEG_FL}"/><path d="${LEG_F2L}"/><path d="${LEG_FR}"/><path d="${LEG_F2R}"/><path d="${LEG_BL}"/><path d="${LEG_B2L}"/><path d="${LEG_BR}"/><path d="${LEG_B2R}"/></g>`;
-// L6: eyes + fangs. (Abdomen spots have no written step — they appear only in colorArt.)
-const L6 = (s) => `<g stroke="${s}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="${FANGS}" fill="none"/><circle cx="432" cy="448" r="7" fill="${s}" stroke="none"/><circle cx="468" cy="448" r="7" fill="${s}" stroke="none"/></g>`;
+const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="${LEG_FL}"/><path d="${LEG_F2L}"/><path d="${LEG_FR}"/><path d="${LEG_F2R}"/><path d="${LEG_BL}"/><path d="${LEG_B2L}"/><path d="${LEG_BR}"/><path d="${LEG_B2R}"/></g>`;
+// L6: eyes + fangs — eyes enlarged ~2x and fangs ~1.5x longer/wider so the step reads instantly.
+// (Abdomen spots have no written step — they appear only in colorArt.)
+const L6 = (s) => `<g stroke="${s}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="${FANGS}" fill="none"/><circle cx="432" cy="448" r="14" fill="${s}" stroke="none"/><circle cx="468" cy="448" r="14" fill="${s}" stroke="none"/></g>`;
 // Step 7 (clean) is an empty layer: with guides:null the kit renders all previous layers dark.
 const L7 = (s) => ``;
 
 // ---- Final artwork (step 8, full colour) ----
 // Web in grey, spider dark brown with tan spots, outlines #2b2620.
 const colorArt = `<g stroke-linecap="round" stroke-linejoin="round">
-<g fill="none" stroke="#8a8378" stroke-width="3"><path d="${SPOKES}"/>${RINGS.map((r) => `<path d="${r}"/>`).join('')}<path d="${STRAND}"/></g>
-<g fill="none" stroke="#3a2a1e" stroke-width="4.5"><path d="${LEG_FL}"/><path d="${LEG_F2L}"/><path d="${LEG_FR}"/><path d="${LEG_F2R}"/><path d="${LEG_BL}"/><path d="${LEG_B2L}"/><path d="${LEG_BR}"/><path d="${LEG_B2R}"/></g>
-<ellipse cx="450" cy="565" rx="78" ry="85" fill="#4a3220" stroke="#2b2620" stroke-width="5"/>
-<ellipse cx="450" cy="455" rx="48" ry="42" fill="#5a4030" stroke="#2b2620" stroke-width="5"/>
+<g fill="none" stroke="#8a8378" stroke-width="3"><path d="${SPOKES}"/>${RINGS.slice(0, 3).map((r) => `<path d="${r}"/>`).join('')}<path d="${STRAND}"/></g><g fill="none" stroke="#8a8378" stroke-width="4"><path d="${RING4}"/></g>
+<g fill="none" stroke="#3a2a1e" stroke-width="5.5"><path d="${LEG_FL}"/><path d="${LEG_F2L}"/><path d="${LEG_FR}"/><path d="${LEG_F2R}"/><path d="${LEG_BL}"/><path d="${LEG_B2L}"/><path d="${LEG_BR}"/><path d="${LEG_B2R}"/></g>
+<ellipse cx="450" cy="565" rx="78" ry="85" fill="#4a3220" stroke="#2b2620" stroke-width="6"/>
+<ellipse cx="450" cy="455" rx="48" ry="42" fill="#5a4030" stroke="#2b2620" stroke-width="6"/>
 <g fill="#d9b380" stroke="none">${SPOTS}</g>
-<g fill="#e8dcc3" stroke="#2b2620" stroke-width="3"><path d="M434 482 L441 504 L449 484 Z"/><path d="M466 482 L459 504 L451 484 Z"/></g>
-<circle cx="432" cy="448" r="7.5" fill="#ffd98a" stroke="#2b2620" stroke-width="2.5"/>
-<circle cx="468" cy="448" r="7.5" fill="#ffd98a" stroke="#2b2620" stroke-width="2.5"/>
-<circle cx="434" cy="446" r="2.4" fill="#ffffff" stroke="none"/>
-<circle cx="470" cy="446" r="2.4" fill="#ffffff" stroke="none"/>
+<g fill="#e8dcc3" stroke="#2b2620" stroke-width="3.5"><path d="M428 480 L439 518 L449 482 Z"/><path d="M472 480 L461 518 L451 482 Z"/></g>
+<circle cx="432" cy="448" r="14" fill="#ffd98a" stroke="#2b2620" stroke-width="3"/>
+<circle cx="468" cy="448" r="14" fill="#ffd98a" stroke="#2b2620" stroke-width="3"/>
+<circle cx="436" cy="444" r="4.5" fill="#ffffff" stroke="none"/>
+<circle cx="472" cy="444" r="4.5" fill="#ffffff" stroke="none"/>
 </g>`;
 
 export default {
+  clarity: true,
   slug: 'spider-drawing',
   subject: 'Spider Drawing',
   captions: [

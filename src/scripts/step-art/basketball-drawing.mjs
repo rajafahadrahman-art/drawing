@@ -54,14 +54,16 @@ const COURT_ARC = `M258 758 Q450 686 642 758`;
 
 // ---- Final layers, one per written step ----
 const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5">${BALL}</g>`;
-const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round"><path d="${SEAMS_CURVED}"/></g>`;
-const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round"><path d="${SEAM_STRAIGHT}"/></g>`;
-const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round"><path d="${BACKBOARD}"/><path d="${BACKBOARD_INNER}" stroke-width="4.5"/><path d="${MOUNT}"/>${RIM}<g fill="${s}" stroke="none">${BACKBOARD_BOLTS}</g></g>`;
+const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="6" stroke-linecap="round"><path d="${SEAMS_CURVED}"/></g>`;
+const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="6" stroke-linecap="round"><path d="${SEAM_STRAIGHT}"/></g>`;
+const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="6" stroke-linejoin="round"><path d="${BACKBOARD}"/><path d="${BACKBOARD_INNER}" stroke-width="5"/><path d="${MOUNT}"/>${RIM}<g fill="${s}" stroke="none">${BACKBOARD_BOLTS}</g></g>`;
 const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linecap="round"><path d="${NET_ALL}"/>${NET_RING}</g>`;
 const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linecap="round"><path d="${COURT_LINE}"/><path d="${COURT_ARC}"/></g>`;
 const L7 = (s) => ``; // clean step — no new art, guides drop and all layers go dark
 
-const guides = `<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11" fill="none"><circle cx="450" cy="615" r="138"/><circle cx="450" cy="615" r="69"/><path d="M292 615 H608 M450 460 V760 M275 293 H625"/></g>`;
+// guides: null — CLARITY PASS 2026-12-04: the custom dashed construction guides
+// were removed entirely; they cluttered this set (a stray dashed line floated
+// above the ball in the early steps) and no written step needs them.
 
 // ---- FINAL COLOUR ARTWORK ----
 // Order: court behind, backboard, mount, rim, net, then ball in front
@@ -69,18 +71,19 @@ const guides = `<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11" f
 const colorArt = `<g stroke-linejoin="round" stroke-linecap="round">
 <path d="${COURT_LINE}" fill="none" stroke="#b08968" stroke-width="5"/>
 <path d="${COURT_ARC}" fill="none" stroke="#b08968" stroke-width="4.5"/>
-<path d="${BACKBOARD}" fill="#ffffff" stroke="#2b2620" stroke-width="5.5"/>
-<path d="${BACKBOARD_INNER}" fill="none" stroke="#e64a0e" stroke-width="5"/>
+<path d="${BACKBOARD}" fill="#ffffff" stroke="#2b2620" stroke-width="6"/>
+<path d="${BACKBOARD_INNER}" fill="none" stroke="#e64a0e" stroke-width="5.5"/>
 <g fill="#2b2620">${BACKBOARD_BOLTS}</g>
-<path d="${MOUNT}" fill="#2b2620" stroke="#2b2620" stroke-width="4"/>
-<g fill="none"><path d="${NET_ALL}" stroke="#2b2620" stroke-width="7"/><path d="${NET_ALL}" stroke="#ffffff" stroke-width="3.5"/>${NET_RING.replace('/>', ' stroke="#2b2620" stroke-width="5"/>')}</g>
+<path d="${MOUNT}" fill="#2b2620" stroke="#2b2620" stroke-width="4.5"/>
+<g fill="none"><path d="${NET_ALL}" stroke="#2b2620" stroke-width="8"/><path d="${NET_ALL}" stroke="#ffffff" stroke-width="4.5"/>${NET_RING.replace('/>', ' stroke="#2b2620" stroke-width="5"/>')}</g>
 <ellipse cx="450" cy="390" rx="102" ry="20" fill="#f6e8d8" stroke="#d93a0e" stroke-width="7"/>
 <circle cx="450" cy="615" r="138" fill="#f07d18" stroke="#2b2620" stroke-width="5.5"/>
 <clipPath id="bbclip"><circle cx="450" cy="615" r="138"/></clipPath>
-<g clip-path="url(#bbclip)"><path d="${SEAMS}" fill="none" stroke="#2b2620" stroke-width="5"/><g fill="#c85a0d">${PEBBLE_CIRCLES}</g><ellipse cx="382" cy="528" rx="42" ry="24" fill="#ffffff" opacity="0.28" transform="rotate(-32 382 528)"/></g>
+<g clip-path="url(#bbclip)"><path d="${SEAMS}" fill="none" stroke="#2b2620" stroke-width="6"/><g fill="#c85a0d">${PEBBLE_CIRCLES}</g><ellipse cx="382" cy="528" rx="42" ry="24" fill="#ffffff" opacity="0.28" transform="rotate(-32 382 528)"/></g>
 </g>`;
 
 export default {
+  clarity: true,
   slug: 'basketball-drawing',
   subject: 'Basketball Drawing',
   captions: [
@@ -93,7 +96,7 @@ export default {
     'Clean the guide lines.',
     'Colour the basketball and finish.',
   ],
-  guides,
+  guides: null,
   layers: [L1, L2, L3, L4, L5, L6, L7],
   colorArt,
 };

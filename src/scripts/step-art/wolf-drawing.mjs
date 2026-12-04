@@ -22,9 +22,10 @@ const EAR_R = `M528 260 L518 168 Q516 158 508 164 L456 240 L462 264 Q495 250 528
 const EAR_IN_L = `M390 232 L392 192 L416 224 Q402 230 390 232 Z`;
 const EAR_IN_R = `M510 232 L508 192 L484 224 Q498 230 510 232 Z`;
 // Long muzzle: narrows down the centre of the face, well past the cheek line.
-const MUZZLE = `M396 424 Q450 414 504 424 L494 518 Q450 548 406 518 Z`;
-// Dark nose at the tip of the muzzle.
-const NOSE = `M421 516 Q450 504 479 516 Q477 542 450 550 Q423 542 421 516 Z`;
+// CLARITY PASS: widened ~20% around centre x=450 so 'add the muzzle' reads instantly.
+const MUZZLE = `M385 424 Q450 414 515 424 L503 518 Q450 548 397 518 Z`;
+// Dark nose at the tip of the muzzle. CLARITY PASS: enlarged ~25% around (450,527).
+const NOSE = `M414 513 Q450 498 486 513 Q484 546 450 556 Q416 546 414 513 Z`;
 // Thick jagged fur ruff: spiky zigzag collar behind/around the head and neck.
 function spiky(cx, cy, rxO, ryO, rxI, ryI, n, phase = -Math.PI / 2) {
   const pts = [];
@@ -39,14 +40,14 @@ function spiky(cx, cy, rxO, ryO, rxI, ryI, n, phase = -Math.PI / 2) {
 const RUFF = spiky(450, 462, 222, 208, 168, 156, 14);
 // Chest and shoulders at the base.
 const CHEST = `M450 548 C536 548 596 596 628 664 L656 750 L244 750 L272 664 C304 596 364 548 450 548 Z`;
-// Eyes (almond, angled — fierce wolf gaze).
-const EYE_L = `M360 366 Q391 342 420 364 Q391 382 360 366 Z`;
-const EYE_R = `M480 364 Q509 342 540 366 Q509 382 480 364 Z`;
+// Eyes (almond, angled — fierce wolf gaze). CLARITY PASS: enlarged ~25% around each eye centre.
+const EYE_L = `M353 367 Q391 337 428 364 Q391 387 353 367 Z`;
+const EYE_R = `M473 364 Q509 337 548 367 Q509 387 473 364 Z`;
 
 // Uniform placement transform (see header note) — applied to every layer, the guides and colorArt.
 const T = (inner) => `<g transform="translate(36 62) scale(0.92)">${inner}</g>`;
 
-const guides = T(`<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11" fill="none"><circle cx="450" cy="400" r="118"/><circle cx="450" cy="470" r="215"/><path d="M205 470 H695 M450 225 V715"/></g>`);
+const guides = null; // CLARITY PASS: dashed construction guides removed entirely — they dominated the early steps.
 
 // ---- Layers, mapped exactly to the written steps ----
 
@@ -54,20 +55,20 @@ const guides = T(`<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11"
 const L1 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round"><path d="${HEAD}"/></g>`);
 
 // Step 2 — muzzle, including the nose-bridge line down to it.
-const L2 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round"><path d="${MUZZLE}"/><path d="M450 384 V418" stroke-width="4"/></g>`);
+const L2 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round"><path d="${MUZZLE}"/><path d="M450 384 V418" stroke-width="4"/></g>`);
 
 // Step 3 — ears: outer ears plus the smaller inner triangle in each.
 const L3 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round"><path d="${EAR_L}"/><path d="${EAR_R}"/></g><g fill="none" stroke="${s}" stroke-width="3.5" stroke-linejoin="round"><path d="${EAR_IN_L}"/><path d="${EAR_IN_R}"/></g>`);
 
 // Step 4 — nose and mouth (line down from the nose, then the gentle W mouth curve).
-const L4 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${NOSE}"/><path d="M450 550 V564 M450 564 Q439 573 428 568 M450 564 Q461 573 472 568" stroke-width="3.5"/></g>`);
+const L4 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${NOSE}" stroke-width="6"/><path d="M450 556 V570 M450 570 Q439 579 428 574 M450 570 Q461 579 472 574" stroke-width="5"/></g>`);
 
 // Step 5 — eyes: almond outlines, dark pupils, and the firm brow line above each.
 const L5 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
 <path d="${EYE_L}"/><path d="${EYE_R}"/>
-<ellipse cx="390" cy="363" rx="7" ry="11" fill="${s}" stroke="none"/>
-<ellipse cx="510" cy="363" rx="7" ry="11" fill="${s}" stroke="none"/>
-<path d="M356 340 Q390 326 424 336 M476 336 Q510 326 544 340" stroke-width="3.5"/></g>`);
+<ellipse cx="390" cy="363" rx="9" ry="14" fill="${s}" stroke="none"/>
+<ellipse cx="510" cy="363" rx="9" ry="14" fill="${s}" stroke="none"/>
+<path d="M356 340 Q390 326 424 336 M476 336 Q510 326 544 340" stroke-width="5"/></g>`);
 
 // Step 6 — the fur ruff: the bold spiky zigzag collar framing the face.
 const L6 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round"><path d="${RUFF}"/></g>`);
@@ -77,9 +78,9 @@ const L6 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5" stroke-linejo
 const L7 = (s) => T(`<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round"><path d="${CHEST}"/></g>
 <g fill="none" stroke="${s}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
 <path d="M408 250 L434 284 L450 254 L466 284 L492 250" stroke-width="4.5"/>
-<path d="M352 420 l-22 14 l20 12 M548 420 l22 14 l-20 12" stroke-width="3.5"/>
-<path d="M420 452 v26 M450 458 v30 M480 452 v26" stroke-width="3.5"/>
-<path d="M398 640 l52 44 l52 -44 M414 700 l36 30 l36 -30"/></g>`);
+<path d="M352 420 l-22 14 l20 12 M548 420 l22 14 l-20 12" stroke-width="5"/>
+<path d="M420 452 v26 M450 458 v30 M480 452 v26" stroke-width="5"/>
+<path d="M398 640 l52 44 l52 -44 M414 700 l36 30 l36 -30" stroke-width="5"/></g>`);
 
 // Step 8 — clean the guide lines: no new art (kit drops the guides and turns all layers dark).
 const L8 = (s) => ``;
@@ -89,7 +90,7 @@ const L8 = (s) => ``;
 // the draft colour candidate omitted them.)
 const colorArt = T(`<g stroke-linejoin="round" stroke-linecap="round">
 <path d="${CHEST}" fill="#dfe3e6" stroke="#2b2620" stroke-width="5.5"/>
-<g fill="none" stroke="#9aa1a8" stroke-width="4"><path d="M398 640 l52 44 l52 -44 M414 700 l36 30 l36 -30"/></g>
+<g fill="none" stroke="#9aa1a8" stroke-width="5"><path d="M398 640 l52 44 l52 -44 M414 700 l36 30 l36 -30"/></g>
 <path d="${RUFF}" fill="#6f767e" stroke="#2b2620" stroke-width="5"/>
 <path d="${EAR_L}" fill="#8a9199" stroke="#2b2620" stroke-width="5.5"/>
 <path d="${EAR_R}" fill="#8a9199" stroke="#2b2620" stroke-width="5.5"/>
@@ -97,22 +98,23 @@ const colorArt = T(`<g stroke-linejoin="round" stroke-linecap="round">
 <path d="${EAR_IN_R}" fill="#c9b8b4" stroke="#2b2620" stroke-width="3.5"/>
 <path d="${HEAD}" fill="#8a9199" stroke="#2b2620" stroke-width="5.5"/>
 <path d="M408 250 L434 284 L450 254 L466 284 L492 250" fill="none" stroke="#2b2620" stroke-width="4.5"/>
-<g fill="none" stroke="#2b2620" stroke-width="3.5"><path d="M352 420 l-22 14 l20 12 M548 420 l22 14 l-20 12"/></g>
-<path d="${MUZZLE}" fill="#e8e6e0" stroke="#2b2620" stroke-width="5"/>
+<g fill="none" stroke="#2b2620" stroke-width="5"><path d="M352 420 l-22 14 l20 12 M548 420 l22 14 l-20 12"/></g>
+<path d="${MUZZLE}" fill="#e8e6e0" stroke="#2b2620" stroke-width="5.5"/>
 <path d="M450 384 V418" fill="none" stroke="#2b2620" stroke-width="4"/>
 <g fill="none" stroke="#b9bcb8" stroke-width="3.5"><path d="M420 452 v26 M450 458 v30 M480 452 v26"/></g>
 <path d="${EYE_L}" fill="#e8a317" stroke="#2b2620" stroke-width="4.5"/>
 <path d="${EYE_R}" fill="#e8a317" stroke="#2b2620" stroke-width="4.5"/>
-<ellipse cx="390" cy="363" rx="7" ry="11" fill="#2b2620"/>
-<ellipse cx="510" cy="363" rx="7" ry="11" fill="#2b2620"/>
-<circle cx="392.5" cy="358" r="2.6" fill="#ffffff"/>
-<circle cx="512.5" cy="358" r="2.6" fill="#ffffff"/>
-<path d="M356 340 Q390 326 424 336 M476 336 Q510 326 544 340" fill="none" stroke="#2b2620" stroke-width="3.5"/>
+<ellipse cx="390" cy="363" rx="9" ry="14" fill="#2b2620"/>
+<ellipse cx="510" cy="363" rx="9" ry="14" fill="#2b2620"/>
+<circle cx="392.5" cy="358" r="3.2" fill="#ffffff"/>
+<circle cx="512.5" cy="358" r="3.2" fill="#ffffff"/>
+<path d="M356 340 Q390 326 424 336 M476 336 Q510 326 544 340" fill="none" stroke="#2b2620" stroke-width="5"/>
 <path d="${NOSE}" fill="#2b2620" stroke="#2b2620" stroke-width="4"/>
-<path d="M450 550 V564 M450 564 Q439 573 428 568 M450 564 Q461 573 472 568" fill="none" stroke="#2b2620" stroke-width="3.5"/>
+<path d="M450 556 V570 M450 570 Q439 579 428 574 M450 570 Q461 579 472 574" fill="none" stroke="#2b2620" stroke-width="5"/>
 </g>`);
 
 export default {
+  clarity: true,
   slug: 'wolf-drawing',
   subject: 'Wolf Drawing',
   captions: [
