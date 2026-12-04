@@ -376,5 +376,40 @@
     "category": "flower-drawings",
     "difficulty": "beginner",
     "priority": 54
+  },
+  {
+    "focus": "cow drawing",
+    "slug": "cow-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 55
+  },
+  {
+    "focus": "bear drawing",
+    "slug": "bear-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 56
+  },
+  {
+    "focus": "dinosaur drawing",
+    "slug": "dinosaur-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 57
+  },
+  {
+    "focus": "chicken drawing",
+    "slug": "chicken-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 58
+  },
+  {
+    "focus": "bat drawing",
+    "slug": "bat-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 59
   }
 ]
