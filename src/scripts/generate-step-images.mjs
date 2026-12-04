@@ -51,18 +51,21 @@ async function writeFeatured(slug, colorArt, outDir) {
 }
 
 const slugs = [
-  'bee-drawing', 'bird-drawing', 'bunny-drawing', 'butterfly-drawing',
-  'car-drawing', 'cat-drawing', 'christmas-tree-drawing', 'cloud-drawing',
+  'basketball-drawing', 'bee-drawing', 'bird-drawing', 'bunny-drawing',
+  'butterfly-drawing', 'car-drawing', 'cat-drawing',
+  'cherry-blossom-drawing', 'christmas-tree-drawing', 'cloud-drawing',
   'deer-drawing', 'dog-drawing', 'dolphin-drawing', 'dragon-drawing',
-  'eye-drawing', 'fire-drawing', 'fish-drawing', 'flower-drawing',
-  'fox-drawing', 'frog-drawing', 'heart-drawing', 'hello-kitty-drawing',
-  'hibiscus-flower-drawing', 'horse-drawing', 'lion-drawing',
-  'mountain-drawing', 'owl-drawing', 'plane-drawing', 'pumpkin-drawing',
-  'rose-drawing', 'shark-drawing', 'skull-drawing', 'snake-drawing',
-  'snowman-drawing', 'soccer-ball-drawing', 'star-drawing', 'sun-drawing',
-  'sunflower-drawing', 'sunset-drawing', 'train-drawing', 'tree-drawing',
+  'elephant-drawing', 'eye-drawing', 'fire-drawing', 'fish-drawing',
+  'flower-drawing', 'fox-drawing', 'frog-drawing', 'heart-drawing',
+  'hello-kitty-drawing', 'hibiscus-flower-drawing', 'horse-drawing',
+  'jellyfish-drawing', 'lily-drawing', 'lion-drawing', 'monkey-drawing',
+  'mountain-drawing', 'owl-drawing', 'penguin-drawing', 'plane-drawing',
+  'pumpkin-drawing', 'rose-drawing', 'shark-drawing', 'skull-drawing',
+  'snake-drawing', 'snowman-drawing', 'soccer-ball-drawing',
+  'spider-drawing', 'star-drawing', 'sun-drawing', 'sunflower-drawing',
+  'sunset-drawing', 'tiger-drawing', 'train-drawing', 'tree-drawing',
   'tulip-drawing', 'turkey-drawing', 'turtle-drawing', 'unicorn-drawing',
-  'volleyball-drawing',
+  'volleyball-drawing', 'wolf-drawing',
 ];
 
 let written = 0;
