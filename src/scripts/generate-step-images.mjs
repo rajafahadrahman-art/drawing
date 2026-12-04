@@ -51,10 +51,12 @@ async function writeFeatured(slug, colorArt, outDir) {
 }
 
 const slugs = [
-  'basketball-drawing', 'bee-drawing', 'bird-drawing', 'bunny-drawing',
-  'butterfly-drawing', 'car-drawing', 'cat-drawing',
-  'cherry-blossom-drawing', 'christmas-tree-drawing', 'cloud-drawing',
-  'deer-drawing', 'dog-drawing', 'dolphin-drawing', 'dragon-drawing',
+  'basketball-drawing', 'bat-drawing', 'bear-drawing', 'bee-drawing',
+  'bird-drawing', 'bunny-drawing', 'butterfly-drawing', 'car-drawing',
+  'cat-drawing', 'cherry-blossom-drawing', 'chicken-drawing',
+  'christmas-tree-drawing', 'cloud-drawing', 'cow-drawing',
+  'deer-drawing', 'dinosaur-drawing', 'dog-drawing', 'dolphin-drawing',
+  'dragon-drawing',
   'elephant-drawing', 'eye-drawing', 'fire-drawing', 'fish-drawing',
   'flower-drawing', 'fox-drawing', 'frog-drawing', 'heart-drawing',
   'hello-kitty-drawing', 'hibiscus-flower-drawing', 'horse-drawing',
