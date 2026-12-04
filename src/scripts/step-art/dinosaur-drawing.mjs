@@ -106,7 +106,7 @@ const colorArt = T(`<g stroke-linejoin="round" stroke-linecap="round">
 <path d="${TOES_BACK}" fill="none" stroke="${INK}" stroke-width="4"/>
 <path d="${NECK_SHAPE}" fill="${GREEN}" stroke="${INK}" stroke-width="5.5"/>
 <ellipse cx="490" cy="500" rx="215" ry="150" fill="${GREEN}" stroke="${INK}" stroke-width="5.5"/>
-<g clip-path="url(#dinoBodyClip)"><path d="M350 578 Q490 648 640 575 L700 700 L300 700 Z" fill="${BELLY_FILL}"/></g>
+<g clip-path="url(#dinoBodyClip)"><path d="${BELLY} L605 720 L375 720 Z" fill="${BELLY_FILL}"/></g>
 <path d="${BELLY}" fill="none" stroke="${INK}" stroke-width="4.5"/>
 <path d="${LEG_FRONT}" fill="${GREEN}" stroke="${INK}" stroke-width="5"/>
 <path d="${TOES_FRONT}" fill="none" stroke="${INK}" stroke-width="4"/>
