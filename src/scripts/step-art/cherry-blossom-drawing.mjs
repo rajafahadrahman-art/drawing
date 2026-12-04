@@ -65,7 +65,7 @@ const BUDS = [
   { x: 486, y: 258, rot: 14, stem: `M512 292 C502 280 494 270 488 262` },
 ];
 function bud(b) {
-  return `<g transform="translate(${b.x} ${b.y}) rotate(${b.rot}) scale(1.3)"><path d="${budD()}"/></g>`;
+  return `<g transform="translate(${b.x} ${b.y}) rotate(${b.rot})"><path d="${budD()}"/></g>`;
 }
 
 // ---- Falling petals: the same single petal, smaller ----
@@ -75,7 +75,7 @@ const FALLING = [
   { x: 684, y: 612, r: 30, rot: 152 },
 ];
 function falling(p) {
-  return `<g transform="translate(${p.x} ${p.y}) rotate(${p.rot})"><path d="${petalD(p.r * 1.25)}"/></g>`;
+  return `<g transform="translate(${p.x} ${p.y}) rotate(${p.rot})"><path d="${petalD(p.r)}"/></g>`;
 }
 
 // ---- Centres + stamens (same geometry in outline and colour) ----
@@ -83,11 +83,11 @@ function stamenLines(b) {
   let out = '';
   for (let i = 0; i < 7; i++) {
     const a = ((i * 51 + b.rot) * Math.PI) / 180;
-    const x2 = f(b.x + Math.cos(a) * b.r * 0.57);
-    const y2 = f(b.y + Math.sin(a) * b.r * 0.57);
-    out += `<path d="M${b.x} ${b.y} L${x2} ${y2}"/><circle cx="${x2}" cy="${y2}" r="5.4" class="tip"/>`;
+    const x2 = f(b.x + Math.cos(a) * b.r * 0.38);
+    const y2 = f(b.y + Math.sin(a) * b.r * 0.38);
+    out += `<path d="M${b.x} ${b.y} L${x2} ${y2}"/><circle cx="${x2}" cy="${y2}" r="3.6" class="tip"/>`;
   }
-  return out + `<circle cx="${b.x}" cy="${b.y}" r="${f(b.r * 0.21)}" class="core"/>`;
+  return out + `<circle cx="${b.x}" cy="${b.y}" r="${f(b.r * 0.14)}" class="core"/>`;
 }
 // Petal veins (colour art only): one line from centre toward each petal tip.
 function veins(b) {
@@ -99,15 +99,15 @@ function veins(b) {
   return out;
 }
 
-const guides = null; // clarity pass: no dashed construction guides for this set
+const guides = `<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11" fill="none"><circle cx="450" cy="485" r="120"/><circle cx="450" cy="485" r="215"/><path d="M205 485 H695 M450 240 V730"/></g>`;
 
 // ---- Final layers, one per written step (step 8 is colorArt) ----
 const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="21" stroke-linecap="round"><path d="${BRANCH}"/></g>`;
 const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round">${TWIGS.map((d) => `<path d="${d}"/>`).join('')}</g>`;
-const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round">${HERO.map(blossom).join('')}</g>`;
-const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round">${SMALL.map(blossom).join('')}</g>`;
-const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.8" stroke-linecap="round">${ALL_BLOSSOMS.map(stamenLines).join('')}</g>`;
-const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">${BUDS.map((b) => `<path d="${b.stem}"/>`).join('')}${BUDS.map(bud).join('')}${FALLING.map(falling).join('')}</g>`;
+const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round">${HERO.map(blossom).join('')}</g>`;
+const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linejoin="round">${SMALL.map(blossom).join('')}</g>`;
+const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="3.2" stroke-linecap="round">${ALL_BLOSSOMS.map(stamenLines).join('')}</g>`;
+const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">${BUDS.map((b) => `<path d="${b.stem}"/>`).join('')}${BUDS.map(bud).join('')}${FALLING.map(falling).join('')}</g>`;
 const L7 = () => ``; // clean step — nothing new, guides drop off
 
 // ---- FINAL COLOUR ARTWORK (step 8) ----
@@ -117,17 +117,16 @@ const colorArt = `<g stroke-linejoin="round" stroke-linecap="round">
 <g fill="none" stroke="#6b4232" stroke-linecap="round"><path d="${BRANCH}" stroke-width="21"/>${TWIGS.map((d) => `<path d="${d}" stroke-width="10"/>`).join('')}</g>
 <g fill="none" stroke="#54301f" stroke-width="3.5" opacity="0.6">${BARK.map((d) => `<path d="${d}"/>`).join('')}</g>
 <g fill="none" stroke="#6b4232" stroke-width="6" stroke-linecap="round">${BUDS.map((b) => `<path d="${b.stem}"/>`).join('')}</g>
-<g fill="#e75480" stroke="${INK}" stroke-width="5">${BUDS.map(bud).join('')}</g>
-<g fill="#fbc2d6" stroke="${INK}" stroke-width="5">${FALLING.map(falling).join('')}</g>
-<g fill="#f78fb0" stroke="${INK}" stroke-width="5.5">${HERO.map(blossom).join('')}</g>
-<g fill="#fbc2d6" stroke="${INK}" stroke-width="5.5">${SMALL.map(blossom).join('')}</g>
+<g fill="#e75480" stroke="${INK}" stroke-width="4">${BUDS.map(bud).join('')}</g>
+<g fill="#fbc2d6" stroke="${INK}" stroke-width="4">${FALLING.map(falling).join('')}</g>
+<g fill="#f78fb0" stroke="${INK}" stroke-width="4.5">${HERO.map(blossom).join('')}</g>
+<g fill="#fbc2d6" stroke="${INK}" stroke-width="4.5">${SMALL.map(blossom).join('')}</g>
 <g fill="none" stroke="#c2255c" stroke-width="2.6" opacity="0.55">${ALL_BLOSSOMS.map(veins).join('')}</g>
-<g stroke="#d6336c" stroke-width="4.5" fill="#ffd93d">${ALL_BLOSSOMS.map((b) => stamenLines(b).replaceAll('class="tip"', '')).join('')}</g>
-<g fill="#d6336c">${ALL_BLOSSOMS.map((b) => `<circle cx="${b.x}" cy="${b.y}" r="${f(b.r * 0.21)}"/>`).join('')}</g>
+<g stroke="#d6336c" stroke-width="3" fill="#ffd93d">${ALL_BLOSSOMS.map((b) => stamenLines(b).replaceAll('class="tip"', '')).join('')}</g>
+<g fill="#d6336c">${ALL_BLOSSOMS.map((b) => `<circle cx="${b.x}" cy="${b.y}" r="${f(b.r * 0.14)}"/>`).join('')}</g>
 </g>`;
 
 export default {
-  clarity: true,
   slug: 'cherry-blossom-drawing',
   subject: 'Cherry Blossom Drawing',
   captions: [

@@ -39,28 +39,9 @@ function flowerColorArt() {
 
 // Featured (1200x800) + OG (1200x630) images from the tutorial's own final artwork,
 // replacing the shared category-template art from generate-images.mjs.
-async function writeFeatured(slug, colorArt, outDir, mod) {
+async function writeFeatured(slug, colorArt, outDir) {
   const m = meta[slug];
   if (!m || !colorArt) return;
-  // Clarity-pass modules (`clarity: true`) keep the featured/OG card text from
-  // the checked workspace renders (subject + step-count badge/label), so the
-  // built images match those renders byte-for-byte. All other tutorials keep
-  // the meta-derived text below.
-  if (mod?.clarity) {
-    const n = mod.captions.length;
-    const common = {
-      subject: mod.subject,
-      badge: `${n} easy steps · Step-by-step`,
-      label: `${n} steps · Free printable worksheet`,
-      art: colorArt,
-    };
-    await sharp(Buffer.from(featuredCard({ ...common })))
-      .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}.webp`));
-    await sharp(Buffer.from(featuredCard({ ...common, og: true })))
-      .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-og.webp`));
-    written += 2;
-    return;
-  }
   const common = { subject: shortSubject(m.focus), label: m.focus, art: colorArt };
   await sharp(Buffer.from(featuredCard({ ...common, badge: `${m.difficulty} step-by-step` })))
     .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}.webp`));
@@ -112,6 +93,6 @@ for (const slug of slugs) {
     await sharp(Buffer.from(cards[i])).webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-step-${i + 1}.webp`));
     written++;
   }
-  await writeFeatured(slug, mod.colorArt, outDir, mod);
+  await writeFeatured(slug, mod.colorArt, outDir);
 }
 console.log(`step-art: wrote ${written} progressive step + featured images`);

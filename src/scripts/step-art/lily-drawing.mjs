@@ -13,7 +13,7 @@
 
 const CX = 450, CY = 440;
 
-const guides = null;
+const guides = `<g stroke="#ddd2bd" stroke-width="2.5" stroke-dasharray="9 11" fill="none"><circle cx="${CX}" cy="410" r="100"/><circle cx="${CX}" cy="410" r="205"/><path d="M${CX} 185 V765 M225 410 H675"/></g>`;
 
 // --- Petal shapes (all six, each used once across L1-L3) ---
 // Centre petal (step 1): tall flame shape pointing up, tip at top.
@@ -34,13 +34,13 @@ const FILAMENTS = `<path d="M450 438 C425 400 405 375 382 358"/>
 <path d="M450 438 C485 425 525 425 558 432"/>
 <path d="M450 438 C438 395 430 360 412 322"/>
 <path d="M450 438 C462 395 470 360 488 322"/>`;
-const ANTHERS = `<ellipse cx="376" cy="354" rx="22" ry="10" transform="rotate(-38 376 354)"/>
-<ellipse cx="524" cy="354" rx="22" ry="10" transform="rotate(38 524 354)"/>
-<ellipse cx="334" cy="432" rx="22" ry="10" transform="rotate(-8 334 432)"/>
-<ellipse cx="566" cy="432" rx="22" ry="10" transform="rotate(8 566 432)"/>
-<ellipse cx="408" cy="315" rx="22" ry="10" transform="rotate(-62 408 315)"/>
-<ellipse cx="492" cy="315" rx="22" ry="10" transform="rotate(62 492 315)"/>`;
-const PISTIL = `<path d="M450 438 C450 400 452 365 450 332"/><ellipse cx="450" cy="322" rx="16" ry="11"/>`;
+const ANTHERS = `<ellipse cx="376" cy="354" rx="16" ry="7" transform="rotate(-38 376 354)"/>
+<ellipse cx="524" cy="354" rx="16" ry="7" transform="rotate(38 524 354)"/>
+<ellipse cx="334" cy="432" rx="16" ry="7" transform="rotate(-8 334 432)"/>
+<ellipse cx="566" cy="432" rx="16" ry="7" transform="rotate(8 566 432)"/>
+<ellipse cx="408" cy="315" rx="16" ry="7" transform="rotate(-62 408 315)"/>
+<ellipse cx="492" cy="315" rx="16" ry="7" transform="rotate(62 492 315)"/>`;
+const PISTIL = `<path d="M450 438 C450 400 452 365 450 332"/><ellipse cx="450" cy="322" rx="13" ry="9"/>`;
 
 // --- Stem (step 5) ---
 const STEM_L = `M441 462 C432 556 458 656 444 756`;
@@ -52,34 +52,33 @@ const STEM_FILLED = `M441 462 C432 556 458 656 444 756 L460 756 C446 656 470 556
 const LEAF = `M452 662 C542 618 642 606 724 638 C644 682 544 690 452 676 Z`;
 const LEAF_VEIN = `<path d="M458 668 C544 640 632 632 712 642"/>`;
 
-const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_BT}"/></g>`;
-const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_FL}"/><path d="${PETAL_FR}"/></g>`;
-const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_BL}"/><path d="${PETAL_BR}"/><path d="${PETAL_FC}"/></g>`;
-const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linecap="round">${FILAMENTS}</g><g fill="none" stroke="${s}" stroke-width="6" stroke-linecap="round">${PISTIL}</g><g fill="${s}" stroke="none">${ANTHERS}</g>`;
+const L1 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_BT}"/></g>`;
+const L2 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_FL}"/><path d="${PETAL_FR}"/></g>`;
+const L3 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${PETAL_BL}"/><path d="${PETAL_BR}"/><path d="${PETAL_FC}"/></g>`;
+const L4 = (s) => `<g fill="none" stroke="${s}" stroke-width="4.5" stroke-linecap="round">${FILAMENTS}${PISTIL}</g><g fill="${s}" stroke="none">${ANTHERS}</g>`;
 const L5 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linecap="round">${STEM_PATH}</g>`;
-const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"><path d="${LEAF}"/>${LEAF_VEIN}</g>`;
+const L6 = (s) => `<g fill="none" stroke="${s}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="${LEAF}"/>${LEAF_VEIN}</g>`;
 const L7 = () => ``; // clean step — nothing new, guides disappear and all layers turn dark
 
 const colorArt = `<g stroke-linejoin="round" stroke-linecap="round">
 <path d="${STEM_FILLED}" fill="#5da24a" stroke="#2b2620" stroke-width="4.5"/>
-<path d="${LEAF}" fill="#6db35a" stroke="#2b2620" stroke-width="5.5"/>
+<path d="${LEAF}" fill="#6db35a" stroke="#2b2620" stroke-width="5"/>
 <g fill="none" stroke="#2e7d32" stroke-width="3.5">${LEAF_VEIN}</g>
-<g fill="#fbe3ee" stroke="#2b2620" stroke-width="5.5"><path d="${PETAL_BL}"/><path d="${PETAL_BR}"/><path d="${PETAL_FC}"/></g>
-<g fill="#ffffff" stroke="#2b2620" stroke-width="5.5"><path d="${PETAL_BT}"/><path d="${PETAL_FL}"/><path d="${PETAL_FR}"/></g>
+<g fill="#fbe3ee" stroke="#2b2620" stroke-width="5"><path d="${PETAL_BL}"/><path d="${PETAL_BR}"/><path d="${PETAL_FC}"/></g>
+<g fill="#ffffff" stroke="#2b2620" stroke-width="5"><path d="${PETAL_BT}"/><path d="${PETAL_FL}"/><path d="${PETAL_FR}"/></g>
 <g fill="none" stroke="#e88bb0" stroke-width="9" opacity="0.55">
 <path d="M450 440 C380 372 290 356 196 366"/><path d="M450 440 C520 372 610 356 704 366"/>
 <path d="M450 440 C450 486 450 522 450 562"/><path d="M450 440 C450 362 450 292 450 232"/>
 <path d="M450 440 C382 368 322 302 262 244"/><path d="M450 440 C518 368 578 302 638 244"/></g>
 <ellipse cx="${CX}" cy="${CY}" rx="30" ry="24" fill="#fdf0b8" stroke="#2b2620" stroke-width="4"/>
-<g fill="none" stroke="#7a9a4d" stroke-width="5">${FILAMENTS}</g>
+<g fill="none" stroke="#7a9a4d" stroke-width="4.5">${FILAMENTS}</g>
 <g fill="#e67e22" stroke="#2b2620" stroke-width="2.5">${ANTHERS}</g>
-<g fill="none" stroke="#7a9a4d" stroke-width="6"><path d="M450 438 C450 400 452 365 450 332"/></g>
-<ellipse cx="450" cy="322" rx="16" ry="11" fill="#c96a2e" stroke="#2b2620" stroke-width="3"/>
+<g fill="none" stroke="#7a9a4d" stroke-width="5"><path d="M450 438 C450 400 452 365 450 332"/></g>
+<ellipse cx="450" cy="322" rx="13" ry="9" fill="#c96a2e" stroke="#2b2620" stroke-width="3"/>
 <circle cx="${CX}" cy="${CY}" r="10" fill="#f5c542" stroke="#2b2620" stroke-width="3.5"/>
 </g>`;
 
 export default {
-  clarity: true,
   slug: 'lily-drawing',
   subject: 'Lily Drawing',
   captions: [
