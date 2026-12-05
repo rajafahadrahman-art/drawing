@@ -10,14 +10,14 @@ secondaryKeywords:
   - lily drawing easy
   - lily drawing step by step
 semanticEntities:
+  - throat cup
   - petals
   - stamens
   - pollen tips
+  - pistil
   - stem
-  - long leaf
-  - petal veins
-  - bud
-  - trumpet shape
+  - ribbon leaves
+  - centre lines
 slug: lily-drawing
 permalink: /lily-drawing/
 canonicalURL: 'https://drawinging.com/lily-drawing/'
@@ -43,47 +43,49 @@ featuredImageAlt: lily drawing
 featuredImageTitle: lily drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/lily-drawing/lily-drawing-final.webp
+colorImage: /images/tutorials/lily-drawing/lily-drawing-color.webp
 stepImages:
   - src: /images/tutorials/lily-drawing/lily-drawing-step-1.webp
-    alt: lily drawing step 1 centre petal
+    alt: lily drawing step 1 throat cup and first petals
     title: Lily Drawing Step 1
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-2.webp
-    alt: lily drawing step 2 side petals
+    alt: lily drawing step 2 left side petal
     title: Lily Drawing Step 2
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-3.webp
-    alt: lily drawing step 3 back petals
+    alt: lily drawing step 3 right side petal
     title: Lily Drawing Step 3
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-4.webp
-    alt: lily drawing step 4 stamens
+    alt: lily drawing step 4 two back petals
     title: Lily Drawing Step 4
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-5.webp
-    alt: lily drawing step 5 stem
+    alt: lily drawing step 5 stamens and pistil
     title: Lily Drawing Step 5
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-6.webp
-    alt: lily drawing step 6 long leaf
+    alt: lily drawing step 6 slim curving stem
     title: Lily Drawing Step 6
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-7.webp
-    alt: lily drawing step 7 clean outline
+    alt: lily drawing step 7 two ribbon leaves
     title: Lily Drawing Step 7
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/lily-drawing/lily-drawing-step-8.webp
     alt: lily drawing
     title: lily flower drawing
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
 worksheet:
   pdf: /worksheets/lily-drawing-worksheet.pdf
   svg: /worksheets/lily-drawing-worksheet.svg
@@ -104,7 +106,7 @@ relatedGuides:
   - proportions
 faqs:
   - question: What is the easiest way to start a lily drawing?
-    answer: 'Draw one long, curving centre petal shaped like a flame. Every other petal fans out behind it at the same size, so that first petal sets the scale for the whole lily flower drawing.'
+    answer: 'Draw the little throat cup first, with the tall back petal rising from it and the front petal hanging down in front. Every other petal fans out from the rim of that cup, so those first shapes set the scale for the whole lily flower drawing.'
   - question: How many petals does a lily have?
     answer: 'Six - three front petals and three back petals, arranged like two overlapping stars. Counting to six as you draw keeps the flower balanced and stops it drifting into a tulip or rose shape.'
   - question: What is a lily of the valley drawing?
@@ -112,7 +114,7 @@ faqs:
   - question: How is a water lily drawing different?
     answer: 'A water lily floats flat on a pond: draw the flower from above with layered pointed petals, sit it on a big round lily pad with a wedge cut out, and add gentle ripple rings around it.'
   - question: Why does my lily look like a tulip?
-    answer: 'The petals are probably closed and upright. Lily petals open wide and curl backward at the tips, and the long stamens spill out of the centre - open the flower up and add those stamens.'
+    answer: 'The petals are probably closed and upright. Lily petals open wide and curl backward at the tips, and the long stamens fan up out of the centre - open the flower up and add those stamens.'
 publishedAt: '2026-12-04'
 updatedAt: '2026-12-04'
 draft: false
@@ -120,50 +122,50 @@ noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
 h1: 'How to Draw a Lily: Lily Drawing Tutorial for Beginners'
-intro: 'A lily drawing is pure elegance from six simple shapes: six long petals that open like a star, a spray of stamens, and one graceful leaf. This lily drawing lesson builds the flower petal by petal, adds its slender stem, and finishes in soft white and pink. It is a lily drawing easy enough for beginners and kids, and a graceful new bloom for our [flower drawings](/flower-drawings/) garden.'
-beforeYouStart: 'Start the flower in the upper half of the page, because the stem and long leaf need a sweeping drop below it. Lilies are all about long curves, so warm up with a few big petal-shaped strokes. Keep the HB pencil light until the petals balance.'
-refine: 'Refine the lily by checking the petals: all six should be close in size, open at matching angles, and curl back at the tips. Centre the stamen spray, curve the stem in one smooth line, and let the leaf echo the curve of the nearest petal.'
-shading: 'Colour the petals white, blush pink, or soft orange, with a deeper stripe down the centre of each petal and tiny speckles near the throat. Keep the stem and leaf a fresh mid green, and finish the pollen tips in warm rust orange - they are the lily signature.'
-beginnerVariation: 'For a simple lily drawing, draw three front petals like a crown, add the stamen spray, and give it a straight stem with one leaf. Skip the back petals and speckles - the open star shape already reads as a lily.'
+intro: 'A lily drawing is pure elegance from six simple shapes: six long petals fanning from a small throat cup, a spray of stamens, and two graceful ribbon leaves. This lily drawing lesson builds the flower petal by petal from that cup, adds its slender curving stem, and finishes in soft white and pink. It is a lily drawing easy enough for beginners and kids, and a graceful new bloom for our [flower drawings](/flower-drawings/) garden.'
+beforeYouStart: 'Start the flower in the upper half of the page, because the stem and two long leaves need a sweeping drop below it. Lilies are all about long curves, so warm up with a few big petal-shaped strokes. Keep the HB pencil light until the petals balance.'
+refine: 'Refine the lily by checking the petals: the tall back petal should stand highest, the side petals sweep widest, and every tip curls back a little. Centre the stamen spray inside the cup, curve the stem in one smooth S, and let the two leaves droop at different heights.'
+shading: 'Colour the petals white with soft pink edges and a deeper pink stripe down the centre of each petal. Keep the throat cup, stem, and leaves a fresh mid green, and finish the pollen tips in warm orange and the pistil tip in soft yellow - they are the lily signature.'
+beginnerVariation: 'For a simple lily drawing, draw the throat cup with its tall back petal and front petal, add the two wide side petals and the stamen spray, and give it a gently curving stem with one leaf. Skip the back petals and centre lines - the open star shape already reads as a lily.'
 detailedVariation: 'For a bouquet scene, draw three lilies at different heights with two closed buds, wrap the stems with a ribbon bow, and add a sprig of tiny lily of the valley bells at the base for contrast.'
-conclusion: 'Six open petals, a stamen spray, one long leaf - that is the whole lily. Grow your garden next with a classic [flower drawing](/flower-drawing/), a romantic [rose drawing](/rose-drawing/), or a dreamy [cherry blossom drawing](/cherry-blossom-drawing/).'
+conclusion: 'Six open petals, a stamen spray, two ribbon leaves - that is the whole lily. Grow your garden next with a classic [flower drawing](/flower-drawing/), a romantic [rose drawing](/rose-drawing/), or a dreamy [cherry blossom drawing](/cherry-blossom-drawing/).'
 commonMistakes:
   - 'Drawing five petals or seven - a lily always has six.'
   - 'Petals standing closed and upright, which makes a tulip, not a lily.'
   - 'Forgetting the stamens, the detail that makes a lily a lily.'
   - 'A straight, stiff stem: lily stems curve gently under the flower.'
-  - 'Petals all different sizes, which makes the flower look windswept.'
+  - 'Petals all growing from one point; their bases spread along the rim of the throat cup.'
 tips:
   - 'Count the petals out loud: three front, three back.'
   - 'Petal tips curl backward - that curl is the lily look.'
   - 'Stamens are long threads with chunky pollen tips.'
   - 'A centre stripe on each petal adds instant realism.'
-  - 'The leaf is one long ribbon, not a round leaf shape.'
+  - 'The leaves are long ribbons, not round leaf shapes.'
   - 'Leave white petals mostly uncoloured with pink edges.'
 steps:
-  - title: Draw the Centre Petal
-    body: 'Sketch one long, flame-shaped petal in the upper centre of the page, pointing upward with a tip that curls gently backward. This petal sets the size and the open, star-like character of the whole lily drawing, so draw it tall and confident.'
-    tip: 'One tall flame shape sets the whole flower.'
-  - title: Add the Side Petals
-    body: 'Draw two more front petals, one sweeping out to each side of the centre petal, at the same length and with the same backward curl at the tips. The three front petals should fan like an open hand. Balanced front petals keep this lily flower drawing looking calm and elegant.'
-    tip: 'Three front petals, fanned like an open hand.'
-  - title: Draw the Back Petals
-    body: 'Behind the front three, add three more petals showing in the gaps, angled slightly downward and outward. Six petals in two layers is the true lily plan - three front, three back - and it gives the flower its full, starry bloom.'
-    tip: 'Back petals peek through the gaps of the front ones.'
-  - title: Add the Stamens
-    body: 'From the centre of the flower, draw six long, curving threads spilling outward and down, each ending in a chunky oval pollen tip. Add one thicker central pistil. This stamen spray is the unmistakable signature of a lily drawing, so make it generous.'
-    tip: 'Long threads, chunky tips, spilling outward.'
-  - title: Sketch the Stem
-    body: 'From under the flower, draw the stem as two smooth lines curving gently down the page. Add a small closed bud on a short side stalk halfway down if you like - buds promise more flowers and balance the composition beautifully.'
-    tip: 'One smooth curve, never a ruler-straight stem.'
-  - title: Draw the Long Leaf
-    body: 'Along the stem, draw one long, ribbon-like leaf that arches out and droops at the tip, with a single centre vein. Lily leaves are straps, not ovals, and this long green ribbon gives the flower its graceful posture.'
-    tip: 'A long ribbon leaf with one centre vein.'
-  - title: Clean the Guide Lines
-    body: 'Erase any petal construction lines and stray marks inside the flower throat. Redraw the petal edges in one smooth weight, keeping every backward curl crisp. Check the lily reads at a glance: six open petals, stamen spray, long leaf - then it is ready for colour.'
-    tip: 'Keep the curls and stamens; erase only the guides.'
-  - title: Colour the Lily and Finish
-    body: 'Colour the petals white with blush-pink edges or a soft peach, add the centre stripes, and finish the pollen tips in rust orange. Colour the stem and leaf fresh green. Your lily drawing is ready to grace cards, bookmarks, and Mother Day bouquets on paper.'
-    tip: 'Rust-orange pollen tips are the finishing spark.'
+  - title: Draw the Cup and First Petals
+    body: 'In the upper middle of the page, draw a small wide cup, like a tiny bowl - this is the throat of the flower. From the back of the cup, draw one tall petal rising straight up. From the front of the cup, draw one petal hanging down in front, like a little tongue.'
+    tip: 'Cup first, one petal up, one petal down.'
+  - title: Add the Left Petal
+    body: 'From the left rim of the cup, draw one wide petal sweeping out to the left, its tip curling back a little. This is the widest petal on this side of the flower.'
+    tip: 'Wide sweep to the left.'
+  - title: Add the Right Petal
+    body: 'From the right rim of the cup, draw the matching wide petal sweeping out to the right, with the same gentle curl at its tip. The two side petals should balance like open arms.'
+    tip: 'Match the left petal.'
+  - title: Add the Two Back Petals
+    body: 'Behind the tall petal, add two more petals peeking up in the gaps: one angled up to the left and one angled up to the right. Now the flower has all six petals: three at the back and three at the front.'
+    tip: 'Two petals peeking in the gaps.'
+  - title: Add the Stamens and Pistil
+    body: 'From inside the cup, draw six thin stamen threads fanning upward and outward, each ending in a chunky oval pollen tip. In the very centre, draw one taller pistil with a round tip - it stands above all the stamens. This spray is the heart of the lily drawing.'
+    tip: 'Six threads fan out, pistil stands tallest.'
+  - title: Draw the Stem
+    body: 'Below the flower, draw the slim stem: two lines curving gently down the page in a soft S. The stem starts just under the front petal and stays narrow all the way down. A graceful stem makes the whole lily drawing feel alive.'
+    tip: 'Slim stem, one gentle S curve.'
+  - title: Add the Two Leaves
+    body: 'Draw two long ribbon leaves on the stem, one higher up reaching to the left and one lower down reaching to the right. Add one centre vein line down the middle of each leaf.'
+    tip: 'Two ribbons at different heights.'
+  - title: Add the Petal Centre Lines
+    body: 'Draw one short centre line on each of the six petals, following the curve of the petal. Your lily drawing is complete, and the colour picture at the end shows its white petals with soft pink edges.'
+    tip: 'One line per petal - done.'
 ---
 Tutorial content is rendered from frontmatter.

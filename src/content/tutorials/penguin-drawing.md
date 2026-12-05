@@ -10,14 +10,14 @@ secondaryKeywords:
   - penguin drawing for kids
   - penguin drawing step by step
 semanticEntities:
-  - belly
-  - flippers
+  - eyes
+  - eyebrows
   - beak
+  - belly and face patch
+  - flippers
   - feet
-  - tuxedo markings
-  - chick fluff
-  - ice
-  - waddle
+  - cheek dots
+  - head tuft
 slug: penguin-drawing
 permalink: /penguin-drawing/
 canonicalURL: 'https://drawinging.com/penguin-drawing/'
@@ -43,47 +43,49 @@ featuredImageAlt: penguin drawing
 featuredImageTitle: penguin drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/penguin-drawing/penguin-drawing-final.webp
+colorImage: /images/tutorials/penguin-drawing/penguin-drawing-color.webp
 stepImages:
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-1.webp
-    alt: penguin drawing step 1 body oval
+    alt: penguin drawing step 1 eyes and eyebrows
     title: Penguin Drawing Step 1
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-2.webp
-    alt: penguin drawing step 2 white belly
+    alt: penguin drawing step 2 egg body and beak
     title: Penguin Drawing Step 2
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-3.webp
-    alt: penguin drawing step 3 flippers
+    alt: penguin drawing step 3 belly and face patch
     title: Penguin Drawing Step 3
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-4.webp
-    alt: penguin drawing step 4 feet
+    alt: penguin drawing step 4 left flipper
     title: Penguin Drawing Step 4
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-5.webp
-    alt: penguin drawing step 5 beak and eyes
+    alt: penguin drawing step 5 right flipper
     title: Penguin Drawing Step 5
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-6.webp
-    alt: penguin drawing step 6 face markings
+    alt: penguin drawing step 6 two flat feet
     title: Penguin Drawing Step 6
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-7.webp
-    alt: penguin drawing step 7 clean outline
+    alt: penguin drawing step 7 toe grooves and cheek dots
     title: Penguin Drawing Step 7
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-8.webp
     alt: penguin drawing
     title: penguin drawing easy
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
 worksheet:
   pdf: /worksheets/penguin-drawing-worksheet.pdf
   svg: /worksheets/penguin-drawing-worksheet.svg
@@ -104,9 +106,9 @@ relatedGuides:
   - proportions
 faqs:
   - question: What is the easiest way to start a penguin drawing?
-    answer: 'Draw one tall egg-shaped oval. The body and head are a single shape on a penguin, so that one oval plus a white belly patch gets you halfway there - it is why penguin drawing easy guides always start with an egg.'
+    answer: 'Start with the two eyes and their little eyebrows, near the top of the page. Then draw the tall egg body around them: the body and head are a single shape on a penguin, so that one egg plus the white belly patch gets you halfway there - it is why penguin drawing easy guides love this bird.'
   - question: How do I make my penguin drawing cute?
-    answer: 'Make the body short and round, the eyes big, and the beak tiny. Add a small blush on each cheek and slightly raised flippers, and a cute penguin drawing practically waddles off the page.'
+    answer: 'Make the body short and round, the eyes big, and the beak tiny. Add the round cheek dots beside the beak and the little tuft of lines on top of the head, and a cute penguin drawing practically waddles off the page.'
   - question: How do I draw the penguin tuxedo pattern?
     answer: 'Draw a big white oval for the belly and face, then let the black wrap around it like a coat. The white face patch should reach up around the eyes, leaving a black cap on top of the head.'
   - question: What is the best penguin drawing for kids to try first?
@@ -120,11 +122,11 @@ noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
 h1: 'How to Draw a Penguin: Easy Penguin Drawing Tutorial'
-intro: 'A penguin drawing is a little bird in a tuxedo: one egg-shaped body, a big white belly, and two flippers worn like sleeves. This penguin drawing lesson builds a cute penguin from two ovals and a triangle beak, adds flat orange feet, and finishes with a smart black-and-white coat. It is an easy penguin drawing for beginners and kids, and a cheerful addition to our [bird drawings](/bird-drawings/) flock.'
-beforeYouStart: 'Start the body oval in the centre of the page with room below for the feet and a patch of ice. Penguins stand tall and straight, so keep the oval upright like an egg in a cup. Use light HB lines until the belly patch feels balanced.'
-refine: 'Refine the penguin by checking the belly: the white oval should sit centred and reach from the chin to the feet. Angle both flippers outward at the same height, and make sure the feet point slightly outward too - penguins always look ready to waddle.'
-shading: 'Colour the coat a deep blue-black, keep the belly and face patch clean white, and finish the beak and feet in bright orange. A pale blue shadow on the ice and a soft grey edge on the belly keep the little bird round instead of flat.'
-beginnerVariation: 'For an even simpler start, draw the egg body, a white belly oval, two flipper triangles, a tiny triangle beak, and dot eyes. Skip the face markings and ice - that five-line penguin is already unmistakable.'
+intro: 'A penguin drawing starts with two bright eyes and little brows, then grows one tall egg body around them with a tiny beak and a big white belly and face patch. This penguin drawing lesson adds two flippers like sleeves, flat orange feet, cheek dots, and a tiny head tuft to finish the smart black-and-white coat. It is an easy penguin drawing for beginners and kids, and a cheerful addition to our [bird drawings](/bird-drawings/) flock.'
+beforeYouStart: 'Start with the eyes near the top middle of the page, and leave a tall space below them for the egg body and the feet. The body grows down from the eyes, so plan the height first, and keep room on both sides for the flippers. Use light HB lines until the belly patch feels balanced.'
+refine: 'Refine the penguin by checking the belly: the white patch should sit centred and reach from just above the eyes down to nearly the feet. Angle both flippers outward at the same height, and make sure the feet point slightly outward too - penguins always look ready to waddle.'
+shading: 'Colour the coat a deep blue-black, keep the belly and face patch clean white, and finish the beak and feet in bright orange. Colour the cheek dots soft pink, and add a soft grey edge on the belly to keep the little bird round instead of flat.'
+beginnerVariation: 'For a simple penguin drawing, draw two eyes with brows, the tall egg body, the tiny beak, and the big white patch. Add the two flippers and the flat feet, and skip the toe grooves, cheek dots and tuft for now. That quick version keeps the face-first order of the full lesson.'
 detailedVariation: 'For an Antarctic scene, draw a parent penguin with a fluffy grey chick beside it, add two more penguins in the distance, and scatter ice chunks and gentle snow dots across the background.'
 conclusion: 'Egg body, white belly, flipper sleeves, orange feet - that is the whole penguin. Waddle on to a classic [bird drawing](/bird-drawing/), a wise [owl drawing](/owl-drawing/), or a proud [turkey drawing](/turkey-drawing/) to grow your flock.'
 commonMistakes:
@@ -135,35 +137,35 @@ commonMistakes:
   - 'Forgetting the white face patch, which gives the eyes their sparkle.'
 tips:
   - 'One egg shape makes the whole bird - head included.'
-  - 'The belly oval runs from chin to feet.'
+  - 'The belly patch runs from above the eyes to the feet.'
   - 'Flippers angle out like little arms mid-wave.'
   - 'Orange feet point slightly outward for the waddle.'
   - 'Keep the beak short and triangular.'
-  - 'A pale blue ice patch grounds the whole scene.'
+  - 'Three tiny tuft lines on top finish the face.'
 steps:
-  - title: Draw the Body Oval
-    body: 'Sketch a tall, egg-shaped oval in the centre of the page, wider at the bottom and gently narrower at the top. On a penguin, the head and body are one single shape, and this oval is the whole bird in embryo - the foundation of the entire penguin.'
-    tip: 'One upright egg - no separate head circle.'
-  - title: Add the White Belly
-    body: 'Inside the oval, draw a second, smaller oval running from near the top down to the base - this is the famous white belly and face patch. Leave a black border of the outer oval showing all around it, like a coat wrapped around a shirt.'
-    tip: 'Belly runs chin to feet, centred and plump.'
-  - title: Sketch the Flippers
-    body: 'On each side of the body, draw a long, tapered flipper angling outward and down, like a little arm mid-wave. Flippers are flat and smooth, wider at the shoulder and pointed at the tip. Matching angles on both sides keep your penguin balanced and cheerful.'
-    tip: 'Flippers angle out like arms about to wave.'
-  - title: Draw the Feet
-    body: 'At the base of the body, add two flat, webbed feet pointing slightly outward, drawn as wide rounded triangles with two toe grooves each. Flat orange feet are the penguin waddle in picture form, so make them wide and proud.'
-    tip: 'Wide, flat, and pointing a touch outward.'
-  - title: Add the Beak and Eyes
-    body: 'Near the top of the white face patch, draw a small triangle beak pointing down, and two round eyes just above it with dark pupils and white highlights. This tiny face is the heart of a cute penguin drawing, so keep it small, neat, and friendly.'
-    tip: 'Small beak, big shiny eyes, close together.'
-  - title: Draw the Face Markings
-    body: 'Refine the top of the white patch into a gentle heart or dome shape so the black forms a neat cap over the head. Add two soft cheek blushes if you like. These markings are the difference between a generic bird and a penguin everyone recognises.'
-    tip: 'The black cap sits on top like a little hat.'
-  - title: Clean the Guide Lines
-    body: 'Erase any double lines where the belly meets the coat and stray marks around the flippers. Redraw the outer silhouette in one smooth weight. Check the penguin reads at a glance: egg body, white belly, flipper sleeves, orange feet - then it is ready for colour.'
-    tip: 'Keep the belly edge crisp; it is the tuxedo line.'
-  - title: Colour the Penguin and Finish
-    body: 'Colour the coat deep blue-black, keep the belly and face patch clean white, and finish the beak and feet in bright orange. Add a pale blue ice patch under the feet. Your penguin is ready to waddle onto cards, stickers, and winter displays.'
-    tip: 'White belly, black coat, orange accents - done.'
+  - title: Draw the Eyes and Eyebrows
+    body: 'Draw two round eyes side by side near the top middle of the page, with a tiny white sparkle in each one. Above each eye, draw one short curved eyebrow line. These bright eyes are the start of the whole penguin.'
+    tip: 'Two eyes, two little brows.'
+  - title: Add the Body and Beak
+    body: 'Draw one tall egg shape around the eyes for the body, wider at the bottom and narrower at the top: the head and body are one single shape. Just below the eyes, draw a small triangle beak that points down, with soft round corners.'
+    tip: 'One tall egg, one tiny beak.'
+  - title: Add the Belly and Face Patch
+    body: 'Inside the body, draw one big oval that starts just above the eyes and runs all the way down to near the bottom of the body. This patch covers the face and the belly, with the eyes and beak sitting inside it.'
+    tip: 'One big patch, from above the eyes to the bottom.'
+  - title: Draw the Left Flipper
+    body: 'On the left side of the body, draw one long flipper that angles down and out, like a little arm. Make it wide where it joins the body and taper it to a soft point at the bottom.'
+    tip: 'Left flipper angles down and out.'
+  - title: Draw the Right Flipper
+    body: 'Draw the matching flipper on the right side of the body, at the same height and the same angle as the first one. Two matching flippers keep your penguin balanced.'
+    tip: 'Same height, same angle, other side.'
+  - title: Add the Two Feet
+    body: 'At the bottom of the body, draw two wide, flat feet side by side. Point each foot a little bit outward, like the penguin is ready to waddle.'
+    tip: 'Two flat feet, pointing a touch outward.'
+  - title: Add Toe Grooves and Cheek Dots
+    body: 'Draw two short curved lines on each foot for the toe grooves. Then add one small round cheek dot on each side of the beak.'
+    tip: 'Two grooves per foot, one dot per cheek.'
+  - title: Add the Head Tuft
+    body: 'On the very top of the head, draw three short curved lines standing up, like tiny sprouts. Your penguin is complete, and the colour picture at the end shows its smart black and white coat.'
+    tip: 'Three little sprouts on top.'
 ---
 Tutorial content is rendered from frontmatter.

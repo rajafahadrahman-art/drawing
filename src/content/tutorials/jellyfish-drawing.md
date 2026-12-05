@@ -10,14 +10,16 @@ secondaryKeywords:
   - moon jellyfish drawing
   - jellyfish drawing step by step
 semanticEntities:
+  - eyes
+  - smile
+  - cheeks
   - bell dome
+  - inner bell line
   - frill
-  - tentacles
   - oral arms
+  - tentacles
   - spots
   - bubbles
-  - glow
-  - drift
 slug: jellyfish-drawing
 permalink: /jellyfish-drawing/
 canonicalURL: 'https://drawinging.com/jellyfish-drawing/'
@@ -30,7 +32,7 @@ tags:
   - printable worksheet
 difficulty: beginner
 estimatedTime: 15-25 minutes
-stepCount: 8
+stepCount: 9
 materials:
   - HB pencil
   - 2B pencil
@@ -43,47 +45,54 @@ featuredImageAlt: jellyfish drawing
 featuredImageTitle: jellyfish drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/jellyfish-drawing/jellyfish-drawing-final.webp
+colorImage: /images/tutorials/jellyfish-drawing/jellyfish-drawing-color.webp
 stepImages:
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-1.webp
-    alt: jellyfish drawing step 1 bell dome
+    alt: jellyfish drawing step 1 eyes and smile
     title: Jellyfish Drawing Step 1
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-2.webp
-    alt: jellyfish drawing step 2 bell frill
+    alt: jellyfish drawing step 2 bell dome outline
     title: Jellyfish Drawing Step 2
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-3.webp
-    alt: jellyfish drawing step 3 long tentacles
+    alt: jellyfish drawing step 3 inner bell line
     title: Jellyfish Drawing Step 3
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-4.webp
-    alt: jellyfish drawing step 4 wavy oral arms
+    alt: jellyfish drawing step 4 wavy frill along the rim
     title: Jellyfish Drawing Step 4
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-5.webp
-    alt: jellyfish drawing step 5 cute face
+    alt: jellyfish drawing step 5 wavy oral arms in the centre
     title: Jellyfish Drawing Step 5
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-6.webp
-    alt: jellyfish drawing step 6 spots and bubbles
+    alt: jellyfish drawing step 6 three tentacles on the left
     title: Jellyfish Drawing Step 6
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-7.webp
-    alt: jellyfish drawing step 7 clean outline
+    alt: jellyfish drawing step 7 three tentacles on the right
     title: Jellyfish Drawing Step 7
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-8.webp
+    alt: jellyfish drawing step 8 spots on the bell
+    title: Jellyfish Drawing Step 8
+    width: 1200
+    height: 1200
+  - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-9.webp
     alt: jellyfish drawing
     title: jellyfish drawing easy
-    width: 900
-    height: 900
+    width: 1200
+    height: 1200
 worksheet:
   pdf: /worksheets/jellyfish-drawing-worksheet.pdf
   svg: /worksheets/jellyfish-drawing-worksheet.svg
@@ -104,13 +113,13 @@ relatedGuides:
   - proportions
 faqs:
   - question: What is the easiest way to start a jellyfish drawing?
-    answer: 'Draw a smooth dome, like an umbrella or a mushroom cap. Everything else - the frill, the tentacles, the face - hangs from that one curve, which is exactly why jellyfish drawing easy tutorials always start with the bell.'
+    answer: 'Draw the face first: two round eyes and a small smile in the middle of the page. Then grow the tall bell dome around the face - everything else hangs from that one curve, which is exactly why jellyfish drawing easy tutorials are so friendly.'
   - question: How do I make my jellyfish drawing cute?
-    answer: 'A small smiling face on the bell, rosy cheeks, short wavy tentacles, and a few tiny spots do the job. Round shapes and pastel colours push a cute jellyfish drawing into sticker territory.'
+    answer: 'A small smiling face on the bell, rosy cheeks, soft spots on the dome, and long wavy tentacles do the job. Round shapes and pastel colours push a cute jellyfish drawing into sticker territory.'
   - question: What is a moon jellyfish?
-    answer: 'A moon jelly is the classic round jellyfish with a four-leaf-clover pattern on top of its bell and short, fine tentacles. Draw the clover shape inside the dome and keep the tentacles short and wispy for that moon jelly look.'
+    answer: 'A moon jelly is the classic round jellyfish with a four-leaf-clover pattern on top of its bell and short, fine tentacles. The jellyfish on this page wears simple soft spots on its bell instead, which give the same pretty moon jelly feeling with less fuss.'
   - question: How long should jellyfish tentacles be?
-    answer: 'For a cute beginner version, about as long as the bell is tall. Real jellyfish trail much longer, so stretch them down the page if you want a graceful, drifting look instead.'
+    answer: 'For a cute beginner version, the side tentacles run a little longer than the bell is tall, and the thick oral arms in the centre stay shorter. Real jellyfish trail much longer, so stretch them down the page if you want a graceful, drifting look instead.'
   - question: Why does my jellyfish look like a mushroom?
     answer: 'The bell is probably too flat and the tentacles too straight. Puff the dome taller, add a wavy frill along the rim, and let every tentacle ripple like ribbon in water.'
 publishedAt: '2026-12-04'
@@ -120,11 +129,11 @@ noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
 h1: 'How to Draw a Jellyfish: Easy Jellyfish Drawing Tutorial'
-intro: 'A jellyfish drawing is basically a floating umbrella with ribbons: a smooth dome bell, a frilly rim, and long tentacles rippling underneath. This jellyfish drawing lesson builds a cute jellyfish from those simple curves, adds a tiny smiling face, and finishes in soft ocean pastels. It is one of the gentlest [sea animal drawings](/sea-animal-drawings/) for beginners and kids to try first.'
-beforeYouStart: 'Start the bell high on the page, because the tentacles need a long drop below it. Use loose, wavy pencil strokes - jellyfish never hold a straight line. Keep the HB pencil light so the frill and tentacles stay easy to adjust.'
-refine: 'Refine the jellyfish by checking the bell: it should be a tall, even dome with a wavy rim. Space the long tentacles evenly, vary their lengths a little, and make sure the frilly oral arms stay shorter and thicker than the stinging tentacles around them.'
+intro: 'A jellyfish drawing starts with a tiny smiling face, then grows a smooth dome bell around it, with a frilly rim and long tentacles rippling underneath. This jellyfish drawing lesson adds wavy oral arms in the centre, soft spots on the dome, and rising bubbles, and finishes in soft ocean pastels. It is one of the gentlest [sea animal drawings](/sea-animal-drawings/) for beginners and kids to try first.'
+beforeYouStart: 'Start with the face in the middle of the page, because the bell grows around it and the tentacles need a long drop below the bell. Use loose, wavy pencil strokes - jellyfish never hold a straight line. Keep the HB pencil light so the frill and tentacles stay easy to adjust.'
+refine: 'Refine the jellyfish by checking the bell: it should be a tall, even dome with the face sitting in its lower half. Space the three tentacles on each side evenly, and make sure the frilly oral arms in the centre stay shorter and thicker than the tentacles around them.'
 shading: 'Colour the bell in soft pink, lavender, or pale blue, keep the frill a shade deeper, and let the tentacles fade lighter toward their tips. Add white highlights on the dome and a few rising bubbles, and your jellyfish will look like it glows as it drifts.'
-beginnerVariation: 'For the simplest version, draw the dome, a wavy rim, five ribbon tentacles, and a smiley face. Skip the oral arms and spots - that tiny jellyfish still reads perfectly and takes two minutes.'
+beginnerVariation: 'For the simplest version, draw the smiling face, the tall dome, the wavy frill, and three wavy tentacles on each side. Skip the oral arms, spots and bubbles - that tiny jellyfish still reads perfectly and takes two minutes.'
 detailedVariation: 'For a deep-sea scene, draw a whole drift of jellyfish at different sizes, add a moon jelly with its clover pattern beside the main one, and scatter bubbles and tiny fish silhouettes through deep blue water.'
 conclusion: 'Tall dome, wavy frill, rippling ribbons - that is the whole jellyfish. Keep swimming with a friendly [fish drawing](/fish-drawing/), a leaping [dolphin drawing](/dolphin-drawing/), or a gentle [shark drawing](/shark-drawing/) for your ocean gallery.'
 commonMistakes:
@@ -141,29 +150,32 @@ tips:
   - 'Bubbles rising past the bell sell the underwater feeling.'
   - 'Pastel colours with white highlights make the jelly glow.'
 steps:
-  - title: Draw the Bell Dome
-    body: 'Sketch a tall, smooth dome in the upper middle of the page, like an umbrella or a rounded bell. This dome is the body of the animal and the anchor of the whole jellyfish drawing, so make it plump and even on both sides. Leave plenty of page below for the tentacles.'
-    tip: 'A tall puffy dome, never a flat pancake.'
-  - title: Add the Bell Frill
-    body: 'Along the bottom edge of the dome, draw a wavy scalloped line - the frill that real jellyfish ripple as they swim. Add a second curved line just inside the dome to suggest the bell wall. This little frill is what turns an umbrella into a jellyfish.'
-    tip: 'Shallow scallops, evenly spaced, all the way across.'
-  - title: Draw the Long Tentacles
-    body: 'From behind the frill, drop five or six long tentacles in smooth, rippling curves, each one waving a slightly different way. Vary their lengths a little and let the outer ones curve outward. Wavy lines are the secret of this whole jellyfish drawing, so draw them slowly.'
-    tip: 'Ribbon curves, never straight lines.'
+  - title: Draw the Eyes and Smile
+    body: 'Draw two round eyes side by side in the middle of the page, with a tiny white sparkle in each one. Under the eyes, draw a small smiling mouth. This little face is the start of your jellyfish drawing.'
+    tip: 'Two eyes, one small smile.'
+  - title: Add the Bell Dome
+    body: 'Draw a tall, puffy dome over the face, like an umbrella or a rounded bell, with the face sitting in its lower half. Curve the bottom edge of the dome up a little in the middle, like the underside of an umbrella. This dome is the body of your jellyfish drawing.'
+    tip: 'Tall puffy dome, face in the lower half.'
+  - title: Add the Inner Bell Line
+    body: 'Inside the dome, draw one smooth curved line that follows the dome shape, like a smaller dome sitting inside the first one. Leave a gap between the two lines all the way around.'
+    tip: 'One smooth arc inside the dome.'
+  - title: Add the Wavy Frill
+    body: 'Along the bottom edge of the dome, draw a wavy line of shallow scallops, like a row of small bumps hanging down. Run the frill all the way from the left edge of the rim to the right edge.'
+    tip: 'Shallow scallops, all the way across.'
   - title: Add the Wavy Oral Arms
-    body: 'In the centre, between the long tentacles, draw three or four shorter, thicker ribbons with extra frilly edges - these are the oral arms. They should look like soft lettuce leaves compared with the stringy tentacles around them, and they give the middle of the drawing its fullness.'
-    tip: 'Short, thick, and frilly beats long and thin here.'
-  - title: Draw the Cute Face
-    body: 'On the lower front of the bell, add two round eyes with highlights and a small smiling mouth between them. A tiny blush circle on each cheek finishes the face. This is the moment your jellyfish becomes a character - the heart of a cute jellyfish drawing.'
-    tip: 'Keep the face small and high on the bell.'
-  - title: Add Spots and Bubbles
-    body: 'Scatter a few soft spots or a simple clover pattern on top of the bell, the marking a moon jellyfish drawing is famous for. Then float three or four bubbles of different sizes up past the bell. Small details, big ocean feeling.'
-    tip: 'Three bubbles at different heights look most natural.'
-  - title: Clean the Guide Lines
-    body: 'Erase any construction curves inside the bell and stray marks where the tentacles cross. Redraw the dome and frill in one smooth weight. Check the jellyfish reads at a glance: puffy dome, scalloped frill, rippling ribbons - then it is ready for colour.'
-    tip: 'Keep every wavy line; erase only the scaffolding.'
-  - title: Colour the Jellyfish and Finish
-    body: 'Colour the bell soft pink or lavender, the frill a shade deeper, and the tentacles fading lighter toward the tips. Add white highlights on the dome and pale blue bubbles. Your jellyfish is ready to drift across cards, notebooks, and bedroom walls.'
-    tip: 'Fade the tentacle colour toward the tips for a glow.'
+    body: 'Under the middle of the bell, draw three short, thick ribbons that wave and wiggle as they hang down. These oral arms are fatter than the tentacles and sit close together in the centre.'
+    tip: 'Three thick wavy ribbons in the centre.'
+  - title: Add the Left Tentacles
+    body: 'On the left side, under the rim, draw three thin tentacles that ripple down the page like ribbons in water. Make the one nearest the edge the longest, and let each one wave a slightly different way.'
+    tip: 'Three thin ribbons, rippling down.'
+  - title: Add the Right Tentacles
+    body: 'Draw the matching three thin tentacles on the right side, rippling down like the left ones. Now your jellyfish drawing has three oral arms in the middle and three tentacles on each side.'
+    tip: 'Three more ribbons on the right.'
+  - title: Add the Spots on the Bell
+    body: 'Scatter four soft, wobbly spots on the upper part of the dome: one on the left, one at the top, and two on the right. Keep the spots round and uneven, like blobs of jam.'
+    tip: 'Four wobbly spots on the upper dome.'
+  - title: Add Cheeks and Bubbles
+    body: 'Draw one small round cheek on each side of the smile. Then float two bubbles up past each side of the bell, one big and one small on each side. Your jellyfish drawing is complete, ready to drift.'
+    tip: 'Cheeks by the smile, bubbles by the bell.'
 ---
 Tutorial content is rendered from frontmatter.
