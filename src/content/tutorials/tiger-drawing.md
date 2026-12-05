@@ -45,6 +45,8 @@ featuredImageAlt: tiger drawing
 featuredImageTitle: tiger drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/tiger-drawing/tiger-drawing-final.webp
+colorImage: /images/tutorials/tiger-drawing/tiger-drawing-color.webp
 stepImages:
   - src: /images/tutorials/tiger-drawing/tiger-drawing-step-1.webp
     alt: tiger drawing step 1 round eyes and eyebrows

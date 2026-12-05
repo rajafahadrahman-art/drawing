@@ -43,6 +43,8 @@ featuredImageAlt: cherry blossom drawing
 featuredImageTitle: cherry blossom drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/cherry-blossom-drawing/cherry-blossom-drawing-final.webp
+colorImage: /images/tutorials/cherry-blossom-drawing/cherry-blossom-drawing-color.webp
 stepImages:
   - src: /images/tutorials/cherry-blossom-drawing/cherry-blossom-drawing-step-1.webp
     alt: cherry blossom drawing step 1 diagonal main branch

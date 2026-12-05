@@ -44,6 +44,8 @@ featuredImageAlt: elephant drawing
 featuredImageTitle: elephant drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/elephant-drawing/elephant-drawing-final.webp
+colorImage: /images/tutorials/elephant-drawing/elephant-drawing-color.webp
 stepImages:
   - src: /images/tutorials/elephant-drawing/elephant-drawing-step-1.webp
     alt: elephant drawing step 1 eye and eyebrow

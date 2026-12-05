@@ -203,6 +203,34 @@ const jsonLd = [
                 <TutorialSteps steps={data.steps} images={data.stepImages} focusKeyword={data.focusKeyword} />
               </section>
 
+              {data.finalImage && (
+                <section id="final-drawing">
+                  <h2>Your final drawing</h2>
+                  <figure class="step__media">
+                    <img
+                      src={data.finalImage}
+                      alt={data.focusKeyword}
+                      width={1200}
+                      height={1200}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </figure>
+                  {data.colorImage && (
+                    <figure class="step__media">
+                      <img
+                        src={data.colorImage}
+                        alt={`${data.focusKeyword} coloured`}
+                        width={1200}
+                        height={1200}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </figure>
+                  )}
+                </section>
+              )}
+
               <section id="refine">
                 <h2>Refine the drawing</h2>
                 <p>{data.refine}</p>

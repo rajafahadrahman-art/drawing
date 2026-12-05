@@ -43,6 +43,8 @@ featuredImageAlt: penguin drawing
 featuredImageTitle: penguin drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/penguin-drawing/penguin-drawing-final.webp
+colorImage: /images/tutorials/penguin-drawing/penguin-drawing-color.webp
 stepImages:
   - src: /images/tutorials/penguin-drawing/penguin-drawing-step-1.webp
     alt: penguin drawing step 1 eyes and eyebrows

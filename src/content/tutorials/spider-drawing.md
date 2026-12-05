@@ -43,6 +43,8 @@ featuredImageAlt: spider drawing
 featuredImageTitle: spider drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/spider-drawing/spider-drawing-final.webp
+colorImage: /images/tutorials/spider-drawing/spider-drawing-color.webp
 stepImages:
   - src: /images/tutorials/spider-drawing/spider-drawing-step-1.webp
     alt: spider drawing step 1 two big oval eyes

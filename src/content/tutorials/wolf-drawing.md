@@ -45,6 +45,8 @@ featuredImageAlt: wolf drawing
 featuredImageTitle: wolf drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/wolf-drawing/wolf-drawing-final.webp
+colorImage: /images/tutorials/wolf-drawing/wolf-drawing-color.webp
 stepImages:
   - src: /images/tutorials/wolf-drawing/wolf-drawing-step-1.webp
     alt: wolf drawing step 1 eyes and eyebrows

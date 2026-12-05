@@ -44,6 +44,8 @@ featuredImageAlt: monkey drawing
 featuredImageTitle: monkey drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/monkey-drawing/monkey-drawing-final.webp
+colorImage: /images/tutorials/monkey-drawing/monkey-drawing-color.webp
 stepImages:
   - src: /images/tutorials/monkey-drawing/monkey-drawing-step-1.webp
     alt: monkey drawing step 1 round eyes and eyebrows

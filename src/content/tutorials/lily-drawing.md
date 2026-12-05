@@ -43,6 +43,8 @@ featuredImageAlt: lily drawing
 featuredImageTitle: lily drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/lily-drawing/lily-drawing-final.webp
+colorImage: /images/tutorials/lily-drawing/lily-drawing-color.webp
 stepImages:
   - src: /images/tutorials/lily-drawing/lily-drawing-step-1.webp
     alt: lily drawing step 1 throat cup and first petals

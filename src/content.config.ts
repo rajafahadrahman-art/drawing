@@ -25,6 +25,8 @@ const tutorialSchema = z.object({
   featuredImageTitle: z.string(),
   featuredImageWidth: z.number().default(1200),
   featuredImageHeight: z.number().default(800),
+  finalImage: z.string().optional(),
+  colorImage: z.string().optional(),
   stepImages: z.array(
     z.object({
       src: z.string(),

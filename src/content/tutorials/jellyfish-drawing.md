@@ -45,6 +45,8 @@ featuredImageAlt: jellyfish drawing
 featuredImageTitle: jellyfish drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/jellyfish-drawing/jellyfish-drawing-final.webp
+colorImage: /images/tutorials/jellyfish-drawing/jellyfish-drawing-color.webp
 stepImages:
   - src: /images/tutorials/jellyfish-drawing/jellyfish-drawing-step-1.webp
     alt: jellyfish drawing step 1 eyes and smile

@@ -41,6 +41,8 @@ featuredImageAlt: basketball drawing
 featuredImageTitle: basketball drawing
 featuredImageWidth: 1200
 featuredImageHeight: 800
+finalImage: /images/tutorials/basketball-drawing/basketball-drawing-final.webp
+colorImage: /images/tutorials/basketball-drawing/basketball-drawing-color.webp
 stepImages:
   - src: /images/tutorials/basketball-drawing/basketball-drawing-step-1.webp
     alt: basketball drawing step 1 ball outline
