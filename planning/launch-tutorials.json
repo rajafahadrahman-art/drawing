@@ -376,5 +376,152 @@
     "category": "flower-drawings",
     "difficulty": "beginner",
     "priority": 54
+  },
+  {
+    "focus": "giraffe drawing",
+    "slug": "giraffe-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 55
+  },
+  {
+    "focus": "teddy bear drawing",
+    "slug": "teddy-bear-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 56
+  },
+  {
+    "focus": "rat drawing",
+    "slug": "rat-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 57
+  },
+  {
+    "focus": "mouse drawing",
+    "slug": "mouse-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 58
+  },
+  {
+    "focus": "goat drawing",
+    "slug": "goat-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 59
+  },
+  {
+    "focus": "alligator drawing",
+    "slug": "alligator-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 60
+  },
+  {
+    "focus": "squirrel drawing",
+    "slug": "squirrel-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 61
+  },
+  {
+    "focus": "red panda drawing",
+    "slug": "red-panda-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 62
+  },
+  {
+    "focus": "gorilla drawing",
+    "slug": "gorilla-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 63
+  },
+  {
+    "focus": "lizard drawing",
+    "slug": "lizard-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 64
+  },
+  {
+    "focus": "cheetah drawing",
+    "slug": "cheetah-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 65
+  },
+  {
+    "focus": "pig drawing",
+    "slug": "pig-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 66
+  },
+  {
+    "focus": "sheep drawing",
+    "slug": "sheep-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 67
+  },
+  {
+    "focus": "otter drawing",
+    "slug": "otter-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 68
+  },
+  {
+    "focus": "raccoon drawing",
+    "slug": "raccoon-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 69
+  },
+  {
+    "focus": "sloth drawing",
+    "slug": "sloth-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 70
+  },
+  {
+    "focus": "hippo drawing",
+    "slug": "hippo-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 71
+  },
+  {
+    "focus": "hamster drawing",
+    "slug": "hamster-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 72
+  },
+  {
+    "focus": "camel drawing",
+    "slug": "camel-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 73
+  },
+  {
+    "focus": "zebra drawing",
+    "slug": "zebra-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 74
+  },
+  {
+    "focus": "toad drawing",
+    "slug": "toad-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 75
   }
 ]

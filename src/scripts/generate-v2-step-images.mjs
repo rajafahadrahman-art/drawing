@@ -38,6 +38,28 @@ const SLUGS = [
   'spider-drawing',
   'tiger-drawing',
   'wolf-drawing',
+  // Batch 3 (21 new tutorials, Illustration System v2 from the start).
+  'alligator-drawing',
+  'camel-drawing',
+  'cheetah-drawing',
+  'giraffe-drawing',
+  'goat-drawing',
+  'gorilla-drawing',
+  'hamster-drawing',
+  'hippo-drawing',
+  'lizard-drawing',
+  'mouse-drawing',
+  'otter-drawing',
+  'pig-drawing',
+  'raccoon-drawing',
+  'rat-drawing',
+  'red-panda-drawing',
+  'sheep-drawing',
+  'sloth-drawing',
+  'squirrel-drawing',
+  'teddy-bear-drawing',
+  'toad-drawing',
+  'zebra-drawing',
 ];
 
 async function stepCountFor(slug) {
