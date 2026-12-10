@@ -60,6 +60,12 @@ const SLUGS = [
   'teddy-bear-drawing',
   'toad-drawing',
   'zebra-drawing',
+  // Batch 4 Day 1 (5 new tutorials, Illustration System v2 from the start).
+  'bull-drawing',
+  'coyote-drawing',
+  'hedgehog-drawing',
+  'koala-drawing',
+  't-rex-drawing',
 ];
 
 async function stepCountFor(slug) {
