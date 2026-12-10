@@ -1,527 +1,562 @@
 [
-  {
-    "focus": "flower drawing",
-    "slug": "flower-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 1
-  },
-  {
-    "focus": "rose drawing",
-    "slug": "rose-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 2
-  },
-  {
-    "focus": "sunflower drawing",
-    "slug": "sunflower-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 3
-  },
-  {
-    "focus": "hibiscus flower drawing",
-    "slug": "hibiscus-flower-drawing",
-    "category": "flower-drawings",
-    "difficulty": "intermediate",
-    "priority": 4
-  },
-  {
-    "focus": "tulip drawing",
-    "slug": "tulip-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 5
-  },
-  {
-    "focus": "cat drawing",
-    "slug": "cat-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 6
-  },
-  {
-    "focus": "dog drawing",
-    "slug": "dog-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 7
-  },
-  {
-    "focus": "horse drawing",
-    "slug": "horse-drawing",
-    "category": "animal-drawings",
-    "difficulty": "intermediate",
-    "priority": 8
-  },
-  {
-    "focus": "lion drawing",
-    "slug": "lion-drawing",
-    "category": "animal-drawings",
-    "difficulty": "intermediate",
-    "priority": 9
-  },
-  {
-    "focus": "bunny drawing",
-    "slug": "bunny-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 10
-  },
-  {
-    "focus": "fox drawing",
-    "slug": "fox-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 11
-  },
-  {
-    "focus": "bird drawing",
-    "slug": "bird-drawing",
-    "category": "bird-drawings",
-    "difficulty": "beginner",
-    "priority": 12
-  },
-  {
-    "focus": "owl drawing",
-    "slug": "owl-drawing",
-    "category": "bird-drawings",
-    "difficulty": "beginner",
-    "priority": 13
-  },
-  {
-    "focus": "butterfly drawing",
-    "slug": "butterfly-drawing",
-    "category": "insect-drawings",
-    "difficulty": "beginner",
-    "priority": 14
-  },
-  {
-    "focus": "bee drawing",
-    "slug": "bee-drawing",
-    "category": "insect-drawings",
-    "difficulty": "beginner",
-    "priority": 15
-  },
-  {
-    "focus": "fish drawing",
-    "slug": "fish-drawing",
-    "category": "sea-animal-drawings",
-    "difficulty": "beginner",
-    "priority": 16
-  },
-  {
-    "focus": "shark drawing",
-    "slug": "shark-drawing",
-    "category": "sea-animal-drawings",
-    "difficulty": "beginner",
-    "priority": 17
-  },
-  {
-    "focus": "dolphin drawing",
-    "slug": "dolphin-drawing",
-    "category": "sea-animal-drawings",
-    "difficulty": "intermediate",
-    "priority": 18
-  },
-  {
-    "focus": "tree drawing",
-    "slug": "tree-drawing",
-    "category": "nature-drawings",
-    "difficulty": "beginner",
-    "priority": 19
-  },
-  {
-    "focus": "cloud drawing",
-    "slug": "cloud-drawing",
-    "category": "nature-drawings",
-    "difficulty": "beginner",
-    "priority": 20
-  },
-  {
-    "focus": "sunset drawing",
-    "slug": "sunset-drawing",
-    "category": "nature-drawings",
-    "difficulty": "intermediate",
-    "priority": 21
-  },
-  {
-    "focus": "mountain drawing",
-    "slug": "mountain-drawing",
-    "category": "nature-drawings",
-    "difficulty": "beginner",
-    "priority": 22
-  },
-  {
-    "focus": "car drawing",
-    "slug": "car-drawing",
-    "category": "vehicle-drawings",
-    "difficulty": "intermediate",
-    "priority": 23
-  },
-  {
-    "focus": "plane drawing",
-    "slug": "plane-drawing",
-    "category": "vehicle-drawings",
-    "difficulty": "beginner",
-    "priority": 24
-  },
-  {
-    "focus": "train drawing",
-    "slug": "train-drawing",
-    "category": "vehicle-drawings",
-    "difficulty": "beginner",
-    "priority": 25
-  },
-  {
-    "focus": "volleyball drawing",
-    "slug": "volleyball-drawing",
-    "category": "sports-drawings",
-    "difficulty": "beginner",
-    "priority": 26
-  },
-  {
-    "focus": "soccer ball drawing",
-    "slug": "soccer-ball-drawing",
-    "category": "sports-drawings",
-    "difficulty": "beginner",
-    "priority": 27
-  },
-  {
-    "focus": "christmas tree drawing",
-    "slug": "christmas-tree-drawing",
-    "category": "seasonal-drawings",
-    "difficulty": "beginner",
-    "priority": 28
-  },
-  {
-    "focus": "pumpkin drawing",
-    "slug": "pumpkin-drawing",
-    "category": "seasonal-drawings",
-    "difficulty": "beginner",
-    "priority": 29
-  },
-  {
-    "focus": "snowman drawing",
-    "slug": "snowman-drawing",
-    "category": "seasonal-drawings",
-    "difficulty": "beginner",
-    "priority": 30
-  },
-  {
-    "focus": "dragon drawing",
-    "slug": "dragon-drawing",
-    "category": "fantasy-drawings",
-    "difficulty": "advanced",
-    "priority": 31
-  },
-  {
-    "focus": "unicorn drawing",
-    "slug": "unicorn-drawing",
-    "category": "fantasy-drawings",
-    "difficulty": "intermediate",
-    "priority": 32
-  },
-  {
-    "focus": "heart drawing",
-    "slug": "heart-drawing",
-    "category": "symbol-drawings",
-    "difficulty": "beginner",
-    "priority": 33
-  },
-  {
-    "focus": "star drawing",
-    "slug": "star-drawing",
-    "category": "symbol-drawings",
-    "difficulty": "beginner",
-    "priority": 34
-  },
-  {
-    "focus": "eye drawing",
-    "slug": "eye-drawing",
-    "category": "symbol-drawings",
-    "difficulty": "intermediate",
-    "priority": 35
-  },
-  {
-    "focus": "fire drawing",
-    "slug": "fire-drawing",
-    "category": "nature-drawings",
-    "difficulty": "beginner",
-    "priority": 36
-  },
-  {
-    "focus": "skull drawing",
-    "slug": "skull-drawing",
-    "category": "symbol-drawings",
-    "difficulty": "beginner",
-    "priority": 37
-  },
-  {
-    "focus": "turkey drawing",
-    "slug": "turkey-drawing",
-    "category": "bird-drawings",
-    "difficulty": "beginner",
-    "priority": 38
-  },
-  {
-    "focus": "hello kitty drawing",
-    "slug": "hello-kitty-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 39
-  },
-  {
-    "focus": "deer drawing",
-    "slug": "deer-drawing",
-    "category": "animal-drawings",
-    "difficulty": "intermediate",
-    "priority": 40
-  },
-  {
-    "focus": "snake drawing",
-    "slug": "snake-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 41
-  },
-  {
-    "focus": "turtle drawing",
-    "slug": "turtle-drawing",
-    "category": "sea-animal-drawings",
-    "difficulty": "beginner",
-    "priority": 42
-  },
-  {
-    "focus": "sun drawing",
-    "slug": "sun-drawing",
-    "category": "nature-drawings",
-    "difficulty": "beginner",
-    "priority": 43
-  },
-  {
-    "focus": "frog drawing",
-    "slug": "frog-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 44
-  },
-  {
-    "focus": "monkey drawing",
-    "slug": "monkey-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 45
-  },
-  {
-    "focus": "basketball drawing",
-    "slug": "basketball-drawing",
-    "category": "sports-drawings",
-    "difficulty": "beginner",
-    "priority": 46
-  },
-  {
-    "focus": "jellyfish drawing",
-    "slug": "jellyfish-drawing",
-    "category": "sea-animal-drawings",
-    "difficulty": "beginner",
-    "priority": 47
-  },
-  {
-    "focus": "wolf drawing",
-    "slug": "wolf-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 48
-  },
-  {
-    "focus": "elephant drawing",
-    "slug": "elephant-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 49
-  },
-  {
-    "focus": "tiger drawing",
-    "slug": "tiger-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 50
-  },
-  {
-    "focus": "penguin drawing",
-    "slug": "penguin-drawing",
-    "category": "bird-drawings",
-    "difficulty": "beginner",
-    "priority": 51
-  },
-  {
-    "focus": "spider drawing",
-    "slug": "spider-drawing",
-    "category": "insect-drawings",
-    "difficulty": "beginner",
-    "priority": 52
-  },
-  {
-    "focus": "lily drawing",
-    "slug": "lily-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 53
-  },
-  {
-    "focus": "cherry blossom drawing",
-    "slug": "cherry-blossom-drawing",
-    "category": "flower-drawings",
-    "difficulty": "beginner",
-    "priority": 54
-  },
-  {
-    "focus": "giraffe drawing",
-    "slug": "giraffe-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 55
-  },
-  {
-    "focus": "teddy bear drawing",
-    "slug": "teddy-bear-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 56
-  },
-  {
-    "focus": "rat drawing",
-    "slug": "rat-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 57
-  },
-  {
-    "focus": "mouse drawing",
-    "slug": "mouse-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 58
-  },
-  {
-    "focus": "goat drawing",
-    "slug": "goat-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 59
-  },
-  {
-    "focus": "alligator drawing",
-    "slug": "alligator-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 60
-  },
-  {
-    "focus": "squirrel drawing",
-    "slug": "squirrel-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 61
-  },
-  {
-    "focus": "red panda drawing",
-    "slug": "red-panda-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 62
-  },
-  {
-    "focus": "gorilla drawing",
-    "slug": "gorilla-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 63
-  },
-  {
-    "focus": "lizard drawing",
-    "slug": "lizard-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 64
-  },
-  {
-    "focus": "cheetah drawing",
-    "slug": "cheetah-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 65
-  },
-  {
-    "focus": "pig drawing",
-    "slug": "pig-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 66
-  },
-  {
-    "focus": "sheep drawing",
-    "slug": "sheep-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 67
-  },
-  {
-    "focus": "otter drawing",
-    "slug": "otter-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 68
-  },
-  {
-    "focus": "raccoon drawing",
-    "slug": "raccoon-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 69
-  },
-  {
-    "focus": "sloth drawing",
-    "slug": "sloth-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 70
-  },
-  {
-    "focus": "hippo drawing",
-    "slug": "hippo-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 71
-  },
-  {
-    "focus": "hamster drawing",
-    "slug": "hamster-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 72
-  },
-  {
-    "focus": "camel drawing",
-    "slug": "camel-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 73
-  },
-  {
-    "focus": "zebra drawing",
-    "slug": "zebra-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 74
-  },
-  {
-    "focus": "toad drawing",
-    "slug": "toad-drawing",
-    "category": "animal-drawings",
-    "difficulty": "beginner",
-    "priority": 75
-  }
+ {
+  "focus": "flower drawing",
+  "slug": "flower-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 1
+ },
+ {
+  "focus": "rose drawing",
+  "slug": "rose-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 2
+ },
+ {
+  "focus": "sunflower drawing",
+  "slug": "sunflower-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 3
+ },
+ {
+  "focus": "hibiscus flower drawing",
+  "slug": "hibiscus-flower-drawing",
+  "category": "flower-drawings",
+  "difficulty": "intermediate",
+  "priority": 4
+ },
+ {
+  "focus": "tulip drawing",
+  "slug": "tulip-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 5
+ },
+ {
+  "focus": "cat drawing",
+  "slug": "cat-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 6
+ },
+ {
+  "focus": "dog drawing",
+  "slug": "dog-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 7
+ },
+ {
+  "focus": "horse drawing",
+  "slug": "horse-drawing",
+  "category": "animal-drawings",
+  "difficulty": "intermediate",
+  "priority": 8
+ },
+ {
+  "focus": "lion drawing",
+  "slug": "lion-drawing",
+  "category": "animal-drawings",
+  "difficulty": "intermediate",
+  "priority": 9
+ },
+ {
+  "focus": "bunny drawing",
+  "slug": "bunny-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 10
+ },
+ {
+  "focus": "fox drawing",
+  "slug": "fox-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 11
+ },
+ {
+  "focus": "bird drawing",
+  "slug": "bird-drawing",
+  "category": "bird-drawings",
+  "difficulty": "beginner",
+  "priority": 12
+ },
+ {
+  "focus": "owl drawing",
+  "slug": "owl-drawing",
+  "category": "bird-drawings",
+  "difficulty": "beginner",
+  "priority": 13
+ },
+ {
+  "focus": "butterfly drawing",
+  "slug": "butterfly-drawing",
+  "category": "insect-drawings",
+  "difficulty": "beginner",
+  "priority": 14
+ },
+ {
+  "focus": "bee drawing",
+  "slug": "bee-drawing",
+  "category": "insect-drawings",
+  "difficulty": "beginner",
+  "priority": 15
+ },
+ {
+  "focus": "fish drawing",
+  "slug": "fish-drawing",
+  "category": "sea-animal-drawings",
+  "difficulty": "beginner",
+  "priority": 16
+ },
+ {
+  "focus": "shark drawing",
+  "slug": "shark-drawing",
+  "category": "sea-animal-drawings",
+  "difficulty": "beginner",
+  "priority": 17
+ },
+ {
+  "focus": "dolphin drawing",
+  "slug": "dolphin-drawing",
+  "category": "sea-animal-drawings",
+  "difficulty": "intermediate",
+  "priority": 18
+ },
+ {
+  "focus": "tree drawing",
+  "slug": "tree-drawing",
+  "category": "nature-drawings",
+  "difficulty": "beginner",
+  "priority": 19
+ },
+ {
+  "focus": "cloud drawing",
+  "slug": "cloud-drawing",
+  "category": "nature-drawings",
+  "difficulty": "beginner",
+  "priority": 20
+ },
+ {
+  "focus": "sunset drawing",
+  "slug": "sunset-drawing",
+  "category": "nature-drawings",
+  "difficulty": "intermediate",
+  "priority": 21
+ },
+ {
+  "focus": "mountain drawing",
+  "slug": "mountain-drawing",
+  "category": "nature-drawings",
+  "difficulty": "beginner",
+  "priority": 22
+ },
+ {
+  "focus": "car drawing",
+  "slug": "car-drawing",
+  "category": "vehicle-drawings",
+  "difficulty": "intermediate",
+  "priority": 23
+ },
+ {
+  "focus": "plane drawing",
+  "slug": "plane-drawing",
+  "category": "vehicle-drawings",
+  "difficulty": "beginner",
+  "priority": 24
+ },
+ {
+  "focus": "train drawing",
+  "slug": "train-drawing",
+  "category": "vehicle-drawings",
+  "difficulty": "beginner",
+  "priority": 25
+ },
+ {
+  "focus": "volleyball drawing",
+  "slug": "volleyball-drawing",
+  "category": "sports-drawings",
+  "difficulty": "beginner",
+  "priority": 26
+ },
+ {
+  "focus": "soccer ball drawing",
+  "slug": "soccer-ball-drawing",
+  "category": "sports-drawings",
+  "difficulty": "beginner",
+  "priority": 27
+ },
+ {
+  "focus": "christmas tree drawing",
+  "slug": "christmas-tree-drawing",
+  "category": "seasonal-drawings",
+  "difficulty": "beginner",
+  "priority": 28
+ },
+ {
+  "focus": "pumpkin drawing",
+  "slug": "pumpkin-drawing",
+  "category": "seasonal-drawings",
+  "difficulty": "beginner",
+  "priority": 29
+ },
+ {
+  "focus": "snowman drawing",
+  "slug": "snowman-drawing",
+  "category": "seasonal-drawings",
+  "difficulty": "beginner",
+  "priority": 30
+ },
+ {
+  "focus": "dragon drawing",
+  "slug": "dragon-drawing",
+  "category": "fantasy-drawings",
+  "difficulty": "advanced",
+  "priority": 31
+ },
+ {
+  "focus": "unicorn drawing",
+  "slug": "unicorn-drawing",
+  "category": "fantasy-drawings",
+  "difficulty": "intermediate",
+  "priority": 32
+ },
+ {
+  "focus": "heart drawing",
+  "slug": "heart-drawing",
+  "category": "symbol-drawings",
+  "difficulty": "beginner",
+  "priority": 33
+ },
+ {
+  "focus": "star drawing",
+  "slug": "star-drawing",
+  "category": "symbol-drawings",
+  "difficulty": "beginner",
+  "priority": 34
+ },
+ {
+  "focus": "eye drawing",
+  "slug": "eye-drawing",
+  "category": "symbol-drawings",
+  "difficulty": "intermediate",
+  "priority": 35
+ },
+ {
+  "focus": "fire drawing",
+  "slug": "fire-drawing",
+  "category": "nature-drawings",
+  "difficulty": "beginner",
+  "priority": 36
+ },
+ {
+  "focus": "skull drawing",
+  "slug": "skull-drawing",
+  "category": "symbol-drawings",
+  "difficulty": "beginner",
+  "priority": 37
+ },
+ {
+  "focus": "turkey drawing",
+  "slug": "turkey-drawing",
+  "category": "bird-drawings",
+  "difficulty": "beginner",
+  "priority": 38
+ },
+ {
+  "focus": "hello kitty drawing",
+  "slug": "hello-kitty-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 39
+ },
+ {
+  "focus": "deer drawing",
+  "slug": "deer-drawing",
+  "category": "animal-drawings",
+  "difficulty": "intermediate",
+  "priority": 40
+ },
+ {
+  "focus": "snake drawing",
+  "slug": "snake-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 41
+ },
+ {
+  "focus": "turtle drawing",
+  "slug": "turtle-drawing",
+  "category": "sea-animal-drawings",
+  "difficulty": "beginner",
+  "priority": 42
+ },
+ {
+  "focus": "sun drawing",
+  "slug": "sun-drawing",
+  "category": "nature-drawings",
+  "difficulty": "beginner",
+  "priority": 43
+ },
+ {
+  "focus": "frog drawing",
+  "slug": "frog-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 44
+ },
+ {
+  "focus": "monkey drawing",
+  "slug": "monkey-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 45
+ },
+ {
+  "focus": "basketball drawing",
+  "slug": "basketball-drawing",
+  "category": "sports-drawings",
+  "difficulty": "beginner",
+  "priority": 46
+ },
+ {
+  "focus": "jellyfish drawing",
+  "slug": "jellyfish-drawing",
+  "category": "sea-animal-drawings",
+  "difficulty": "beginner",
+  "priority": 47
+ },
+ {
+  "focus": "wolf drawing",
+  "slug": "wolf-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 48
+ },
+ {
+  "focus": "elephant drawing",
+  "slug": "elephant-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 49
+ },
+ {
+  "focus": "tiger drawing",
+  "slug": "tiger-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 50
+ },
+ {
+  "focus": "penguin drawing",
+  "slug": "penguin-drawing",
+  "category": "bird-drawings",
+  "difficulty": "beginner",
+  "priority": 51
+ },
+ {
+  "focus": "spider drawing",
+  "slug": "spider-drawing",
+  "category": "insect-drawings",
+  "difficulty": "beginner",
+  "priority": 52
+ },
+ {
+  "focus": "lily drawing",
+  "slug": "lily-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 53
+ },
+ {
+  "focus": "cherry blossom drawing",
+  "slug": "cherry-blossom-drawing",
+  "category": "flower-drawings",
+  "difficulty": "beginner",
+  "priority": 54
+ },
+ {
+  "focus": "giraffe drawing",
+  "slug": "giraffe-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 55
+ },
+ {
+  "focus": "teddy bear drawing",
+  "slug": "teddy-bear-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 56
+ },
+ {
+  "focus": "rat drawing",
+  "slug": "rat-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 57
+ },
+ {
+  "focus": "mouse drawing",
+  "slug": "mouse-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 58
+ },
+ {
+  "focus": "goat drawing",
+  "slug": "goat-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 59
+ },
+ {
+  "focus": "alligator drawing",
+  "slug": "alligator-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 60
+ },
+ {
+  "focus": "squirrel drawing",
+  "slug": "squirrel-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 61
+ },
+ {
+  "focus": "red panda drawing",
+  "slug": "red-panda-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 62
+ },
+ {
+  "focus": "gorilla drawing",
+  "slug": "gorilla-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 63
+ },
+ {
+  "focus": "lizard drawing",
+  "slug": "lizard-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 64
+ },
+ {
+  "focus": "cheetah drawing",
+  "slug": "cheetah-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 65
+ },
+ {
+  "focus": "pig drawing",
+  "slug": "pig-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 66
+ },
+ {
+  "focus": "sheep drawing",
+  "slug": "sheep-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 67
+ },
+ {
+  "focus": "otter drawing",
+  "slug": "otter-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 68
+ },
+ {
+  "focus": "raccoon drawing",
+  "slug": "raccoon-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 69
+ },
+ {
+  "focus": "sloth drawing",
+  "slug": "sloth-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 70
+ },
+ {
+  "focus": "hippo drawing",
+  "slug": "hippo-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 71
+ },
+ {
+  "focus": "hamster drawing",
+  "slug": "hamster-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 72
+ },
+ {
+  "focus": "camel drawing",
+  "slug": "camel-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 73
+ },
+ {
+  "focus": "zebra drawing",
+  "slug": "zebra-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 74
+ },
+ {
+  "focus": "toad drawing",
+  "slug": "toad-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 75
+ },
+ {
+  "focus": "bull drawing",
+  "slug": "bull-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 76
+ },
+ {
+  "focus": "koala drawing",
+  "slug": "koala-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 77
+ },
+ {
+  "focus": "coyote drawing",
+  "slug": "coyote-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 78
+ },
+ {
+  "focus": "hedgehog drawing",
+  "slug": "hedgehog-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 79
+ },
+ {
+  "focus": "t rex drawing",
+  "slug": "t-rex-drawing",
+  "category": "animal-drawings",
+  "difficulty": "beginner",
+  "priority": 80
+ }
 ]
