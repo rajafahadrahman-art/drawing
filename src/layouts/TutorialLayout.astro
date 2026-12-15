@@ -7,6 +7,8 @@ import TutorialSteps from '../components/tutorials/TutorialSteps.astro';
 import WorksheetBlock from '../components/worksheets/WorksheetBlock.astro';
 import RelatedTutorials from '../components/tutorials/RelatedTutorials.astro';
 import FaqSection from '../components/common/FaqSection.astro';
+import AffiliateProducts from '../components/tutorials/AffiliateProducts.astro';
+import { SIDEBAR_PRODUCTS, MID_PRODUCTS, affiliateUrl, productForMaterial } from '../data/affiliate-products';
 import { SITE, CATEGORY_META } from '../data/site';
 import { getCollection } from 'astro:content';
 import '../styles/tutorials.css';
@@ -187,10 +189,30 @@ const jsonLd = [
               <section id="materials" class="materials-card">
                 <h2>Materials needed</h2>
                 <ul>
-                  {data.materials.map((item: string) => (
-                    <li>{item}</li>
-                  ))}
+                  {data.materials.map((item: string) => {
+                    const product = productForMaterial(item);
+                    return (
+                      <li>
+                        {item}
+                        {product && (
+                          <a
+                            class="material-cta"
+                            href={affiliateUrl(product.asin)}
+                            target="_blank"
+                            rel="sponsored nofollow noopener"
+                            aria-label={`Buy ${product.name} on Amazon`}
+                          >
+                            Get it on Amazon
+                          </a>
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
+                <p class="affiliate-disclosure">
+                  As an Amazon Associate, Drawinging earns from qualifying purchases made through these links, at
+                  no extra cost to you.
+                </p>
               </section>
 
               <section id="before-you-start">
@@ -202,6 +224,12 @@ const jsonLd = [
                 <h2>Step-by-step tutorial</h2>
                 <TutorialSteps steps={data.steps} images={data.stepImages} focusKeyword={data.focusKeyword} />
               </section>
+
+              <AffiliateProducts
+                products={MID_PRODUCTS}
+                heading="Make your drawing pop with colour"
+                variant="mid"
+              />
 
               {data.finalImage && (
                 <section id="final-drawing">
@@ -336,6 +364,7 @@ const jsonLd = [
             Open preview
           </a>
         </div>
+        <AffiliateProducts products={SIDEBAR_PRODUCTS} heading="Drawing supplies we recommend" variant="sidebar" />
         <div class="sidebar-card">
           <h2>Category</h2>
           <p style="margin-bottom:0.75rem;font-size:0.92rem">
