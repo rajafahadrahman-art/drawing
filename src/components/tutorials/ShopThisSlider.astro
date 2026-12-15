@@ -1,0 +1,88 @@
+---
+import { affiliateUrl, type AffiliateProduct } from '../../data/affiliate-products';
+
+interface Props {
+  products: AffiliateProduct[];
+  id: string;
+}
+
+const { products, id } = Astro.props;
+---
+
+<section class="shop-this" aria-label="Shop This">
+  <h2>Shop This</h2>
+  <div class="shop-this__wrap">
+    <button class="shop-this__arrow shop-this__arrow--prev" type="button" data-shop-prev={id} aria-label="Previous products">
+      &#8249;
+    </button>
+    <div class="shop-this__track" id={id} data-shop-track>
+      {
+        products.map((product) => (
+          <article class="shop-this__card">
+            {product.image && (
+              <a
+                class="shop-this__media"
+                href={affiliateUrl(product.asin)}
+                target="_blank"
+                rel="sponsored nofollow noopener"
+                aria-label={`Shop ${product.name} on Amazon`}
+              >
+                <img src={product.image} alt={product.name} width={400} height={400} loading="lazy" decoding="async" />
+              </a>
+            )}
+            <h3>{product.name}</h3>
+            {(product.price || product.rating) && (
+              <p class="shop-this__meta">
+                {product.price && <span>Approx. {product.price}</span>}
+                {product.rating && <span>&#9733; {product.rating}</span>}
+              </p>
+            )}
+            <a
+              class="shop-this__shop"
+              href={affiliateUrl(product.asin)}
+              target="_blank"
+              rel="sponsored nofollow noopener"
+            >
+              SHOP
+            </a>
+          </article>
+        ))
+      }
+    </div>
+    <button class="shop-this__arrow shop-this__arrow--next" type="button" data-shop-next={id} aria-label="Next products">
+      &#8250;
+    </button>
+  </div>
+  <div class="shop-this__dots" data-shop-dots={id} aria-hidden="true"></div>
+  <p class="affiliate-disclosure">
+    As an Amazon Associate, Drawinging earns from qualifying purchases. Prices change on Amazon, so check the
+    current price there.
+  </p>
+</section>
+
+<script>
+  document.querySelectorAll('[data-shop-track]').forEach((track) => {
+    const el = track as HTMLElement;
+    const id = el.id;
+    const prev = document.querySelector(`[data-shop-prev="${id}"]`) as HTMLButtonElement | null;
+    const next = document.querySelector(`[data-shop-next="${id}"]`) as HTMLButtonElement | null;
+    const dotsWrap = document.querySelector(`[data-shop-dots="${id}"]`) as HTMLElement | null;
+    const pageCount = () => Math.max(1, Math.ceil(el.scrollWidth / el.clientWidth));
+    const page = () => Math.round(el.scrollLeft / el.clientWidth);
+    const renderDots = () => {
+      if (!dotsWrap) return;
+      dotsWrap.innerHTML = '';
+      for (let i = 0; i < pageCount(); i++) {
+        const dot = document.createElement('span');
+        if (i === page()) dot.className = 'is-active';
+        dotsWrap.appendChild(dot);
+      }
+    };
+    const go = (dir: number) => el.scrollBy({ left: dir * el.clientWidth, behavior: 'smooth' });
+    prev?.addEventListener('click', () => go(-1));
+    next?.addEventListener('click', () => go(1));
+    el.addEventListener('scroll', () => requestAnimationFrame(renderDots), { passive: true });
+    window.addEventListener('resize', renderDots);
+    renderDots();
+  });
+</script>

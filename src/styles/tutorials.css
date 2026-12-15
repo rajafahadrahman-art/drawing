@@ -535,3 +535,45 @@
   justify-self: stretch;
   text-align: center;
 }
+
+/* "Shop This" sliding product row (like the reference screenshot, site colours) */
+.shop-this { margin-block: 1.75rem; }
+.shop-this h2 { font-size: 1.5rem; margin-bottom: 0.9rem; color: #27364b; }
+.shop-this__wrap { position: relative; }
+.shop-this__track {
+  display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding: 0.25rem 0.25rem 0.75rem; scrollbar-width: none;
+}
+.shop-this__track::-webkit-scrollbar { display: none; }
+.shop-this__card {
+  flex: 0 0 calc((100% - 2rem) / 3); scroll-snap-align: start;
+  background: #fff; border: 2px solid #27364b22; border-radius: 18px;
+  padding: 1rem; display: grid; gap: 0.6rem; text-align: center;
+  box-shadow: 0 6px 18px #27364b14;
+}
+.shop-this__media { display: block; background: #fff; border-radius: 12px; overflow: hidden; }
+.shop-this__media img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; transition: transform 0.25s ease; }
+.shop-this__card:hover .shop-this__media img { transform: scale(1.05); }
+.shop-this__card h3 { font-size: 0.98rem; line-height: 1.35; margin: 0; color: #27364b; }
+.shop-this__meta { margin: 0; font-size: 0.85rem; font-weight: 700; color: #27364b; display: grid; gap: 0.15rem; }
+.shop-this__shop {
+  margin-top: auto; justify-self: center; background: #ff765e; color: #fff;
+  font-weight: 800; letter-spacing: 0.08em; text-decoration: none;
+  padding: 0.65rem 2rem; border-radius: 999px;
+}
+.shop-this__shop:hover { background: #27364b; }
+.shop-this__arrow {
+  position: absolute; top: 42%; z-index: 2; width: 42px; height: 42px;
+  border-radius: 50%; border: 2px solid #27364b33; background: #fff9f0;
+  color: #27364b; font-size: 1.5rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 4px 12px #27364b22;
+}
+.shop-this__arrow--prev { left: -14px; }
+.shop-this__arrow--next { right: -14px; }
+.shop-this__dots { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.35rem; }
+.shop-this__dots span { width: 9px; height: 9px; border-radius: 50%; background: #27364b33; }
+.shop-this__dots span.is-active { background: #ff765e; width: 11px; height: 11px; }
+@media (max-width: 640px) {
+  .shop-this__card { flex-basis: 72%; }
+  .shop-this__arrow { display: none; }
+}

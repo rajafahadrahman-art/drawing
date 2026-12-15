@@ -36,6 +36,7 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     id: 'crayolaTwistables',
     name: 'Crayola Twistables Colored Pencils, 50 Count',
     asin: 'B07D4RN9NH',
+    image: '/images/affiliate/twistables.webp',
     benefit: 'No sharpening needed, twist up and colour. Great for kids.',
     price: '$14.30',
     rating: '4.7 (28,921 ratings)',
@@ -44,6 +45,7 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     id: 'prismacolor',
     name: 'Prismacolor Premier Colored Pencils, 24 Count',
     asin: 'B00006IEEU',
+    image: '/images/affiliate/prismacolor-24.webp',
     benefit: 'Soft, creamy cores that blend beautifully for shading.',
     price: '$24.99',
   },
@@ -83,12 +85,14 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     id: 'drawBook',
     name: 'How to Draw Everything: 600 Simple Step-by-Step Drawings for Kids',
     asin: 'B0BFV6D5FB',
+    image: '/images/affiliate/how-to-draw-600.webp',
     benefit: '600 cute things to draw, a favourite beginner drawing book.',
   },
   artCase: {
     id: 'artCase',
     name: 'Crayola Inspiration Art Case, 140 Pieces',
     asin: 'B00CI6J5JQ',
+    image: '/images/affiliate/crayola-art-case.webp',
     benefit: 'Crayons, markers, pencils and paper in one carry case.',
     price: '$26.99',
     rating: '4.8 stars',
@@ -97,6 +101,7 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     id: 'tonedPad',
     name: 'Strathmore 400 Series Toned Tan Sketch Pad 9" x 12"',
     asin: 'B008D2TU76',
+    image: '/images/affiliate/toned-tan-pad.webp',
     benefit: 'Warm tan paper that makes white highlights pop.',
     price: '$11.61',
   },
@@ -104,6 +109,7 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     id: 'fuxiSketchbook',
     name: 'Fuxi 9" x 12" Sketch Book, 100 Sheets, Spiral Bound',
     asin: 'B08TLK1ZSV',
+    image: '/images/affiliate/fuxi-sketchbook.webp',
     benefit: 'Thick 100gsm pages that handle pencils, pens and markers.',
     price: '$13.99',
     rating: '4.8 (17,570 ratings)',
@@ -145,6 +151,81 @@ PRODUCTS.workbook = {
   benefit: 'Step-by-step drawing workbook with practice space on every page.',
   rating: '#1 in Children\'s Drawing Books',
 };
+
+
+PRODUCTS.caliartKit = {
+  id: 'caliartKit',
+  name: 'Caliart 176-Piece Art Supplies Sketching Kit with Sketch Book',
+  asin: 'B0B7N2Q1NQ',
+  image: '/images/affiliate/caliart-kit.webp',
+  benefit: 'Graphite, coloured, charcoal, watercolour and metallic pencils plus a 100-sheet 3-colour sketch book.',
+  price: '$37.99',
+  rating: '4.8 (4,468 ratings)',
+};
+PRODUCTS.dluckySet = {
+  id: 'dluckySet',
+  name: 'DLUCKY 208-Piece Art Set with Double-Sided Trifold Easel',
+  asin: 'B09NR6PR37',
+  image: '/images/affiliate/dlucky-art-set.webp',
+  benefit: 'Crayons, coloured pencils, oil pastels and watercolour pens in a case that folds into an easel.',
+  price: '$29.99',
+  rating: '4.6 (1,764 ratings)',
+};
+PRODUCTS.castle100 = {
+  id: 'castle100',
+  name: 'Castle Art Supplies 100-Piece Drawing and Sketching Set',
+  asin: 'B096W4YVLV',
+  image: '/images/affiliate/castle-100-set.webp',
+  benefit: 'Graphite, charcoal, pastel, metallic and water-soluble pencils with fineliners in a travel case.',
+  price: '$79.99',
+  rating: '4.7 (1,136 ratings)',
+};
+PRODUCTS.lightPad = {
+  id: 'lightPad',
+  name: 'LitEnergy A4 LED Light Pad for Tracing and Drawing',
+  asin: 'B07H7FLJX1',
+  image: '/images/affiliate/light-pad.webp',
+  benefit: 'Ultra-thin USB light board that makes tracing and copying drawings easy.',
+  price: '$19.98',
+  rating: '4.5 (25,797 ratings)',
+};
+PRODUCTS.watercolor = {
+  id: 'watercolor',
+  name: 'ARTISTRO 50-Color Watercolor Paint Set with Palette and Brush Pens',
+  asin: 'B0GZY7XXZ9',
+  image: '/images/affiliate/watercolor-set.webp',
+  benefit: '50 vivid colours in a portable metal tin with brushes and mixing palette.',
+  price: '$16.97',
+  rating: '4.7 (12,065 ratings)',
+};
+PRODUCTS.crayola100 = {
+  id: 'crayola100',
+  name: 'Crayola Colored Pencils, 100 Count',
+  asin: 'B07MM2T4S8',
+  image: '/images/affiliate/crayola-100-pencils.webp',
+  benefit: '100 pre-sharpened colours, a big rainbow set for colouring every drawing.',
+  rating: '4.7 stars',
+};
+
+// "Shop This" slider near the top of the tutorial (after materials)
+export const SHOP_THIS_TOP = [
+  PRODUCTS.caliartKit,
+  PRODUCTS.dluckySet,
+  PRODUCTS.castle100,
+  PRODUCTS.artCase,
+  PRODUCTS.prismacolor,
+  PRODUCTS.drawBook,
+];
+
+// "Shop This" slider midway through the steps
+export const SHOP_THIS_MIDSTEP = [
+  PRODUCTS.lightPad,
+  PRODUCTS.watercolor,
+  PRODUCTS.crayola100,
+  PRODUCTS.fuxiSketchbook,
+  PRODUCTS.tonedPad,
+  PRODUCTS.crayolaTwistables,
+];
 
 // Sidebar picks (sticky card on tutorial pages) — higher-value kits first
 export const SIDEBAR_PRODUCTS = [PRODUCTS.prinaKit, PRODUCTS.castle72, PRODUCTS.sketchbook];
