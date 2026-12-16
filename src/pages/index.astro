@@ -3,9 +3,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SearchPanel from '../components/search/SearchPanel.astro';
 import TutorialCard from '../components/tutorials/TutorialCard.astro';
 import FaqSection from '../components/common/FaqSection.astro';
+import ShopThisSlider from '../components/tutorials/ShopThisSlider.astro';
+import AffiliateProducts from '../components/tutorials/AffiliateProducts.astro';
+import {
+  HOME_SHOP_POPULAR,
+  HOME_SHOP_MIDDLE,
+  HOME_SHOP_SIDEBAR,
+  HOME_SHOP_FOOTER,
+} from '../data/affiliate-products';
 import { SITE, CATEGORY_META, LEARN_GUIDES } from '../data/site';
 import { getCollection } from 'astro:content';
 import '../styles/homepage.css';
+import '../styles/affiliate.css';
 
 const tutorials = await getCollection('tutorials', ({ data }) => !data.draft);
 const bySlug = (slug: string) => tutorials.find((t) => t.data.slug === slug);
@@ -150,6 +159,12 @@ const jsonLd = [
     </div>
   </section>
 
+  <section class="home-shop-section" aria-label="Recommended drawing supplies">
+    <div class="container">
+      <ShopThisSlider products={HOME_SHOP_POPULAR} id="home-shop-popular" />
+    </div>
+  </section>
+
   <section class="section section--surface" id="categories">
     <div class="container">
       <div class="section__header">
@@ -230,6 +245,12 @@ const jsonLd = [
     </div>
   </section>
 
+  <section class="home-shop-section" aria-label="More drawing supplies">
+    <div class="container">
+      <ShopThisSlider products={HOME_SHOP_MIDDLE} id="home-shop-middle" />
+    </div>
+  </section>
+
   <section class="section">
     <div class="container">
       <div class="section__header">
@@ -266,14 +287,27 @@ const jsonLd = [
 
   <section class="section">
     <div class="container">
-      <div class="section__header">
-        <p class="section__eyebrow">New</p>
-        <h2 class="section__title">Latest tutorials</h2>
+      <div class="home-latest-layout">
+        <div class="home-latest-main">
+          <div class="section__header">
+            <p class="section__eyebrow">New</p>
+            <h2 class="section__title">Latest tutorials</h2>
+          </div>
+          <div class="card-grid">
+            {latest.map((t) => <TutorialCard tutorial={t} />)}
+          </div>
+          <p class="section-cta"><a class="btn btn--secondary" href="/drawing-tutorials/">View all tutorials</a></p>
+        </div>
+        <aside class="home-shop-rail" aria-label="Recommended drawing kits">
+          <div class="home-shop-rail__sticky">
+            <AffiliateProducts
+              products={HOME_SHOP_SIDEBAR}
+              heading="Drawing kits we recommend"
+              variant="sidebar"
+            />
+          </div>
+        </aside>
       </div>
-      <div class="card-grid">
-        {latest.map((t) => <TutorialCard tutorial={t} />)}
-      </div>
-      <p class="section-cta"><a class="btn btn--secondary" href="/drawing-tutorials/">View all tutorials</a></p>
     </div>
   </section>
 
@@ -299,6 +333,12 @@ const jsonLd = [
         <h2 class="section__title">Homepage FAQs</h2>
       </div>
       <FaqSection faqs={homepageFaqs} />
+    </div>
+  </section>
+
+  <section class="home-shop-section" aria-label="Drawing supplies to stock up on">
+    <div class="container">
+      <ShopThisSlider products={HOME_SHOP_FOOTER} id="home-shop-footer" />
     </div>
   </section>
 </BaseLayout>

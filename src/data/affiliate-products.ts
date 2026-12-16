@@ -233,14 +233,95 @@ export const SIDEBAR_PRODUCTS = [PRODUCTS.prinaKit, PRODUCTS.castle72, PRODUCTS.
 // Mid-scroll picks (after the steps, before the final drawing)
 export const MID_PRODUCTS = [PRODUCTS.crayons, PRODUCTS.ohuhuMarkers, PRODUCTS.workbook];
 
-// Match a materials-list item to a product, if one fits.
-export function productForMaterial(item: string): AffiliateProduct | undefined {
+// Homepage sections: 4 sections, every product different, no repeats.
+// 1 below Popular guides, 2 middle of the homepage, 3 sidebar rail beside
+// Latest tutorials, 4 above the footer. Together they use the full
+// 18-product imaged pool exactly once.
+export const HOME_SHOP_POPULAR = [
+  PRODUCTS.caliartKit,
+  PRODUCTS.castle72,
+  PRODUCTS.artCase,
+  PRODUCTS.prismacolor,
+  PRODUCTS.drawBook,
+];
+export const HOME_SHOP_MIDDLE = [
+  PRODUCTS.dluckySet,
+  PRODUCTS.ohuhuMarkers,
+  PRODUCTS.crayons,
+  PRODUCTS.workbook,
+  PRODUCTS.lightPad,
+];
+export const HOME_SHOP_SIDEBAR = [PRODUCTS.prinaKit, PRODUCTS.castle100];
+export const HOME_SHOP_FOOTER = [
+  PRODUCTS.sketchbook,
+  PRODUCTS.fuxiSketchbook,
+  PRODUCTS.tonedPad,
+  PRODUCTS.crayolaTwistables,
+  PRODUCTS.crayola100,
+  PRODUCTS.watercolor,
+];
+
+// Tutorial rotation: rotate the 18-product imaged pool by a slug hash so
+// different tutorials show different products, then slice it into disjoint
+// sections (top slider 6, mid-steps slider 6, sidebar 3, after-steps 3).
+// No product repeats across sections on the same page.
+const ROTATION_POOL = [
+  PRODUCTS.caliartKit,
+  PRODUCTS.crayons,
+  PRODUCTS.prinaKit,
+  PRODUCTS.lightPad,
+  PRODUCTS.artCase,
+  PRODUCTS.sketchbook,
+  PRODUCTS.castle100,
+  PRODUCTS.crayolaTwistables,
+  PRODUCTS.dluckySet,
+  PRODUCTS.workbook,
+  PRODUCTS.castle72,
+  PRODUCTS.fuxiSketchbook,
+  PRODUCTS.ohuhuMarkers,
+  PRODUCTS.tonedPad,
+  PRODUCTS.prismacolor,
+  PRODUCTS.watercolor,
+  PRODUCTS.drawBook,
+  PRODUCTS.crayola100,
+];
+
+export interface TutorialProductSections {
+  top: AffiliateProduct[];
+  midStep: AffiliateProduct[];
+  sidebar: AffiliateProduct[];
+  afterSteps: AffiliateProduct[];
+  shownIds: Set<string>;
+}
+
+export function productsForTutorial(slug: string): TutorialProductSections {
+  let hash = 0;
+  for (let i = 0; i < slug.length; i++) hash = (hash * 31 + slug.charCodeAt(i)) >>> 0;
+  const offset = hash % ROTATION_POOL.length;
+  const rotated = [...ROTATION_POOL.slice(offset), ...ROTATION_POOL.slice(0, offset)];
+  const sections = {
+    top: rotated.slice(0, 6),
+    midStep: rotated.slice(6, 12),
+    sidebar: rotated.slice(12, 15),
+    afterSteps: rotated.slice(15, 18),
+  };
+  return { ...sections, shownIds: new Set(rotated.map((p) => p.id)) };
+}
+
+// Match a materials-list item to a product, if one fits. Products already
+// shown in a card section on the same page are skipped so nothing repeats.
+export function productForMaterial(
+  item: string,
+  shownIds?: Set<string>,
+): AffiliateProduct | undefined {
   const text = item.toLowerCase();
-  if (text.includes('colored pencil') || text.includes('colour')) return PRODUCTS.crayolaTwistables;
-  if (text.includes('pencil')) return PRODUCTS.graphiteSet;
-  if (text.includes('fineliner') || text.includes('marker') || /\bpen\b/.test(text)) return PRODUCTS.micronPens;
-  if (text.includes('eraser')) return PRODUCTS.eraser;
-  if (text.includes('sharpener')) return PRODUCTS.sharpener;
-  if (text.includes('paper') || text.includes('sketchbook') || text.includes('pad')) return PRODUCTS.sketchbook;
-  return undefined;
+  let product: AffiliateProduct | undefined;
+  if (text.includes('colored pencil') || text.includes('colour')) product = PRODUCTS.crayolaTwistables;
+  else if (text.includes('pencil')) product = PRODUCTS.graphiteSet;
+  else if (text.includes('fineliner') || text.includes('marker') || /\bpen\b/.test(text)) product = PRODUCTS.micronPens;
+  else if (text.includes('eraser')) product = PRODUCTS.eraser;
+  else if (text.includes('sharpener')) product = PRODUCTS.sharpener;
+  else if (text.includes('paper') || text.includes('sketchbook') || text.includes('pad')) product = PRODUCTS.sketchbook;
+  if (product && shownIds?.has(product.id)) return undefined;
+  return product;
 }

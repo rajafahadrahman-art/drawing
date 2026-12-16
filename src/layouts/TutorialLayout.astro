@@ -9,10 +9,11 @@ import RelatedTutorials from '../components/tutorials/RelatedTutorials.astro';
 import FaqSection from '../components/common/FaqSection.astro';
 import AffiliateProducts from '../components/tutorials/AffiliateProducts.astro';
 import ShopThisSlider from '../components/tutorials/ShopThisSlider.astro';
-import { SIDEBAR_PRODUCTS, MID_PRODUCTS, SHOP_THIS_TOP, SHOP_THIS_MIDSTEP, affiliateUrl, productForMaterial } from '../data/affiliate-products';
+import { productsForTutorial, affiliateUrl, productForMaterial } from '../data/affiliate-products';
 import { SITE, CATEGORY_META } from '../data/site';
 import { getCollection } from 'astro:content';
 import '../styles/tutorials.css';
+import '../styles/affiliate.css';
 
 interface Props {
   tutorial: any;
@@ -25,6 +26,7 @@ const all = await getCollection('tutorials', ({ data }) => !data.draft);
 const related = all.filter((t) => data.relatedTutorials.includes(t.data.slug));
 const { Content, headings = [] } = await render(tutorial);
 const useBody = Boolean(data.useArticleBody);
+const productSections = productsForTutorial(data.slug);
 
 const tocItems = [
   { href: '#overview', label: 'Overview' },
@@ -182,8 +184,17 @@ const jsonLd = [
 
         {
           useBody ? (
-            <div class="article-body prose">
-              <Content />
+            <div class="prose">
+              <ShopThisSlider products={productSections.top} id="shop-this-top" />
+              <div class="article-body">
+                <Content />
+              </div>
+              <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
+              <AffiliateProducts
+                products={productSections.afterSteps}
+                heading="Make your drawing pop with colour"
+                variant="mid"
+              />
             </div>
           ) : (
             <div class="prose">
@@ -191,7 +202,7 @@ const jsonLd = [
                 <h2>Materials needed</h2>
                 <ul>
                   {data.materials.map((item: string) => {
-                    const product = productForMaterial(item);
+                    const product = productForMaterial(item, productSections.shownIds);
                     return (
                       <li>
                         {item}
@@ -221,7 +232,7 @@ const jsonLd = [
                 <p>{data.beforeYouStart}</p>
               </section>
 
-              <ShopThisSlider products={SHOP_THIS_TOP} id="shop-this-top" />
+              <ShopThisSlider products={productSections.top} id="shop-this-top" />
 
               <section id="steps">
                 <h2>Step-by-step tutorial</h2>
@@ -231,7 +242,7 @@ const jsonLd = [
                   focusKeyword={data.focusKeyword}
                   total={data.steps.length}
                 />
-                <ShopThisSlider products={SHOP_THIS_MIDSTEP} id="shop-this-midstep" />
+                <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
                 <TutorialSteps
                   steps={data.steps.slice(Math.ceil(data.steps.length / 2))}
                   images={data.stepImages}
@@ -242,7 +253,7 @@ const jsonLd = [
               </section>
 
               <AffiliateProducts
-                products={MID_PRODUCTS}
+                products={productSections.afterSteps}
                 heading="Make your drawing pop with colour"
                 variant="mid"
               />
@@ -380,7 +391,7 @@ const jsonLd = [
             Open preview
           </a>
         </div>
-        <AffiliateProducts products={SIDEBAR_PRODUCTS} heading="Drawing supplies we recommend" variant="sidebar" />
+        <AffiliateProducts products={productSections.sidebar} heading="Drawing supplies we recommend" variant="sidebar" />
         <div class="sidebar-card">
           <h2>Category</h2>
           <p style="margin-bottom:0.75rem;font-size:0.92rem">
