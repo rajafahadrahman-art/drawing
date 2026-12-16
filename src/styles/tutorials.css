@@ -210,6 +210,15 @@
   .tutorial-sidebar {
     position: sticky;
     top: calc(var(--header-height) + 1rem);
+    /* Sidebar is taller than the viewport (TOC + worksheet + affiliate
+       cards): cap it and let it scroll itself so it never covers or
+       blocks the content column beside it. */
+    max-height: calc(100vh - var(--header-height) - 2rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    min-width: 0;
+    z-index: 1;
   }
 
   .toc-desktop {
@@ -446,6 +455,7 @@
   border: 2px solid var(--border);
   border-radius: var(--radius-md);
   padding: 1rem;
+  min-width: 0;
   display: grid;
   gap: 0.5rem;
   align-content: start;
@@ -536,17 +546,22 @@
   text-align: center;
 }
 
-/* "Shop This" sliding product row (like the reference screenshot, site colours) */
-.shop-this { margin-block: 1.75rem; }
+/* "Shop This" sliding product row (like the reference screenshot, site colours).
+   Containment: .prose is a grid, so without min-width: 0 the slider's
+   min-content stretched the whole content column past the article width
+   and under the sticky sidebar. Keep the slider inside its column. */
+.tutorial-main .prose > * { min-width: 0; }
+.shop-this { margin-block: 1.75rem; min-width: 0; max-width: 100%; }
 .shop-this h2 { font-size: 1.5rem; margin-bottom: 0.9rem; color: #27364b; }
-.shop-this__wrap { position: relative; }
+.shop-this__wrap { position: relative; min-width: 0; max-width: 100%; }
 .shop-this__track {
   display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
   padding: 0.25rem 0.25rem 0.75rem; scrollbar-width: none;
+  min-width: 0; max-width: 100%;
 }
 .shop-this__track::-webkit-scrollbar { display: none; }
 .shop-this__card {
-  flex: 0 0 calc((100% - 2rem) / 3); scroll-snap-align: start;
+  flex: 0 0 calc((100% - 2rem) / 3); min-width: 0; scroll-snap-align: start;
   background: #fff; border: 2px solid #27364b22; border-radius: 18px;
   padding: 1rem; display: grid; gap: 0.6rem; text-align: center;
   box-shadow: 0 6px 18px #27364b14;
@@ -568,8 +583,9 @@
   color: #27364b; font-size: 1.5rem; line-height: 1; cursor: pointer;
   box-shadow: 0 4px 12px #27364b22;
 }
-.shop-this__arrow--prev { left: -14px; }
-.shop-this__arrow--next { right: -14px; }
+/* Arrows sit inside the slider so they never slide under the sidebar. */
+.shop-this__arrow--prev { left: 0.25rem; }
+.shop-this__arrow--next { right: 0.25rem; }
 .shop-this__dots { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.35rem; }
 .shop-this__dots span { width: 9px; height: 9px; border-radius: 50%; background: #27364b33; }
 .shop-this__dots span.is-active { background: #ff765e; width: 11px; height: 11px; }
