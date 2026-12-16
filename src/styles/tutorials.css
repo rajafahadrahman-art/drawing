@@ -547,10 +547,46 @@
 }
 
 /* "Shop This" sliding product row (like the reference screenshot, site colours).
-   Containment: .prose is a grid, so without min-width: 0 the slider's
-   min-content stretched the whole content column past the article width
-   and under the sticky sidebar. Keep the slider inside its column. */
-.tutorial-main .prose > * { min-width: 0; }
+   Containment (root cause of the sidebar overlap): .tutorial-shell, .prose
+   and friends are grids with implicit auto columns, which size to the widest
+   child's max-content. The slider's card row is very wide, so the auto column
+   stretched the whole content column past the article width and under the
+   sticky sidebar (step cards, tips and worksheet sections went with it).
+   Pin every grid on the page to minmax(0, 1fr) columns and cap children at
+   100% so content can never run under the sidebar. */
+.tutorial-shell,
+.tutorial-layout,
+.tutorial-main .prose,
+.tutorial-main .article-body,
+.tutorial-sidebar,
+.tutorial-hero,
+.step,
+.worksheet-panel,
+.affiliate-block,
+.shop-this__card {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 1100px) {
+  .tutorial-layout {
+    grid-template-columns: minmax(0, var(--article-width)) minmax(0, var(--sidebar-width));
+  }
+}
+@media (min-width: 640px) {
+  .worksheet-panel { grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); }
+  .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) {
+  .related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.tutorial-main,
+.tutorial-main > *,
+.tutorial-main .prose > *,
+.tutorial-main .article-body > *,
+.tutorial-sidebar > *,
+.tutorial-layout > * {
+  min-width: 0;
+  max-width: 100%;
+}
 .shop-this { margin-block: 1.75rem; min-width: 0; max-width: 100%; }
 .shop-this h2 { font-size: 1.5rem; margin-bottom: 0.9rem; color: #27364b; }
 .shop-this__wrap { position: relative; min-width: 0; max-width: 100%; }
