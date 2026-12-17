@@ -1,7 +1,7 @@
 // Amazon Associates affiliate products for drawinging.com.
 // Every link carries Fateh's Associates tag only. Prices are approximate
 // (verified Dec 2026) and change on Amazon; cards say so.
-export const AFFILIATE_TAG = 'raja0e7a-20';
+export const AFFILIATE_TAG = 'neeso-20';
 
 export interface AffiliateProduct {
   id: string;
@@ -37,7 +37,7 @@ export const PRODUCTS: Record<string, AffiliateProduct> = {
     name: 'Crayola Twistables Colored Pencils, 50 Count',
     asin: 'B07D4RN9NH',
     image: '/images/affiliate/twistables.webp',
-    benefit: 'No sharpening needed, twist up and colour. Great for kids.',
+    benefit: 'No sharpening needed, twist up and colour. Great for beginners and families.',
     price: '$14.30',
     rating: '4.7 (28,921 ratings)',
   },
@@ -149,7 +149,6 @@ PRODUCTS.workbook = {
   asin: 'B0CNQ5X4Y1',
     image: '/images/affiliate/drawing-workbook.webp',
   benefit: 'Step-by-step drawing workbook with practice space on every page.',
-  rating: '#1 in Children\'s Drawing Books',
 };
 
 
