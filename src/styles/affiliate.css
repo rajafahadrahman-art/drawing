@@ -1,0 +1,178 @@
+/* Amazon affiliate placements shared by homepage and tutorial pages.
+   Containment rule: every grid/flex ancestor of a slider must use
+   minmax(0, 1fr) / min-width: 0 so the wide card row can never stretch
+   a content column under a sidebar (previous overlap bug). */
+/* Amazon affiliate placements: sidebar card, mid-scroll block, materials links */
+.affiliate-block {
+  background: var(--sunny-soft);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.35rem;
+  margin-block: 1.5rem;
+}
+
+.affiliate-block--sidebar {
+  margin-block: 0;
+  background: var(--white);
+  border-color: var(--border);
+}
+
+.affiliate-block h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.affiliate-block--sidebar h2 {
+  font-size: 1rem;
+  margin-bottom: 0.65rem;
+}
+
+.affiliate-grid {
+  display: grid;
+  gap: 0.85rem;
+}
+
+@media (min-width: 640px) {
+  .affiliate-block--mid .affiliate-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.affiliate-card {
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  min-width: 0;
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+}
+
+.affiliate-card h3 {
+  font-size: 1rem;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.affiliate-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.affiliate-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+  font-weight: 700;
+  color: var(--ink) !important;
+}
+
+.affiliate-card__price {
+  color: var(--cta-dark);
+}
+
+.affiliate-card__cta {
+  justify-self: start;
+  text-decoration: none;
+}
+
+.affiliate-disclosure {
+  margin: 0.85rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.materials-card li {
+  margin-block: 0.35rem;
+}
+
+.material-link {
+  font-weight: 700;
+  color: var(--cta-dark);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.material-cta {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.15rem 0.7rem;
+  border-radius: 999px;
+  background: var(--cta);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.material-cta:hover {
+  background: var(--cta-dark);
+}
+
+.affiliate-card__media {
+  display: block;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid var(--border);
+  background: #fff9f0;
+}
+
+.affiliate-card__media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.affiliate-card__cta {
+  margin-top: auto;
+  justify-self: stretch;
+  text-align: center;
+}
+
+.shop-this { margin-block: 1.75rem; min-width: 0; max-width: 100%; }
+.shop-this h2 { font-size: 1.5rem; margin-bottom: 0.9rem; color: #27364b; }
+.shop-this__wrap { position: relative; min-width: 0; max-width: 100%; }
+.shop-this__track {
+  display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding: 0.25rem 0.25rem 0.75rem; scrollbar-width: none;
+  min-width: 0; max-width: 100%;
+}
+.shop-this__track::-webkit-scrollbar { display: none; }
+.shop-this__card {
+  flex: 0 0 calc((100% - 2rem) / 3); min-width: 0; scroll-snap-align: start;
+  background: #fff; border: 2px solid #27364b22; border-radius: 18px;
+  padding: 1rem; display: grid; gap: 0.6rem; text-align: center;
+  box-shadow: 0 6px 18px #27364b14;
+}
+.shop-this__media { display: block; background: #fff; border-radius: 12px; overflow: hidden; }
+.shop-this__media img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; display: block; transition: transform 0.25s ease; }
+.shop-this__card:hover .shop-this__media img { transform: scale(1.05); }
+.shop-this__card h3 { font-size: 0.98rem; line-height: 1.35; margin: 0; color: #27364b; }
+.shop-this__meta { margin: 0; font-size: 0.85rem; font-weight: 700; color: #27364b; display: grid; gap: 0.15rem; }
+.shop-this__shop {
+  margin-top: auto; justify-self: center; background: #ff765e; color: #fff;
+  font-weight: 800; letter-spacing: 0.08em; text-decoration: none;
+  padding: 0.65rem 2rem; border-radius: 999px;
+}
+.shop-this__shop:hover { background: #27364b; }
+.shop-this__arrow {
+  position: absolute; top: 42%; z-index: 2; width: 42px; height: 42px;
+  border-radius: 50%; border: 2px solid #27364b33; background: #fff9f0;
+  color: #27364b; font-size: 1.5rem; line-height: 1; cursor: pointer;
+  box-shadow: 0 4px 12px #27364b22;
+}
+/* Arrows sit inside the slider so they never slide under the sidebar. */
+.shop-this__arrow--prev { left: 0.25rem; }
+.shop-this__arrow--next { right: 0.25rem; }
+.shop-this__dots { display: flex; gap: 0.5rem; justify-content: center; margin-top: 0.35rem; }
+.shop-this__dots span { width: 9px; height: 9px; border-radius: 50%; background: #27364b33; }
+.shop-this__dots span.is-active { background: #ff765e; width: 11px; height: 11px; }
+@media (max-width: 640px) {
+  .shop-this__card { flex-basis: 72%; }
+  .shop-this__arrow { display: none; }
+}

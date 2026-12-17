@@ -1,0 +1,54 @@
+---
+import { affiliateUrl, type AffiliateProduct } from '../../data/affiliate-products';
+
+interface Props {
+  products: AffiliateProduct[];
+  heading: string;
+  variant?: 'sidebar' | 'mid';
+}
+
+const { products, heading, variant = 'mid' } = Astro.props;
+---
+
+<section class:list={['affiliate-block', `affiliate-block--${variant}`]} aria-label={heading}>
+  <h2>{heading}</h2>
+  <div class="affiliate-grid">
+    {
+      products.map((product) => (
+        <article class="affiliate-card">
+          {product.image && (
+            <a
+              class="affiliate-card__media"
+              href={affiliateUrl(product.asin)}
+              target="_blank"
+              rel="sponsored nofollow noopener"
+              aria-label={`Shop ${product.name} on Amazon`}
+            >
+              <img src={product.image} alt={product.name} width={400} height={400} loading="lazy" decoding="async" />
+            </a>
+          )}
+          <h3>{product.name}</h3>
+          <p>{product.benefit}</p>
+          {(product.price || product.rating) && (
+            <p class="affiliate-card__meta">
+              {product.price && <span class="affiliate-card__price">Approx. {product.price}</span>}
+              {product.rating && <span>★ {product.rating}</span>}
+            </p>
+          )}
+          <a
+            class="btn btn--primary btn--sm affiliate-card__cta"
+            href={affiliateUrl(product.asin)}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+          >
+            Shop Now
+          </a>
+        </article>
+      ))
+    }
+  </div>
+  <p class="affiliate-disclosure">
+    As an Amazon Associate, Drawinging earns from qualifying purchases. Prices change on Amazon, so check the
+    current price there. Buying through these links supports our free tutorials at no extra cost to you.
+  </p>
+</section>
