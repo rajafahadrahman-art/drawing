@@ -3,7 +3,7 @@ export const SITE = {
   domain: 'https://drawinging.com',
   tagline: 'Learn to draw, one clear step at a time',
   description:
-    'Drawinging offers organized step-by-step drawing tutorials, beginner-friendly lessons, category collections, and printable worksheets.',
+    'Drawinging offers organized step-by-step drawing tutorials and printable worksheets for beginners, families, parents, and teachers.',
   email: 'hello@drawinging.com',
   locale: 'en_US',
   twitter: '@drawinging',
