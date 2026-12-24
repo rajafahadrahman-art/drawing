@@ -66,47 +66,47 @@ finalImage: /images/tutorials/bull-drawing/bull-drawing-final.webp
 colorImage: /images/tutorials/bull-drawing/bull-drawing-color.webp
 stepImages:
   - src: /images/tutorials/bull-drawing/bull-drawing-step-1.webp
-    alt: bull drawing step 1 eye and eyebrow
+    alt: bull drawing step 1 light guide shapes body and head ovals
     title: Bull Drawing Step 1
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-2.webp
-    alt: bull drawing step 2 head outline and muzzle
+    alt: bull drawing step 2 head outline forehead muzzle chin and jaw
     title: Bull Drawing Step 2
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-3.webp
-    alt: bull drawing step 3 curved horn and ear
+    alt: bull drawing step 3 curved crescent horn and small ear
     title: Bull Drawing Step 3
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-4.webp
-    alt: bull drawing step 4 neck crest shoulder hump back and rump
+    alt: bull drawing step 4 neck crest shoulder hump back hips and rump
     title: Bull Drawing Step 4
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-5.webp
-    alt: bull drawing step 5 throat dewlap chest and far front leg
+    alt: bull drawing step 5 throat dewlap chest and belly line
     title: Bull Drawing Step 5
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-6.webp
-    alt: bull drawing step 6 near front leg and belly line
+    alt: bull drawing step 6 near front leg knee cannon fetlock and hoof
     title: Bull Drawing Step 6
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-7.webp
-    alt: bull drawing step 7 two hind legs flank and buttock
+    alt: bull drawing step 7 near hind leg thigh hock cannon and hoof
     title: Bull Drawing Step 7
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-8.webp
-    alt: bull drawing step 8 tail and tail tuft
+    alt: bull drawing step 8 two far legs below the belly
     title: Bull Drawing Step 8
     width: 1200
     height: 1200
   - src: /images/tutorials/bull-drawing/bull-drawing-step-9.webp
-    alt: bull drawing step 9 muscle lines shoulder neck and thigh
+    alt: bull drawing step 9 tail tail tuft almond eye and brow
     title: Bull Drawing Step 9
     width: 1200
     height: 1200
@@ -135,9 +135,9 @@ relatedGuides:
   - proportions
 faqs:
   - question: What is the easiest way to start a bull drawing?
-    answer: 'Start with the eye and the brow ridge above it, then grow the profile head around it: forehead, nose, chin and jaw. The bull faces left in full side view, so one horn and one ear show - and that bold, simple start is what makes the whole lesson easy for beginners.'
+    answer: 'Start with light guide shapes: one big oval for the body, one tilted oval for the head, four short leg lines and one long ground line. Then draw the head outline over the head oval. The bull faces left in full side view, so one horn and one ear show, and that simple shape first start is what makes the whole lesson easy for beginners.'
   - question: Why does the bull have a hump over its shoulders?
-    answer: 'That hump is solid neck and shoulder muscle, the engine a bull uses to push and charge. In this tutorial the back line rises to its highest point over the shoulders in step four, then dips gently before running to the hips.'
+    answer: 'That hump is solid neck and shoulder muscle, the engine a bull uses to push and charge. In this tutorial the back line rises to its highest point over the shoulders in step four, then runs flatter before running to the hips.'
   - question: What is the difference between a bull and a cow?
     answer: 'A bull is the male, usually heavier and more muscular, with a hump of muscle over the shoulders and a thicker neck. This tutorial leans into those clues: big shoulder hump, deep chest with a dewlap, strong jointed legs, and one curved horn in profile.'
   - question: How do I make an angry bull drawing?
@@ -149,65 +149,66 @@ faqs:
   - question: How is a longhorn bull drawing different?
     answer: 'A Texas longhorn carries its horns out sideways in a huge wide sweep, tip to tip wider than the body is tall. Keep the same head and body, but stretch the horn far out to the side with a gentle upward curl at the tip. Leave extra room on the page before you start, because that horn is the widest part of the whole animal.'
 publishedAt: '2026-12-10'
-updatedAt: '2026-12-11'
+updatedAt: '2026-12-25'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
 h1: 'How to Draw a Bull: Real and Easy Bull Drawing Tutorial'
-intro: 'This strong bull starts with one keen eye, then grows a profile head with a blunt muzzle, one curved horn, a back that rises over a mighty shoulder hump, and four jointed legs with cloven hooves. Among all the bull drawings people search for, the real farm bull in side view is the one kids ask for again and again. This lesson finishes in warm brown with a pale muzzle and dark hooves. It is a bull drawing easy enough for beginners and kids, and the strongest resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'If you have ever wondered how to draw a bull that looks strong and real, the secret is the order: eye first, then head, then the great body. Start with the eye on the left side of the page, because the head grows around it and the body stretches to the right. The bull stands in full side view facing left, so one eye, one horn, and one ear will show. Keep your HB pencil light - the legs arrive from step five, so leave the space under the body empty until then.'
-refine: 'Refine the bull by checking the hump: the back line should rise into a muscle hill over the shoulders, dip a little, then run flatter toward the rump. Keep the horn thick and curved, the muzzle blunt and low, and line all four feet up on the same ground line. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches - clean lines are what separate a finished piece from a rough sketch bull drawing warm-up.'
-shading: 'Colour the coat a warm farm brown, the muzzle soft pink-brown, the horn pale cream, the inner ear pink, and the tail tuft and hooves dark. A soft shadow under the heavy body grounds all that muscle. For a richer finish, layer a darker brown along the back and under the belly, and leave a pale highlight on the shoulder hump so the muscle rounds out. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the muzzle the palest shape so the face stays the centre of attention.'
+intro: 'This strong bull starts with light guide shapes, then grows a profile head with a blunt muzzle, one curved crescent horn, a back that rises over a mighty shoulder hump, and four jointed legs with cloven hooves flat on one ground line. Among all the bull drawings people search for, the real farm bull in side view is the one kids ask for again and again. This lesson finishes in rich brown with a lighter muzzle and dark hooves. It is a bull drawing easy enough for beginners and kids, and the strongest resident of our [animal drawings](/animal-drawings/) collection.'
+beforeYouStart: 'If you have ever wondered how to draw a bull that looks strong and real, the secret is the order: guide shapes first, then head, then the great body. Start with one big oval for the body and one tilted oval for the head, with four short leg lines and one long ground line under them. The bull stands in full side view facing left, so one eye, one horn, and one ear will show. Keep your HB pencil light, because the guide shapes fade and are erased in step four.'
+refine: 'Refine the bull by checking the hump: the neck crest should rise into a muscle hill over the shoulders, then the back runs flatter toward the hips and round rump. Keep the horn curved like a crescent, the ear small and horizontal below it, the muzzle blunt and low, and all four hooves flat on the same ground line. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches. Clean lines are what separate a finished piece from a rough sketch bull drawing warm-up.'
+shading: 'Colour the coat a rich farm brown, with darker shading on the neck, hump and hindquarter, a lighter muzzle, a cream-grey horn, and dark hooves and tail tuft. A soft shadow under the heavy body grounds all that muscle. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the muzzle the palest shape so the face stays the centre of attention.'
 beginnerVariation: 'For a simpler version, draw one eye, the profile head with its blunt muzzle, and the curved horn. Add the body with its shoulder hump and four straight legs, and skip the muscle lines and hoof splits - the hump and horn alone say bull. Younger artists can shrink the horn, enlarge the eye, and round the body to turn the same shapes into a baby bull drawing with almost no extra work.'
 detailedVariation: 'For a farmyard scene, draw your bull standing by a wooden fence with a hay bale beside it, a red barn behind, and a rooster watching from the fence post. Add a dirt path, a water trough, and rolling green hills, and the single animal becomes a whole storybook page. A parade banner strung along the fence makes the scene feel like a county fair morning.'
 conclusion: 'Curved horn, shoulder hump, deep dewlap - that is the whole bull. As a bull animal drawing it makes a proud page in any farm sketchbook, and it pairs beautifully with its gentler neighbours. Wander onward to a gentle [cow drawing](/cow-drawing/), a bearded [goat drawing](/goat-drawing/), or a proud [horse drawing](/horse-drawing/).'
 commonMistakes:
-  - 'A flat back - the bull back rises over a shoulder hump.'
-  - 'A horn pointing down; a bull horn curves upward.'
-  - 'A pointy muzzle - the bull muzzle is blunt and wide.'
-  - 'Straight tube legs; real bull legs bend at the knee and hock.'
-  - 'Two eyes in side view - a profile bull shows exactly one eye.'
-  - 'Making the calm bull scowl by accident - one slanted brow ridge is all it takes, so keep the brow a gentle curve unless an angry bull drawing is the goal.'
+  - 'Drawing the horn as a straight spike; it should curve like a crescent and taper to the point.'
+  - 'Making the ear a big oval; a real bull ear is small, horizontal, and sits below the horn.'
+  - 'Drawing a round circle nostril; use a small comma shape inside the muzzle.'
+  - 'Tube legs with ring lines around them; taper the forearm to the knee and angle the hind leg at the hock instead.'
+  - 'Hooves floating at different heights; all four hooves sit flat on one ground line.'
+  - 'Leaving the light guide ovals in the finished drawing; erase them once the back and rump are drawn in step four.'
+  - 'Making the calm bull scowl by accident; one slanted brow line is all it takes, so keep the brow gentle unless an angry bull drawing is the goal.'
 tips:
-  - 'The far front leg arrives in step five, before the near one.'
-  - 'Muscle lines arrive in step nine: shoulder, neck, jaw and thigh.'
-  - 'One nostril sits on the blunt muzzle in profile.'
-  - 'Each hoof gets a line and a cloven split in step ten.'
-  - 'The tail tuft is a small dark oval at the tail tip.'
-  - 'The inner ear line comes with the horn and ear in step three.'
+  - 'Guide shapes come first and are erased in step four.'
+  - 'The near front leg arrives in step six, the near hind leg in step seven.'
+  - 'The two far legs show below the belly in step eight.'
+  - 'The almond eye and brow line arrive in step nine, with the tail.'
+  - 'Finishing details come last in step ten: nostril, mouth, folds and hoof splits.'
+  - 'The hind leg is the trickiest part: angle back to the hock, then drop straight to the hoof.'
   - 'Test the hump size on scrap paper first; a two-minute warm-up saves erasing the good page.'
-  - 'For a raging bull drawing effect, flare the nostril, lower the head, and add two puffs of steam - then erase them for the friendly version.'
+  - 'For a raging bull drawing effect, flare the nostril, lower the head, and add two puffs of steam, then erase them for the friendly version.'
 steps:
-  - title: Draw the Eye and Brow Ridge
-    body: 'Draw one almond-shaped eye high on the left side of the page, with a dark pupil and a tiny white sparkle. Above the eye, draw one curved brow ridge line. This keen eye is the start of your bull drawing.'
-    tip: 'One eye, one brow ridge.'
+  - title: Draw the Light Guide Shapes
+    body: 'Draw one big oval for the body and one tilted oval for the head, both in light pencil. Under them, draw four short leg placement lines and one long ground line. These guide shapes are the start of your bull drawing.'
+    tip: 'Body oval, head oval, ground line.'
   - title: Add the Head Outline and Muzzle
-    body: 'Draw the head outline around the eye: forehead sloping down to the nose, a blunt muzzle, then the chin and jaw curving back up. Add the cheek line and the muzzle boundary line so the face has real structure.'
-    tip: 'Profile head, blunt muzzle.'
+    body: 'Over the head oval, draw the head outline: forehead, face front, a blunt muzzle, then the chin and jaw. Keep the muzzle wide and low so the head reads as a real bull.'
+    tip: 'Forehead, muzzle, chin, jaw.'
   - title: Add the Horn and Ear
-    body: 'On top of the head, draw one thick curved horn rising up and tapering to a point. Below the horn, draw one ear sticking out sideways, with one inner ear line inside it.'
-    tip: 'One horn up, one ear out.'
-  - title: Draw the Neck Crest, Hump and Back
-    body: 'From the head, draw the crest of the neck sweeping right and rising into the shoulder hump, the highest point of the back. Let the line dip a little, run along the back, and curve down over the hips and rump.'
-    tip: 'Hump is the highest point.'
-  - title: Add Throat, Dewlap, Chest and Far Front Leg
-    body: 'Draw the throat and the hanging dewlap under the neck, curving into the deep chest. Then draw the far front leg dropping down from the chest, bending at the knee and ending in a flat foot.'
-    tip: 'Dewlap first, far leg second.'
-  - title: Draw the Near Front Leg and Belly
-    body: 'Draw the near front leg just in front of the far one, strong through the forearm and slim below the knee. Then run the chest and belly underside line back to the flank.'
-    tip: 'Near leg on, belly line back.'
-  - title: Add the Two Hind Legs
-    body: 'Under the rump, draw both hind legs with the flank and buttock: thick thighs bending at the hock, slim cannons below, and flat feet on the same ground line as the front hooves.'
-    tip: 'Thigh, hock, cannon, hoof.'
-  - title: Draw the Tail and Tuft
-    body: 'At the back of the rump, draw the tail hanging down clear of the hind leg, ending in a dark oval tuft.'
-    tip: 'Tail hangs clear, tuft at tip.'
-  - title: Add the Muscle Lines
-    body: 'Draw the surface detail: a shoulder line, a neck muscle line, a dewlap fold, a jaw muscle line, and a thigh muscle line. These five curves are what make the body look muscular and real.'
-    tip: 'Five muscle curves.'
-  - title: Add Nostril, Mouth and Hooves
-    body: 'Draw one nostril on the muzzle, a mouth line and a small chin groove. Finish with hoof lines and cloven splits on all four feet, plus knee and hock lines. Your bull drawing is complete, and the colour picture at the end shows its warm brown coat.'
-    tip: 'Nostril, mouth, hooves - done.'
+    body: 'On top of the head, draw one curved crescent horn tapering to its point. Below the horn, draw the small horizontal ear.'
+    tip: 'Crescent horn, small ear below.'
+  - title: Draw the Neck Crest, Hump, Back and Rump
+    body: 'Draw the neck crest rising to the shoulder hump, then the back, the hips and the round rump. Now erase the light guide shapes.'
+    tip: 'Hump highest, guides erased.'
+  - title: Add Throat, Dewlap, Chest and Belly
+    body: 'Draw the throat and the hanging dewlap down to the chest. Then draw the belly line curving back to the flank.'
+    tip: 'Dewlap down, belly back.'
+  - title: Draw the Near Front Leg
+    body: 'Draw the near front leg: a thick forearm tapering to the knee, a slim cannon, the fetlock and a flat hoof on the ground line. Bring the back edge up to the elbow.'
+    tip: 'Forearm, knee, cannon, hoof.'
+  - title: Draw the Near Hind Leg
+    body: 'Draw the near hind leg: the thigh front and stifle, the gaskin angling back to the hock, then the cannon down to the hoof. Bring the buttock back edge up to the rump.'
+    tip: 'Thigh, hock angle, straight cannon.'
+  - title: Add the Two Far Legs
+    body: 'Draw the two far legs, the far front leg and the far hind leg, showing below the belly. Set both hooves flat on the same ground line.'
+    tip: 'Far legs below the belly.'
+  - title: Draw the Tail, Eye and Brow
+    body: 'Draw the thin tail hanging behind the hind leg with its tuft. Then draw the almond eye with its pupil and the brow line above it.'
+    tip: 'Tail and tuft, eye and brow.'
+  - title: Add the Finishing Details
+    body: 'Draw the comma nostril, mouth line and muzzle line, the inner ear line, the dewlap fold and neck fold, the shoulder line and thigh line, and the tail tuft line. Finish with the hoof top lines and cloven splits on all four hooves. Your bull drawing is complete, and the colour picture at the end shows its rich brown coat.'
+    tip: 'Details last, hooves split, done.'
 ---
 Tutorial content is rendered from frontmatter.

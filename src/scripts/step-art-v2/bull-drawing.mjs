@@ -1,208 +1,315 @@
-// Drawinging.com Illustration System v2 mechanics, REAL-LOOK standard
-// BULL master artwork — fix round: raised shoulder hump, deep neck/chest,
-// shorter powerful torso, jointed muscular legs, curved underline.
-// Full side profile facing left. Canvas 1200x1200, cream background.
+// Bull master illustration — complete tutorial set (2026-12-20).
+// Built applying competitor-research winning patterns: shape-first guide
+// scaffold that fades out, 10 cumulative steps, one new element per step,
+// coral = draw now / navy = already drawn, cream background, colour final,
+// all-steps grid sheet. Real-look standard: studied real bull side profile
+// (reference anatomy only) — deep barrel, legs ~1/3 of height, head ~18-20%
+// of body length carried high, shoulder hump highest over the front legs,
+// thick neck + hanging dewlap, horn a forward-curving crescent from the poll
+// tapering to a point, ear small and horizontal below the horn base, almond
+// eye with brow, blunt muzzle with comma nostril, massive hindquarter,
+// forearm tapering to knee then slim cannon/fetlock/cloven hoof, hind
+// thigh/stifle/hock/cannon, all hooves flat on one ground line, thin tail
+// with tuft clear of the hind leg. Full side profile facing left, one eye,
+// one ear, one horn. Beginner-simple clean lines, zero stray lines.
 
 export const NAVY = '#27364B';
 export const CORAL = '#FF765E';
 export const CREAM = '#FFF9F0';
+const GUIDE = '#B9C4D6'; // faded guide shapes after step 1
 
-const S = (d, c, w = 11) =>
-  `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
-const D = (d, c) => S(d, c, 7.5);
+// ---- Outline segments (single source of truth; steps reveal these) ----
+// Each segment: start point + list of commands. C = cubic [c1,c2,end], L = line [end].
+const SEG = {
+  head: {
+    start: [376, 310],
+    cmds: [
+      ['C', [326, 330], [258, 374], [228, 422]],   // forehead (horn base sits on this arc)
+      ['C', [204, 460], [186, 498], [180, 526]],   // face front
+      ['C', [177, 552], [192, 570], [220, 578]],   // muzzle bottom / chin
+      ['C', [256, 587], [296, 585], [322, 572]],   // jaw
+    ],
+  },
+  topline: {
+    start: [376, 310],
+    cmds: [
+      ['C', [388, 296], [432, 270], [482, 256]],   // neck crest rising
+      ['C', [524, 244], [568, 252], [606, 280]],   // shoulder hump (highest)
+      ['C', [660, 300], [730, 306], [805, 302]],   // dip + back
+      ['C', [880, 298], [950, 308], [995, 345]],   // hips
+      ['C', [1030, 375], [1046, 440], [1044, 510]],// rump
+      ['C', [1042, 540], [1038, 562], [1032, 580]],
+    ],
+  },
+  dewlap: {
+    start: [322, 572],
+    cmds: [
+      ['C', [336, 630], [354, 692], [384, 732]],   // throat + dewlap front edge
+      ['C', [402, 754], [422, 760], [438, 755]],   // brisket
+    ],
+  },
+  frontLeg: {
+    start: [438, 755],
+    cmds: [
+      ['C', [441, 798], [443, 832], [454, 860]],   // forearm front to knee
+      ['C', [458, 892], [454, 934], [446, 972]],   // cannon front, fetlock, toe
+      ['L', [512, 972]],                            // hoof bottom (ground line)
+      ['C', [510, 938], [508, 902], [505, 868]],   // cannon back
+      ['C', [501, 815], [505, 762], [518, 715]],   // forearm back to elbow
+    ],
+  },
+  belly: {
+    start: [518, 715],
+    cmds: [
+      ['C', [610, 740], [720, 738], [800, 705]],
+      ['C', [826, 690], [846, 672], [856, 650]],   // flank
+    ],
+  },
+  hindLeg: {
+    start: [856, 650],
+    cmds: [
+      ['C', [846, 696], [844, 740], [858, 776]],   // thigh front / stifle
+      ['C', [884, 816], [902, 850], [910, 886]],   // gaskin front to hock
+      ['C', [914, 918], [914, 946], [910, 972]],   // cannon front, fetlock, toe
+      ['L', [974, 972]],                            // hoof bottom
+      ['C', [970, 935], [967, 895], [968, 852]],   // cannon back to hock point
+      ['C', [1000, 760], [1024, 668], [1032, 580]], // buttock back edge
+    ],
+  },
+};
 
-// ---- Master geometry (shared by steps, final and colour) ----
-// Head: poll (315,292), nose (106,466), jaw/throat junction (318,598).
-const HEAD =
-  'M326 286 C276 262 228 274 202 312 C180 350 154 398 136 432 ' +
-  'C120 458 124 488 146 504 C162 522 198 532 232 526 ' +
-  'C268 538 302 566 330 606';
-const CHEEK = 'M318 598 C300 520 296 438 308 362';
-const MUZZLE_LINE = 'M196 428 C208 458 206 492 192 520';
-
-const HORN =
-  'M284 308 C300 264 318 224 336 196 C348 178 366 182 368 204 ' +
-  'C370 250 356 292 330 318 C314 318 298 314 284 308';
-const EAR = 'M338 358 C382 350 424 372 442 408 C416 428 374 424 352 402 C344 388 340 373 338 358';
-const INNER_EAR = 'M364 374 C392 370 416 384 428 402';
-
-// Crest -> raised hump (peak ~515,240, clearly highest) -> dip -> hips -> rump
-const TOPLINE =
-  'M315 300 C382 268 448 240 515 240 C572 240 612 272 662 286 ' +
-  'C752 300 852 284 928 298 C982 310 1012 352 1018 424';
-
-// Throat, heavy dewlap, deep chest to brisket
-const CHEST = 'M330 606 C352 660 392 704 438 728';
-
-// Far front leg (offset behind near leg, emerges below belly line)
-const FAR_FRONT =
-  'M590 754 C582 800 584 846 598 886 C605 912 604 940 600 966 ' +
-  'C622 976 648 974 658 962 C652 926 654 890 668 850 ' +
-  'C680 812 682 780 676 756';
-
-// Near front leg: shoulder/forearm muscle, knee, cannon, fetlock, hoof
-const NEAR_FRONT =
-  'M430 700 C420 762 426 820 444 864 C454 890 456 918 452 944 ' +
-  'L448 970 C474 984 516 984 536 968 L528 940 C524 910 532 884 550 850 ' +
-  'C574 804 588 756 588 712';
-
-// Belly underline: natural sag from chest, tucking up to flank
-const BELLY =
-  'M588 728 C664 764 756 762 830 724 C852 712 866 700 874 688';
-
-// Far hind leg (visible below belly, offset forward of near hind)
-const FAR_HIND =
-  'M800 722 C810 768 824 810 834 854 C839 892 836 928 832 962 ' +
-  'C855 974 886 972 896 960 C890 918 882 876 862 838 ' +
-  'C846 800 840 764 840 728';
-
-// Near hind: buttock rear edge, hock, cannon, hoof, gaskin front, stifle, flank
-const NEAR_HIND =
-  'M1018 424 C1030 514 1012 608 966 680 C940 722 926 764 930 808 ' +
-  'C933 856 930 904 924 944 L920 970 C948 984 986 982 998 966 ' +
-  'L990 936 C984 894 968 852 942 818 C912 778 882 734 862 692 ' +
-  'C876 604 906 506 954 432';
-const FLANK = 'M872 688 C862 604 878 516 916 448';
-
-// Tail from rump, hanging clear of hind leg, tuft at end
-const TAIL =
-  'M1008 392 C1046 476 1058 584 1046 690 ' +
-  'C1062 716 1064 748 1050 774 C1036 796 1012 798 1000 776 ' +
-  'C990 752 994 722 1006 700 C998 596 992 486 992 404';
-
-function eye(c) {
-  return (
-    S('M216 382 C230 362 264 360 280 376 C266 396 232 398 216 382 Z', c, 8) +
-    `<circle cx="250" cy="378" r="13" fill="${c}"/>` +
-    `<circle cx="246" cy="373" r="3.4" fill="${CREAM}"/>`
-  );
+function segPath(seg) {
+  let d = `M ${seg.start[0]} ${seg.start[1]}`;
+  for (const c of seg.cmds) {
+    if (c[0] === 'C') d += ` C ${c[1][0]} ${c[1][1]}, ${c[2][0]} ${c[2][1]}, ${c[3][0]} ${c[3][1]}`;
+    else d += ` L ${c[1][0]} ${c[1][1]}`;
+  }
+  return d;
 }
+function segPathReversed(seg) {
+  // Walk commands backwards, swapping control points, for the closed body fill.
+  const pts = [seg.start, ...seg.cmds.map(c => c[c.length - 1])];
+  let d = `M ${pts[pts.length - 1][0]} ${pts[pts.length - 1][1]}`;
+  for (let i = seg.cmds.length - 1; i >= 0; i--) {
+    const c = seg.cmds[i];
+    const target = pts[i];
+    if (c[0] === 'C') d += ` C ${c[2][0]} ${c[2][1]}, ${c[1][0]} ${c[1][1]}, ${target[0]} ${target[1]}`;
+    else d += ` L ${target[0]} ${target[1]}`;
+  }
+  return d;
+}
+const segStrokeOnly = (seg) => segPath(seg).replace(/^M [\d.]+ [\d.]+ /, '').trim();
 
-export const LAYERS = [
-  // 1 — eye + brow ridge
-  (c) => eye(c) + D('M210 354 C236 340 270 340 290 354', c),
-  // 2 — head outline + cheek + muzzle boundary
-  (c) => S(HEAD, c) + D(CHEEK, c) + D(MUZZLE_LINE, c),
-  // 3 — horn + ear + inner ear line
-  (c) => S(HORN, c) + S(EAR, c) + D(INNER_EAR, c),
-  // 4 — crest, shoulder hump, back, hips, rump
-  (c) => S(TOPLINE, c),
-  // 5 — throat, dewlap, chest + far front leg
-  (c) => S(CHEST, c) + S(FAR_FRONT, c),
-  // 6 — near front leg + belly underside to flank
-  (c) => S(NEAR_FRONT, c) + S(BELLY, c),
-  // 7 — hind legs with flank and buttock
-  (c) => S(FAR_HIND, c) + S(NEAR_HIND, c),
-  // 8 — tail + tuft
-  (c) => S(TAIL, c),
-  // 9 — muscle and surface detail
-  (c) =>
-    D('M606 360 C570 452 556 556 566 656', c) + // shoulder blade curve
-    D('M438 430 C416 500 414 560 428 622', c) + // neck muscle
-    D('M356 618 C392 676 440 716 498 736', c) + // dewlap fold
-    D('M330 606 C312 546 306 490 314 440', c) + // jaw muscle
-    D('M982 520 C990 596 978 668 946 730', c), // thigh muscle
-  // 10 — nostril, mouth, chin groove, hoof + joint lines
-  (c) =>
-    D('M124 456 C137 448 152 454 154 466 C156 479 144 487 133 485 C122 483 118 462 124 456 Z', c) +
-    D('M120 494 C146 508 176 512 200 504', c) +
-    D('M144 500 C168 510 194 510 214 502', c) +
-    D('M450 942 C478 934 516 934 534 942', c) + // near front hoof top
-    D('M492 946 L490 976', c) +
-    D('M600 940 C620 933 646 933 658 940', c) + // far front hoof top
-    D('M629 943 L627 968', c) +
-    D('M922 942 C946 934 978 934 994 942', c) + // near hind hoof top
-    D('M958 946 L956 974', c) +
-    D('M834 936 C854 929 884 929 896 936', c) + // far hind hoof top
-    D('M865 939 L863 964', c) +
-    D('M442 866 C472 856 524 856 554 866', c) + // knee line
-    D('M922 808 C946 800 972 802 990 812', c), // hock line
+// Closed body silhouette = head + dewlap + front leg + belly + hind leg + topline reversed.
+const BODY = [
+  segPath(SEG.head),
+  segStrokeOnly(SEG.dewlap),
+  segStrokeOnly(SEG.frontLeg),
+  segStrokeOnly(SEG.belly),
+  segStrokeOnly(SEG.hindLeg),
+  (() => { const r = segPathReversed(SEG.topline); return r.replace(/^M [\d.]+ [\d.]+ /, '').trim(); })(),
+  'Z',
+].join(' ');
+
+// ---- Separate shapes ----
+const HORN_FILL = 'M 330 333 C 294 296, 266 256, 252 212 C 294 250, 338 284, 376 310 C 360 326, 344 334, 330 333 Z';
+const HORN_EDGE = 'M 330 333 C 294 296, 266 256, 252 212 C 294 250, 338 284, 376 310';
+const HORN_BASE = 'M 376 310 C 360 322, 344 330, 330 333';
+const hornShape = (fill, c) => `<path d="${HORN_FILL}" fill="${fill}"/>` + stroke(HORN_EDGE, c) +
+  `<path d="${HORN_BASE}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="butt" stroke-linejoin="round"/>`;
+// Head outline with the poll segment under the horn base omitted (step 3 onward),
+// so no navy sliver tips remain where the horn meets the head.
+const HEAD_TRIMMED = 'M 330 333 C 300 348, 258 374, 228 422 C 204 460, 186 498, 180 526 C 177 552, 192 570, 220 578 C 256 587, 296 585, 322 572';
+const EAR = 'M 368 402 C 400 398, 430 412, 450 438 C 428 452, 398 448, 380 432 C 370 422, 364 412, 368 402 Z';
+const EAR_INNER = 'M 386 416 C 404 414, 418 422, 428 432';
+const TAIL = 'M 1040 380 C 1060 484, 1066 602, 1062 716 C 1074 760, 1074 806, 1060 832 C 1046 848, 1032 834, 1030 804 C 1028 770, 1036 740, 1046 716 C 1044 602, 1042 484, 1036 398 Z';
+const TAIL_TUFT_LINE = 'M 1046 716 C 1052 726, 1058 725, 1062 716';
+const FAR_FRONT = 'M 562 712 C 566 800, 568 882, 566 940 C 565 955, 564 965, 563 972 L 620 972 C 618 900, 616 808, 618 714 C 600 726, 578 724, 562 712 Z';
+const FAR_HIND = 'M 772 648 C 778 740, 792 820, 802 882 C 806 916, 805 946, 802 972 L 860 972 C 858 904, 854 780, 848 650 C 824 662, 796 658, 772 648 Z';
+
+// ---- Interior / detail lines (step 10 unless noted) ----
+const EYE = 'M 248 432 C 262 417, 294 417, 308 432 C 294 447, 262 447, 248 432 Z';
+const BROW = 'M 254 407 C 272 398, 294 399, 312 410';
+const NOSTRIL = 'M 219 504 C 201 507, 190 522, 194 539 C 209 535, 219 522, 219 504 Z';
+const MOUTH = 'M 188 554 C 208 562, 230 563, 250 557';
+const MUZZLE_LINE = 'M 252 482 C 262 512, 262 538, 250 557';
+const DEWLAP_FOLD = 'M 356 608 C 368 658, 384 700, 404 730';
+const NECK_FOLD = 'M 436 500 C 430 556, 432 602, 442 640';
+const SHOULDER_LINE = 'M 586 420 C 562 506, 556 590, 566 658';
+const THIGH_LINE = 'M 938 496 C 918 570, 910 644, 916 704';
+const HOOF_TOPS = [
+  'M 456 940 C 472 933, 488 933, 503 940',
+  'M 572 940 C 586 934, 598 934, 611 940',
+  'M 811 940 C 824 934, 838 934, 851 940',
+  'M 919 940 C 934 933, 949 933, 963 940',
+];
+const HOOF_SPLITS = [
+  'M 479 941 L 478 968', 'M 591 941 L 590 968',
+  'M 831 941 L 830 968', 'M 943 941 L 942 968',
 ];
 
-export function stepInner(k) {
+// ---- Guide shapes (step 1, fade out by step 4) ----
+const GUIDES = [
+  `<ellipse cx="705" cy="498" rx="335" ry="208" transform="rotate(-2 705 498)"/>`,
+  `<ellipse cx="268" cy="458" rx="92" ry="128" transform="rotate(16 268 458)"/>`,
+  `<path d="M 480 706 L 480 972"/>`,
+  `<path d="M 590 706 L 590 972"/>`,
+  `<path d="M 830 706 L 830 972"/>`,
+  `<path d="M 942 706 L 942 972"/>`,
+  `<path d="M 130 972 L 1090 972"/>`,
+];
+
+// ---- Drawing helpers ----
+const stroke = (d, color, w = 9) =>
+  `<path d="${d}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const filled = (d, fill, color, w = 9) =>
+  `<path d="${d}" fill="${fill}" stroke="${color}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const guidesGroup = (color, w, opacity) =>
+  `<g fill="none" stroke="${color}" stroke-width="${w}" stroke-linecap="round" opacity="${opacity}">${GUIDES.join('')}</g>`;
+
+// Step definitions: which elements appear, newest = coral.
+// Elements are functions of colour so the same master is recoloured per step.
+const EL = {
+  head: c => stroke(segPath(SEG.head), c),
+  topline: c => stroke(segPath(SEG.topline), c),
+  dewlap: c => stroke(segPath(SEG.dewlap), c),
+  frontLeg: c => stroke(segPath(SEG.frontLeg), c),
+  belly: c => stroke(segPath(SEG.belly), c),
+  hindLeg: c => stroke(segPath(SEG.hindLeg), c),
+  horn: c => hornShape(CREAM, c),
+  ear: c => filled(EAR, CREAM, c),
+  farFront: c => filled(FAR_FRONT, CREAM, c),
+  farHind: c => filled(FAR_HIND, CREAM, c),
+  tail: c => filled(TAIL, CREAM, c),
+  eye: c => stroke(EYE, c, 8) + `<circle cx="278" cy="432" r="9.5" fill="${c}"/>` + stroke(BROW, c, 8),
+  details: c => [
+    filled(NOSTRIL, c, c, 5),
+    stroke(MOUTH, c, 8), stroke(MUZZLE_LINE, c, 8), stroke(EAR_INNER, c, 7),
+    stroke(DEWLAP_FOLD, c, 8), stroke(NECK_FOLD, c, 8),
+    stroke(SHOULDER_LINE, c, 8), stroke(THIGH_LINE, c, 8),
+    stroke(TAIL_TUFT_LINE, c, 8),
+    ...HOOF_TOPS.map(d => stroke(d, c, 7)),
+    ...HOOF_SPLITS.map(d => stroke(d, c, 7)),
+  ].join('\n'),
+};
+
+// Draw order layers: far legs + tail behind body fill; body fill (cream, no
+// stroke) occludes their tops and the guides inside the silhouette.
+const BEHIND = ['farFront', 'farHind', 'tail'];
+const FRONT = ['head', 'topline', 'dewlap', 'frontLeg', 'belly', 'hindLeg', 'horn', 'ear', 'eye', 'details'];
+
+// 10 steps, one new element group per step.
+export const STEPS = [
+  [],                                            // 1 guide shapes only
+  ['head'],                                      // 2 head outline
+  ['horn', 'ear'],                               // 3 horn + ear
+  ['topline'],                                   // 4 neck crest, hump, back, rump
+  ['dewlap', 'belly'],                           // 5 throat/dewlap/chest + belly
+  ['frontLeg'],                                  // 6 near front leg
+  ['hindLeg'],                                   // 7 near hind leg
+  ['farFront', 'farHind'],                       // 8 far legs
+  ['tail', 'eye'],                               // 9 tail + tuft, eye + brow
+  ['details'],                                   // 10 face + form details, hoof lines
+];
+export const STEP_COUNT = STEPS.length;
+// Site generator expects LAYERS; alias only, artwork unchanged.
+export const LAYERS = STEPS;
+
+export function stepInner(n) {
+  // n = 1..10. Previous elements navy, newest coral, guides fade out.
+  const done = new Set(STEPS.slice(0, n - 1).flat());
+  const fresh = new Set(STEPS[n - 1]);
   const parts = [];
-  for (let i = 0; i < k - 1; i++) parts.push(LAYERS[i](NAVY));
-  parts.push(LAYERS[k - 1](CORAL));
+  for (const name of BEHIND) {
+    if (done.has(name)) parts.push(EL[name](NAVY));
+    else if (fresh.has(name)) parts.push(EL[name](CORAL));
+  }
+  // Body fill occludes far-leg/tail tops once the outline exists (step >= 4
+  // topline drawn; before that the fill edge is invisible cream-on-cream and
+  // only hides guide lines inside the body, which is intended).
+  parts.push(`<path d="${BODY}" fill="${CREAM}"/>`);
+  if (n === 1) parts.push(guidesGroup(CORAL, 8, 1));
+  else if (n === 2) parts.push(guidesGroup(GUIDE, 6, 0.85));
+  else if (n === 3) parts.push(guidesGroup(GUIDE, 6, 0.45));
+  // step >= 4: guides erased
+  for (const name of FRONT) {
+    if (name === 'head' && n >= 3) { parts.push(stroke(HEAD_TRIMMED, NAVY)); continue; }
+    if (done.has(name)) parts.push(EL[name](NAVY));
+    else if (fresh.has(name)) parts.push(EL[name](CORAL));
+  }
   return parts.join('\n');
 }
 
 export function finalInner() {
-  return LAYERS.map((l) => l(NAVY)).join('\n');
+  const parts = [];
+  for (const name of BEHIND) parts.push(EL[name](NAVY));
+  parts.push(`<path d="${BODY}" fill="${CREAM}"/>`);
+  for (const name of FRONT) parts.push(name === 'head' ? stroke(HEAD_TRIMMED, NAVY) : EL[name](NAVY));
+  return parts.join('\n');
 }
 
-// ---- Fully coloured version of the same master ----
-const COAT = '#7A4A28';
-const COAT_DARK = '#5C3618';
-const COAT_LIGHT = '#B98A5A';
-const MUZZLE_FILL = '#C08B74';
-const HORN_FILL = '#E9D9B8';
-const HOOF_FILL = '#3A2E26';
-const TUFT_FILL = '#3A2614';
-
-// Main silhouette: head -> topline -> buttock/hind leg -> belly ->
-// near front leg -> chest -> throat -> chin -> nose -> forehead.
-const SILHOUETTE =
-  'M326 286 C382 268 448 240 515 240 C572 240 612 272 662 286 ' +
-  'C752 300 852 284 928 298 C982 310 1012 352 1018 424 ' +
-  'C1030 514 1012 608 966 680 C940 722 926 764 930 808 ' +
-  'C933 856 930 904 924 944 L920 970 C948 984 986 982 998 966 ' +
-  'L990 936 C984 894 968 852 942 818 C912 778 882 734 862 692 ' +
-  'C830 724 756 762 664 764 C636 764 610 748 588 728 ' +
-  'C588 756 574 804 550 850 C532 884 524 910 528 940 L536 968 ' +
-  'C516 984 474 984 448 970 L452 944 C456 918 454 890 444 864 ' +
-  'C426 820 420 762 430 700 C438 732 462 744 512 744 ' +
-  'C462 744 382 702 326 604 C296 566 262 540 224 528 ' +
-  'C198 532 162 522 146 504 C124 488 120 458 136 432 ' +
-  'C154 398 180 350 202 312 C228 274 276 262 326 286 Z';
-// Near front leg fill (same outline, closed across the top inside body)
-const NEAR_FRONT_FILL = NEAR_FRONT + ' C536 700 482 694 430 700 Z';
-const FAR_FRONT_FILL = FAR_FRONT + ' C620 732 588 734 560 742 Z';
-const FAR_HIND_FILL = FAR_HIND + ' C826 706 812 704 798 704 Z';
-const TAIL_FILL = TAIL + ' Z';
-const HORN_FILL_D = HORN + ' Z';
-const EAR_FILL_D = EAR + ' Z';
-const EAR_INNER_FILL_D =
-  'M364 374 C392 370 416 384 428 402 C408 416 382 414 368 400 C360 392 358 382 364 374 Z';
-const MUZZLE_FILL_D =
-  'M196 428 C208 458 206 492 192 520 C168 526 144 518 132 500 ' +
-  'C120 482 124 460 140 448 C158 434 178 428 196 428 Z';
-const TUFT_FILL_D =
-  'M1046 690 C1062 716 1064 748 1050 774 C1036 796 1012 798 1000 776 ' +
-  'C990 752 994 722 1006 700 C1020 692 1034 688 1046 690 Z';
-const HOOVES = [
-  'M450 942 C478 934 516 934 534 942 L536 968 C516 984 474 984 448 970 Z',
-  'M600 940 C620 933 646 933 658 940 L658 962 C648 974 622 976 600 966 Z',
-  'M922 942 C946 934 978 934 994 942 L996 966 C984 980 948 982 920 970 Z',
-  'M834 936 C854 929 884 929 896 936 L896 960 C886 972 855 974 832 962 Z',
-];
-
 export function colorInner() {
+  const COAT = '#8A5A33', DARK = '#6E4525', FAR = '#75502E', HOOF = '#3A2A1C';
+  const hoofPatch = (x1, x2) =>
+    `<path d="M ${x1} 972 L ${x2} 972 C ${x2 - 1} 958, ${x2 - 2} 948, ${x2 - 3} 940 C ${(x1 + x2) / 2} 932, ${x1 + 20} 932, ${x1 + 2} 940 C ${x1 + 1} 952, ${x1} 962, ${x1} 972 Z" fill="${HOOF}"/>`;
   return [
-    `<defs><clipPath id="bodyClip"><path d="${SILHOUETTE}"/></clipPath></defs>`,
-    // far legs + tail behind the body, darker
-    `<path d="${FAR_FRONT_FILL}" fill="${COAT_DARK}"/>`,
-    `<path d="${FAR_HIND_FILL}" fill="${COAT_DARK}"/>`,
-    `<path d="${TAIL_FILL}" fill="${COAT}"/>`,
-    `<path d="${TUFT_FILL_D}" fill="${TUFT_FILL}"/>`,
-    // main body + near front leg
-    `<path d="${SILHOUETTE}" fill="${COAT}"/>`,
-    `<path d="${NEAR_FRONT_FILL}" fill="${COAT}"/>`,
-    // shading inside outlines: hump/neck, belly light, hindquarter
-    `<path d="M340 300 C410 262 470 242 515 240 C572 240 612 272 662 286 C620 348 520 380 440 362 C392 351 358 330 340 300 Z" fill="${COAT_DARK}" opacity="0.18" clip-path="url(#bodyClip)"/>`,
-    `<path d="M512 744 C596 772 696 776 776 748 C700 716 596 712 512 744 Z" fill="${COAT_LIGHT}" opacity="0.35" clip-path="url(#bodyClip)"/>`,
-    `<path d="M928 298 C982 310 1012 352 1018 424 C1028 512 1010 606 966 678 C946 560 942 420 928 298 Z" fill="${COAT_DARK}" opacity="0.35" clip-path="url(#bodyClip)"/>`,
-    `<path d="${EAR_FILL_D}" fill="${COAT}"/>`,
-    `<path d="${EAR_INNER_FILL_D}" fill="${MUZZLE_FILL}"/>`,
-    `<path d="${HORN_FILL_D}" fill="${HORN_FILL}"/>`,
-    `<path d="${MUZZLE_FILL_D}" fill="${MUZZLE_FILL}" clip-path="url(#bodyClip)"/>`,
-    HOOVES.map((d) => `<path d="${d}" fill="${HOOF_FILL}"/>`).join(''),
-    finalInner(),
+    filled(FAR_FRONT, FAR, NAVY), filled(FAR_HIND, FAR, NAVY),
+    filled(TAIL, COAT, NAVY),
+    `<path d="M 1046 716 C 1052 726, 1058 725, 1062 716 C 1074 760, 1074 806, 1060 832 C 1046 848, 1032 834, 1030 804 C 1028 770, 1036 740, 1046 716 Z" fill="${HOOF}"/>`,
+    `<path d="${BODY}" fill="${COAT}"/>`,
+    `<clipPath id="bodyClip"><path d="${BODY}"/></clipPath>`,
+    `<g clip-path="url(#bodyClip)">
+       <ellipse cx="500" cy="320" rx="270" ry="140" fill="${DARK}" opacity="0.22"/>
+       <ellipse cx="970" cy="520" rx="150" ry="300" fill="${DARK}" opacity="0.28"/>
+       <ellipse cx="680" cy="712" rx="340" ry="85" fill="#A06B3E" opacity="0.4"/>
+       <path d="M 150 462 C 210 462, 242 470, 252 482 C 262 512, 262 538, 250 557 C 230 563, 208 562, 188 554 L 150 560 Z" fill="#C49A7A"/>
+     </g>`,
+    stroke(HEAD_TRIMMED, NAVY), stroke(segPath(SEG.topline), NAVY),
+    stroke(segPath(SEG.dewlap), NAVY), stroke(segPath(SEG.frontLeg), NAVY),
+    stroke(segPath(SEG.belly), NAVY), stroke(segPath(SEG.hindLeg), NAVY),
+    hornShape('#D8C9A8', NAVY), filled(EAR, COAT, NAVY),
+    hoofPatch(446, 512), hoofPatch(563, 620), hoofPatch(802, 860), hoofPatch(912, 974),
+    EL.eye(NAVY), EL.details(NAVY),
   ].join('\n');
 }
 
-export function pageWrap(inner) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
-<rect width="1200" height="1200" fill="${CREAM}"/>
-${inner}
-</svg>`;
+export function pageWrap(inner, w = 1200, h = 1200) {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><rect width="${w}" height="${h}" fill="${CREAM}"/>${inner}</svg>`;
+}
+
+// All-steps grid sheet (competitor-style collage / printable step sheet):
+// 10 steps + final + colour, numbered outside the drawings.
+export function gridInner() {
+  const cells = [];
+  for (let n = 1; n <= STEP_COUNT; n++) cells.push({ label: String(n), inner: stepInner(n) });
+  cells.push({ label: 'Final', inner: finalInner() });
+  cells.push({ label: 'Colour', inner: colorInner() });
+  const COLS = 4, CELL = 600, LABEL_H = 64;
+  const W = COLS * CELL, H = Math.ceil(cells.length / COLS) * (CELL + LABEL_H);
+  const parts = [`<rect width="${W}" height="${H}" fill="${CREAM}"/>`];
+  cells.forEach((cell, i) => {
+    const x = (i % COLS) * CELL, y = Math.floor(i / COLS) * (CELL + LABEL_H);
+    parts.push(`<g transform="translate(${x} ${y})">
+      <rect x="10" y="10" width="${CELL - 20}" height="${CELL - 20}" rx="28" fill="${CREAM}" stroke="#E8DFD2" stroke-width="3"/>
+      <g transform="translate(30 30) scale(${(CELL - 60) / 1200})">${cell.inner}</g>
+      <rect x="${CELL / 2 - (cell.label.length > 2 ? 62 : 26)}" y="${CELL + LABEL_H / 2 - 32}" width="${cell.label.length > 2 ? 124 : 52}" height="52" rx="26" fill="${CORAL}"/>
+      <text x="${CELL / 2}" y="${CELL + LABEL_H / 2 + 4}" font-family="Arial, sans-serif" font-size="${cell.label.length > 2 ? 26 : 32}" font-weight="bold" fill="#FFFFFF" text-anchor="middle">${cell.label}</text>
+    </g>`);
+  });
+  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${parts.join('\n')}</svg>`, W, H };
+}
+
+// Internal review contact sheet: same cells, smaller, no labels.
+export function contactInner() {
+  const cells = [];
+  for (let n = 1; n <= STEP_COUNT; n++) cells.push(stepInner(n));
+  cells.push(finalInner(), colorInner());
+  const COLS = 4, CELL = 450;
+  const W = COLS * CELL, H = Math.ceil(cells.length / COLS) * CELL;
+  const parts = [`<rect width="${W}" height="${H}" fill="${CREAM}"/>`];
+  cells.forEach((inner, i) => {
+    const x = (i % COLS) * CELL, y = Math.floor(i / COLS) * CELL;
+    parts.push(`<g transform="translate(${x} ${y}) scale(${CELL / 1200})"><rect width="1200" height="1200" fill="${CREAM}"/>${inner}</g>`);
+  });
+  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${parts.join('\n')}</svg>`, W, H };
 }
