@@ -1,171 +1,176 @@
-// Drawinging.com Illustration System v2 — HIPPO master artwork.
-// ONE master illustration, divided into 9 cumulative layers.
-// Every step image is a reveal of THIS module: previous layers in navy,
-// only the newest layer in coral. Elements never move between steps.
-// Canvas 1200x1200, cream background, stroke ~10px round caps/joins.
+// Hippo master — original artwork following the general competitor layout
+// (side barrel body, large head overlapping the front, oversized muzzle,
+// stubby pillar legs, tiny ears, wide smile) with drawinging.com colours.
+// One master, cumulative reveal: coral = draw now, navy = already drawn.
+export const NAVY = '#27364B', CORAL = '#FF765E', CREAM = '#FFF9F0';
+export const STEP_COUNT = 9;
+export const LAYERS = Array.from({ length: STEP_COUNT });
 
-export const NAVY = '#27364B';
-export const CORAL = '#FF765E';
-export const CREAM = '#FFF9F0';
-const SW = 10; // stroke width
+// ---- master shapes (1200x1200) ----
+// Body: big barrel oval, slightly flattened belly
+const bodyD = 'M430,470 C470,360 620,300 790,305 C960,310 1075,400 1080,545 C1085,690 985,800 800,815 C640,828 500,790 452,690 C425,630 415,545 430,470 Z';
+// Head: large rounded shape overlapping body front, no neck
+const headD = 'M185,520 C180,400 265,305 385,300 C500,295 575,385 572,505 C570,620 495,715 380,718 C270,720 190,640 185,520 Z';
+// Muzzle: enormous wide squarish oval, lower head
+const muzzleD = 'M165,600 C165,520 240,465 375,465 C510,465 585,520 585,600 C585,685 500,745 375,745 C250,745 165,685 165,600 Z';
+// Ears: tiny round, top corners of head
+const earL = 'M215,345 C205,295 240,262 278,272 C312,281 325,322 305,352 C285,380 228,382 215,345 Z';
+const earR = 'M455,345 C445,295 480,262 518,272 C552,281 565,322 545,352 C525,380 468,382 455,345 Z';
+const earLi = 'M248,312 C245,295 256,285 270,287 C283,289 288,302 282,313 C275,323 253,323 248,312 Z';
+const earRi = 'M494,310 C492,294 503,284 516,286 C529,288 534,300 528,311 C521,321 499,321 494,310 Z';
+// Legs: short thick pillars, flat feet on ground line y=960
+const leg = (x,w=118,top=620) => `M${x},${top} L${x},938 C${x},952 ${x+8},960 ${x+20},960 L${x+w-20},960 C${x+w-8},960 ${x+w},952 ${x+w},938 L${x+w},${top+60} Z`;
+const legFL = leg(500), legFR = leg(655), legHL = leg(810,112), legHR = leg(932,100);
+// Tail: short, hanging at rump with small tuft
+const tailD = 'M1045,440 C1095,505 1112,595 1099,700 C1093,730 1069,732 1063,705 C1052,625 1048,525 1045,440 Z';
+// Face
+const eyeL = 'M292,425 a17,20 0 1,0 34,0 a17,20 0 1,0 -34,0 Z';
+const eyeR = 'M425,425 a17,20 0 1,0 34,0 a17,20 0 1,0 -34,0 Z';
+const browL = 'M282,392 C300,378 325,378 340,390';
+const browR = 'M415,392 C433,378 458,378 473,390';
+const nosL = 'M262,548 a26,15 -18 1,0 52,0 a26,15 -18 1,0 -52,0 Z';
+const nosR = 'M438,548 a26,15 18 1,0 52,0 a26,15 18 1,0 -52,0 Z';
+const smile = 'M225,640 C300,700 455,700 528,638';
+const chin = 'M300,712 C350,728 405,728 452,710';
+const cheekL = 'M205,600 C198,635 205,668 228,690';
+const cheekR = 'M548,600 C555,635 548,668 525,690';
+// Skin folds
+const fold1 = 'M610,470 C595,560 595,650 612,730';
+const fold2 = 'M960,455 C985,545 988,640 972,725';
+const belly = 'M560,795 C700,828 880,828 1000,780';
+// Toenails: small arcs on each foot
+const toes = (x,w=118) => [x+30,x+w/2,x+w-30].map(c =>
+  `M${c-10},960 C${c-10},942 ${c+10},942 ${c+10},960`).join(' ');
+const allToes = [toes(500),toes(655),toes(810,112),toes(932,100)].join(' ');
 
-const S = (d, c, extra = '') =>
-  `<path d="${d}" fill="none" stroke="${c}" stroke-width="${SW}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
-
-// ---- Shared path constants (single source of truth for outline + colour) ----
-// Head and muzzle are ONE merged silhouette: the outline runs up the left
-// side, over the top, down the right side to the muzzle corner (474,566),
-// then follows the muzzle's own bottom arc back to (190,572). There is no
-// separate head bottom arc, so nothing crosses inside the muzzle.
-const HEAD_D =
-  'M190 572 C176 516 174 462 180 398 C188 308 250 252 338 250 C434 248 504 318 513 410 C518 468 508 524 474 566 C476 618 410 650 326 651 C242 652 192 624 190 572 Z';
-// The muzzle's top arc: one clean interior line, endpoints exactly on the
-// silhouette at the muzzle corners.
-const MUZZLE_TOP_D =
-  'M190 572 C188 520 240 482 326 480 C410 478 472 514 474 566';
-// Closed muzzle region (top arc + bottom arc) for the colour fill.
-const MUZZLE_FILL_D =
-  'M190 572 C188 520 240 482 326 480 C410 478 472 514 474 566 C476 618 410 650 326 651 C242 652 192 624 190 572 Z';
-const EAR_L_D =
-  'M222 262 C200 240 164 240 152 264 C140 288 158 314 186 316 C208 317 222 300 224 282 C225 274 224 267 222 262 Z';
-const EAR_R_D =
-  'M448 250 C470 230 506 232 518 254 C529 276 512 300 486 300 C464 300 450 284 449 268 C449 261 449 255 448 250 Z';
-const BUMP_L_D = 'M212 490 C210 466 224 452 242 452 C260 452 272 466 272 490';
-const BUMP_R_D = 'M330 486 C328 462 342 448 360 448 C378 448 390 462 390 486';
-const SMILE_D = 'M212 592 C280 620 400 618 452 588';
-// Teeth hang FROM the smile line (endpoints sit on the smile curve) and
-// stop well above the muzzle's bottom arc — fully inside the muzzle.
-const TOOTH_L_D = 'M258 610 C257 626 261 636 273 636 C285 636 289 626 288 614';
-const TOOTH_R_D = 'M356 617 C355 630 359 640 371 640 C383 640 387 629 386 613';
-const INNER_EAR_L_D = 'M196 268 C182 260 166 264 164 276 C162 288 174 298 188 296';
-const INNER_EAR_R_D = 'M474 256 C490 248 506 250 508 260 C510 270 500 280 488 279';
-// Tail: ONE single open curve leaving the rump's rear edge and sweeping
-// outward, away from the body edge (no parallel run, no loop, no fill),
-// ending in a tiny tuft of 2 short strokes at its tip.
-const TAIL_D = 'M1050 428 C1076 444 1090 470 1091 500';
-const TAIL_TUFT_1_D = 'M1091 500 C1100 506 1104 514 1102 524';
-const TAIL_TUFT_2_D = 'M1091 500 C1083 507 1080 515 1082 525';
-
-// Eyes: filled ovals (in the layer colour) with a permanent cream highlight.
-function eye(cx, cy, w, h, c) {
-  const d = `M${cx} ${cy - h} C${cx + w} ${cy - h} ${cx + w + 3} ${cy - h * 0.2} ${cx + w} ${cy + h * 0.55} C${cx + w * 0.6} ${cy + h} ${cx - w * 0.6} ${cy + h} ${cx - w} ${cy + h * 0.55} C${cx - w - 3} ${cy - h * 0.2} ${cx - w} ${cy - h} ${cx} ${cy - h} Z`;
-  return `<path d="${d}" fill="${c}"/>` +
-    `<circle cx="${cx - w * 0.32}" cy="${cy - h * 0.38}" r="6.5" fill="${CREAM}"/>`;
-}
-
-// Nostril: small filled oval (in the layer colour).
-function nostril(cx, cy, c) {
-  return `<ellipse cx="${cx}" cy="${cy}" rx="9" ry="6" fill="${c}"/>`;
-}
-
-// ---- The 9 layers. layers[i] is what step i+1 ADDS. ----
-export const LAYERS = [
-  // 1 — eyes + eyebrows
-  (c) =>
-    eye(292, 392, 24, 30, c) +
-    eye(392, 386, 22, 28, c) +
-    S('M264 346 Q292 331 318 346', c) +
-    S('M364 340 Q390 327 414 342', c),
-  // 2 — head outline + wide muzzle (merged: silhouette + muzzle top arc)
-  (c) => S(HEAD_D, c) + S(MUZZLE_TOP_D, c),
-  // 3 — ears + nostril bumps + nostril dots
-  (c) =>
-    S(EAR_L_D, c) +
-    S(EAR_R_D, c) +
-    S(BUMP_L_D, c) +
-    S(BUMP_R_D, c) +
-    nostril(242, 474, c) +
-    nostril(360, 470, c),
-  // 4 — smile + two teeth
-  (c) => S(SMILE_D, c) + S(TOOTH_L_D, c) + S(TOOTH_R_D, c),
-  // 5 — chest + back line + rump + belly line (the barrel body)
-  (c) =>
-    S('M460 606 C492 642 528 676 552 706', c) +
-    S('M500 350 C600 306 820 296 936 310 C1018 320 1052 386 1054 486 C1056 586 1036 668 990 704', c) +
-    S('M556 712 C690 738 860 736 962 706', c),
-  // 6 — front legs (near + far), short and sturdy
-  (c) =>
-    S('M572 716 C570 776 570 838 573 894 C574 902 628 902 629 894 C631 836 631 780 628 722', c) +
-    S('M656 722 C654 778 654 836 656 888 C657 895 702 895 703 888 C705 834 705 778 702 724', c),
-  // 7 — hind legs (near + far)
-  (c) =>
-    S('M884 712 C882 774 882 838 885 894 C886 902 932 902 933 894 C935 836 934 776 930 714', c) +
-    S('M940 700 C939 760 939 826 941 888 C942 895 984 895 985 888 C987 826 986 756 978 694', c),
-  // 8 — tiny tail + toenails
-  (c) =>
-    S(TAIL_D, c) +
-    S(TAIL_TUFT_1_D, c) +
-    S(TAIL_TUFT_2_D, c) +
-    S('M584 884 C589 876 597 876 601 884', c) +
-    S('M606 884 C611 876 619 876 623 884', c) +
-    S('M664 878 C669 871 676 871 680 878', c) +
-    S('M684 878 C689 871 696 871 700 878', c) +
-    S('M893 884 C898 876 906 876 910 884', c) +
-    S('M914 884 C919 876 927 876 931 884', c) +
-    S('M949 878 C954 871 961 871 965 878', c) +
-    S('M968 878 C973 871 980 871 984 878', c),
-  // 9 — finishing details: inner ears + cheek lines
-  (c) =>
-    S(INNER_EAR_L_D, c) +
-    S(INNER_EAR_R_D, c) +
-    S('M206 538 C198 554 198 572 206 588', c) +
-    S('M458 534 C466 550 466 568 458 582', c),
+// Guides (step 1, fade out)
+const guides = [
+  '<ellipse cx="755" cy="560" rx="330" ry="255"/>',
+  '<circle cx="380" cy="510" r="212"/>',
+  '<ellipse cx="375" cy="605" rx="212" ry="142"/>',
+  '<path d="M559,800 L559,960 M714,800 L714,960 M866,800 L866,960 M982,800 L982,960"/>',
+  '<path d="M110,960 L1110,960"/>',
 ];
 
-// Inner SVG for step k (1..9): layers before k in navy, layer k in coral.
-export function stepInner(k) {
-  const parts = [];
-  for (let i = 0; i < k - 1; i++) parts.push(LAYERS[i](NAVY));
-  parts.push(LAYERS[k - 1](CORAL));
-  return parts.join('\n');
+// Layer order with fill keys for colour version
+// each: [stepIntroduced, pathD, fillKey]
+const layers = [
+  [7, legFR, 'far'], [7, legHR, 'far'],
+  [5, legFL, 'body'], [6, legHL, 'body'],
+  [6, tailD, 'body'],
+  [2, bodyD, 'body'],
+  [3, earL, 'body'], [3, earR, 'body'],
+  [3, headD, 'body'],
+  [4, muzzleD, 'muzzle'],
+];
+const details = [
+  [8, browL],[8, browR],[8, smile],[8, chin],
+  [9, cheekL],[9, cheekR],[9, fold1],[9, fold2],[9, allToes],
+  [3, earLi],[3, earRi],
+];
+const filledDetails = [ // eyes/nostrils filled navy
+  [8, eyeL],[8, eyeR],[8, nosL],[8, nosR],
+];
+
+const FILLS = { body:'#8E8FA8', far:'#74758E', muzzle:'#C9A7B8' };
+
+function shape(d, stroke, fill) {
+  return `<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
+}
+function line(d, stroke, w=8) {
+  return `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 }
 
-// Inner SVG for the final outline: every layer navy.
+export function stepInner(n) {
+  let s = '';
+  if (n <= 3) {
+    const op = n === 1 ? 1 : n === 2 ? 0.45 : 0.22;
+    const col = n === 1 ? CORAL : '#9FB2C8';
+    s += `<g fill="none" stroke="${col}" stroke-width="7" stroke-linecap="round" opacity="${op}">${guides.join('')}</g>`;
+  }
+  for (const [step, d] of layers) {
+    if (step > n) continue;
+    s += shape(d, step === n ? CORAL : NAVY, CREAM);
+  }
+  for (const [step, d] of details) {
+    if (step > n) continue;
+    s += line(d, step === n ? CORAL : NAVY);
+  }
+  for (const [step, d] of filledDetails) {
+    if (step > n) continue;
+    s += `<path d="${d}" fill="${step === n ? CORAL : NAVY}" stroke="none"/>`;
+  }
+  // eye shine
+  if (n >= 8) s += `<circle cx="315" cy="418" r="5.5" fill="${CREAM}"/><circle cx="448" cy="418" r="5.5" fill="${CREAM}"/>`;
+  return s;
+}
+
 export function finalInner() {
-  return LAYERS.map((l) => l(NAVY)).join('\n');
+  let s = '';
+  for (const [, d] of layers) s += shape(d, NAVY, CREAM);
+  for (const [, d] of details) s += line(d, NAVY);
+  for (const [, d] of filledDetails) s += `<path d="${d}" fill="${NAVY}" stroke="none"/>`;
+  s += `<circle cx="315" cy="418" r="5.5" fill="${CREAM}"/><circle cx="448" cy="418" r="5.5" fill="${CREAM}"/>`;
+  return s;
 }
-
-// ---- Fully coloured version of the same master ----
-const SKIN = '#B8B3D1'; // soft grey-lavender
-const BODY_FILL_D =
-  'M500 350 C600 306 820 296 936 310 C1018 320 1052 386 1054 486 C1056 586 1036 668 990 704 C962 716 940 712 900 712 C800 730 660 732 556 712 C530 680 494 644 460 606 C456 536 474 428 500 350 Z';
-const INNER_EAR_FILL_L =
-  'M196 268 C182 260 166 264 164 276 C162 288 174 298 188 296 C184 284 186 274 196 268 Z';
-const INNER_EAR_FILL_R =
-  'M474 256 C490 248 506 250 508 260 C510 270 500 280 488 279 C490 268 484 260 474 256 Z';
 
 export function colorInner() {
-  const legNearF = 'M572 716 C570 776 570 838 573 894 C574 902 628 902 629 894 C631 836 631 780 628 722 Z';
-  const legFarF = 'M656 722 C654 778 654 836 656 888 C657 895 702 895 703 888 C705 834 705 778 702 724 Z';
-  const legNearH = 'M884 712 C882 774 882 838 885 894 C886 902 932 902 933 894 C935 836 934 776 930 714 Z';
-  const legFarH = 'M940 700 C939 760 939 826 941 888 C942 895 984 895 985 888 C987 826 986 756 978 694 Z';
-  const LEG_FILL = (d) => `<path d="${d}" fill="${SKIN}"/>`;
-  return [
-    // tail (behind body)
-    S(TAIL_D, NAVY) + S(TAIL_TUFT_1_D, NAVY) + S(TAIL_TUFT_2_D, NAVY),
-    // far legs (body fill covers their tops)
-    LEG_FILL(legFarF) + LEG_FILL(legFarH),
-    // body + head skin fills
-    `<path d="${BODY_FILL_D}" fill="${SKIN}"/>`,
-    // gentle shade hugging the inside of the belly line (its lower edge
-    // stays ~10px ABOVE the belly outline everywhere — no sliver below)
-    `<path d="M566 696 C696 720 856 718 952 692 C946 706 916 718 862 722 C742 727 620 714 566 696 Z" fill="#CFC9E4" opacity="0.7"/>`,
-    `<path d="${HEAD_D}" fill="${SKIN}"/>`,
-    LEG_FILL(legNearF) + LEG_FILL(legNearH),
-    // ears + inner ears
-    `<path d="${EAR_L_D}" fill="${SKIN}"/><path d="${EAR_R_D}" fill="${SKIN}"/>`,
-    `<path d="${INNER_EAR_FILL_L}" fill="#F6A9BC"/><path d="${INNER_EAR_FILL_R}" fill="#F6A9BC"/>`,
-    // pink muzzle + cream teeth
-    `<path d="${MUZZLE_FILL_D}" fill="#F4B8C9"/>`,
-    `<path d="${TOOTH_L_D} Z" fill="#FFF6E6"/><path d="${TOOTH_R_D} Z" fill="#FFF6E6"/>`,
-    // full navy outline of the master on top
-    finalInner(),
-  ].join('\n');
+  let s = '';
+  // legs, tail, ears first (occluded by body/head fills)
+  s += shape(legFR, NAVY, FILLS.far) + shape(legHR, NAVY, FILLS.far);
+  s += shape(legFL, NAVY, FILLS.body) + shape(legHL, NAVY, FILLS.body);
+  s += shape(tailD, NAVY, FILLS.body);
+  s += shape(bodyD, NAVY, FILLS.body);
+  s += `<clipPath id="bodyClip"><path d="${bodyD}"/></clipPath><g clip-path="url(#bodyClip)"><path d="M455,455 C520,350 680,308 820,315 C950,322 1050,400 1072,510 C900,450 640,445 455,455 Z" fill="#7C7D96" opacity="0.55"/><ellipse cx="745" cy="762" rx="235" ry="46" fill="#A6A7BC" opacity="0.6"/></g>`;
+  // Redraw the exact master body outline over the shading (same path, so a
+  // single back/belly line aligned with the final outline, no offset double line).
+  s += shape(bodyD, NAVY, 'none');
+  s += shape(earL, NAVY, FILLS.body) + shape(earR, NAVY, FILLS.body);
+  s += shape(headD, NAVY, FILLS.body);
+  s += shape(muzzleD, NAVY, FILLS.muzzle);
+  s += `<path d="${earLi}" fill="#D9A7BC" stroke="none"/><path d="${earRi}" fill="#D9A7BC" stroke="none"/>`;
+  s += `<ellipse cx="238" cy="645" rx="34" ry="22" fill="#D9A7BC" opacity="0.75"/><ellipse cx="515" cy="645" rx="34" ry="22" fill="#D9A7BC" opacity="0.75"/>`;
+  for (const [, d] of details) s += line(d, NAVY);
+  for (const [, d] of filledDetails) s += `<path d="${d}" fill="${NAVY}" stroke="none"/>`;
+  s += `<circle cx="315" cy="418" r="5.5" fill="#fff"/><circle cx="448" cy="418" r="5.5" fill="#fff"/>`;
+  return s;
 }
 
 export function pageWrap(inner) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
-<rect width="1200" height="1200" fill="${CREAM}"/>
-${inner}
-</svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200"><rect width="1200" height="1200" fill="${CREAM}"/>${inner}</svg>`;
+}
+
+function cell(inner, x, y, scale, label) {
+  return `<g transform="translate(${x},${y}) scale(${scale})"><rect width="1200" height="1200" rx="60" fill="${CREAM}" stroke="#E7DCCB" stroke-width="6"/>${inner}</g>` +
+    `<g transform="translate(${x + 600*scale},${y + 1245*scale})"><rect x="-95" y="-42" width="190" height="72" rx="36" fill="${CORAL}"/><text x="0" y="10" font-family="Arial, sans-serif" font-size="42" font-weight="bold" fill="#fff" text-anchor="middle">${label}</text></g>`;
+}
+
+export function gridInner() {
+  const scale = 0.46, cw = 1200*scale, gap = 28, cols = 4;
+  const items = [];
+  for (let n = 1; n <= STEP_COUNT; n++) items.push([stepInner(n), String(n)]);
+  items.push([finalInner(), 'Final'], [colorInner(), 'Colour']);
+  const rows = Math.ceil(items.length / cols);
+  const W = cols*cw + (cols+1)*gap, H = rows*(cw+78) + gap;
+  let s = `<rect width="${W}" height="${H}" fill="#FFFFFF"/>`;
+  items.forEach(([inner, label], i) => {
+    const x = gap + (i % cols) * (cw + gap), y = gap + Math.floor(i / cols) * (cw + 78);
+    s += cell(inner, x, y, scale, label);
+  });
+  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(W)}" height="${Math.round(H)}" viewBox="0 0 ${W} ${H}">${s}</svg>` };
+}
+
+export function contactInner() {
+  const scale = 0.42, cw = 1200*scale, gap = 20, cols = 4;
+  const items = [];
+  for (let n = 1; n <= STEP_COUNT; n++) items.push([stepInner(n), String(n)]);
+  items.push([finalInner(), 'Final'], [colorInner(), 'Colour']);
+  const rows = Math.ceil(items.length / cols);
+  const W = cols*cw + (cols+1)*gap, H = rows*(cw+70) + gap;
+  let s = `<rect width="${W}" height="${H}" fill="#FFFFFF"/>`;
+  items.forEach(([inner, label], i) => {
+    const x = gap + (i % cols) * (cw + gap), y = gap + Math.floor(i / cols) * (cw + 70);
+    s += cell(inner, x, y, scale, label);
+  });
+  return { svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(W)}" height="${Math.round(H)}" viewBox="0 0 ${W} ${H}">${s}</svg>` };
 }
