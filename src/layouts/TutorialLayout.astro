@@ -28,6 +28,16 @@ const { Content, headings = [] } = await render(tutorial);
 const useBody = Boolean(data.useArticleBody);
 const productSections = productsForTutorial(data.slug);
 
+// Frontmatter prose fields may contain markdown links, e.g.
+// [animal drawings](/animal-drawings/). Escape HTML, then render those
+// links as real anchors instead of showing raw markdown.
+const linkify = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\[([^\]]+)\]\((\/[^)\s]+)\)/g, '<a href="$2">$1</a>');
+
 const tocItems = [
   { href: '#overview', label: 'Overview' },
   { href: '#materials', label: 'Materials' },
@@ -136,7 +146,7 @@ const jsonLd = [
         <header class="tutorial-hero">
           <span class="category-badge">{category?.name}</span>
           <h1>{data.h1}</h1>
-          {!useBody && <p>{data.intro}</p>}
+          {!useBody && <p set:html={linkify(data.intro)} />}
           <p class="editorial-meta">
             <span>By {data.author}</span>
             <span aria-hidden="true">·</span>
@@ -229,7 +239,7 @@ const jsonLd = [
 
               <section id="before-you-start">
                 <h2>Before you start</h2>
-                <p>{data.beforeYouStart}</p>
+                <p set:html={linkify(data.beforeYouStart)} />
               </section>
 
               <ShopThisSlider products={productSections.top} id="shop-this-top" />
@@ -288,25 +298,25 @@ const jsonLd = [
 
               <section id="refine">
                 <h2>Refine the drawing</h2>
-                <p>{data.refine}</p>
+                <p set:html={linkify(data.refine)} />
               </section>
 
               {data.shading && (
                 <section id="shading">
                   <h2>Shading or coloring</h2>
-                  <p>{data.shading}</p>
+                  <p set:html={linkify(data.shading)} />
                 </section>
               )}
 
               <section id="beginner-variation">
                 <h2>Beginner variation</h2>
-                <p>{data.beginnerVariation}</p>
+                <p set:html={linkify(data.beginnerVariation)} />
               </section>
 
               {data.detailedVariation && (
                 <section id="detailed-variation">
                   <h2>Detailed variation</h2>
-                  <p>{data.detailedVariation}</p>
+                  <p set:html={linkify(data.detailedVariation)} />
                 </section>
               )}
 
@@ -351,7 +361,7 @@ const jsonLd = [
 
               <section>
                 <h2>Conclusion</h2>
-                <p>{data.conclusion}</p>
+                <p set:html={linkify(data.conclusion)} />
               </section>
             </div>
           )
