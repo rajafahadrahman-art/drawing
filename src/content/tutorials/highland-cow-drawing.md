@@ -1,7 +1,7 @@
 ---
-title: 'Highland Cow Drawing: Easy Step-by-Step Tutorial'
-metaTitle: 'Highland Cow Drawing: Draw a Shaggy Coo Step by Step'
-description: 'Learn highland cow drawing with easy steps for the hanging fringe, long sweeping horns, and shaggy skirt. Build a ginger coo and colour her warm brown.'
+title: 'Scottish Highland Cow Drawing With Fringe'
+metaTitle: 'Highland Cow Face Drawing: Fringe and Horns Step by Step'
+description: 'Draw a shaggy highland cow with a fringe over her eyes, sweeping horns and a skirt of ginger hair in sixteen steps, then colour her warm ginger brown.'
 focusKeyword: highland cow drawing
 secondaryKeywords:
   - highland cow face drawing
@@ -152,43 +152,55 @@ relatedGuides:
   - line-control
   - proportions
 faqs:
-  - question: What is the easiest way to start a highland cow drawing?
-    answer: 'Start with light guide landmarks: the back-to-head-top line, a wedge for the face and fringe, two horn landmarks, the skirt-bottom line, four leg landmarks and one ground line. Then draw the broad muzzle. The coo stands in side view facing left, and that simple landmark start makes the whole lesson easy.'
-  - question: Why does the fringe cover the eyes?
-    answer: 'That long fringe, called a dossan, shields the eyes from wind, rain and flies in the Scottish hills. In this highland cow drawing the fringe top arrives in step four and the hanging points in step five, and the eye itself waits until the final step, peeking out from under the hair.'
-  - question: Can I make a highland cow face drawing on its own?
-    answer: 'Yes - steps two to eight are a complete highland cow face drawing by themselves: muzzle, jaw shag, fringe, both horns and neck mane. Enlarge those steps to fill the page, add the eye and nostrils from the final step, and colour the fringe ginger.'
-  - question: How do I make a realistic highland cow drawing?
-    answer: 'Keep the same build order, then slow down on the hair: layer many fine fringe points, shaggy skirt strands, and soft shading in the ginger coat. A realistic highland cow drawing also keeps the horns long, pale and sweeping, so master the clean outline first.'
+  - question: 'Why does the fringe cover her eyes?'
+    answer: 'The dossan shields eyes from wind, rain and flies in the Scottish hills. Here it arrives in steps four and five, and the eye peeks out only in the final step.'
+  - question: 'Can I draw just the face?'
+    answer: 'Yes. Muzzle, jaw shag, fringe, both horns and neck mane make a complete highland cow face drawing. Enlarge those steps and add the eye and nostrils from the end.'
+  - question: 'How do I draw a baby version?'
+    answer: 'Shorten the horns to nubs, enlarge the fringe and eye, and round the skirt. That cute baby highland cow drawing keeps the same build order in miniature.'
+  - question: 'What colours suit a scottish highland cow drawing?'
+    answer: 'Ginger brown coat and fringe, cream muzzle, pale cream horns, dark brown hooves. A misty glen background with purple heather completes the Highlands mood.'
+extraSections:
+  - heading: 'Hair, Hair, Everywhere'
+    level: 2
+    position: afterBeforeYouStart
+    body: 'Almost every line on this animal is a hair edge: fringe points, jaw shag, neck mane, skirt bottom, shaggy legs. Draw hair as points and waves, never as smooth curves, and the coo appears.'
+    list:
+      - 'Fringe: long hanging points'
+      - 'Skirt: shaggy points all around'
+      - 'Legs: shaggy edges, hooves below'
+      - 'Muzzle: the one smooth shape'
+  - heading: 'Highland Scene Ideas'
+    level: 3
+    position: afterRefine
+    body: 'Stone wall, purple heather, misty hills and a second smaller coo grazing behind turn the single animal into a glen. Keep the background soft so the ginger coat glows.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Highland Cow Drawing Tutorial: Easy Steps for Beginners'
-intro: 'This shaggy ginger coo starts with light guide landmarks, then grows a broad muzzle, a long fringe hanging over her face, two sweeping horns, and a skirt of hair all around her body. The fringe and horns are drawn before the body, so her famous hairstyle is set from the start. This lesson finishes in ginger brown with a cream muzzle and pale horns. It is a highland cow drawing simple enough for beginners and kids, and the hairiest resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'If you have ever wondered how to draw a highland cow with that famous fringe, remember the order: muzzle first, fringe top second, hanging fringe points third, then each horn joined at the poll. Start with the back-to-head-top line, a wedge for the face and fringe, two horn landmarks, the skirt-bottom line, four leg landmarks and one ground line. The coo stands in side view facing left, so both horns show. Keep your HB pencil light, because the guide landmarks fade and are gone by step four.'
-refine: 'Refine your highland cow drawing by checking the fringe: hanging points, never a smooth cap. Keep the horns long and sweeping without crossing the fringe outline, the body a shaggy skirt rather than a smooth oval, and all four hooves flat on the same ground line. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches. Clean lines are what separate a finished piece from a rough warm-up sketch.'
+h1: 'Cute Baby Highland Cow Drawing: Shaggy Skirt Tutorial'
+intro: 'She cannot quite see you, and she does not mind. A curtain of ginger fringe hangs over her eyes, horns sweep wide on both sides, and hair skirts her whole body like a winter coat she never takes off. Sixteen steps build muzzle, fringe, horns, then the shaggy body in two skirt halves. She grazes among our [animal drawings](/animal-drawings/) as the hairiest resident by far.'
+beforeYouStart: 'Learning how to draw a highland cow? Hair order matters. Muzzle first, fringe top second, hanging fringe points third, then each horn joined at the poll behind the fringe. Guides mark the face wedge, two horn landmarks and the skirt-bottom line before real lines land. The eye waits until the final step, peeking out from under the hair, so the face looks blank for a long while. Trust the fringe.'
+refine: 'Run your eye along the skirt bottom: shaggy points all the way around, never a smooth oval edge. Then the fringe: hanging points, not a cap. Then the horns: long, sweeping, tips up. A realistic highland cow drawing is mostly those three hair checks plus a broad muzzle.'
 shading: 'Colour the coat and fringe ginger brown, with a cream muzzle, pale cream horns, and dark brown hooves. A soft shadow under the shaggy skirt grounds all that hair. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the muzzle the palest shape so the face stays the centre of attention.'
 beginnerVariation: 'For a simpler highland cow drawing, draw the muzzle, fringe, both horns, the back and four straight legs, and skip the skirt fur lines. Younger artists can enlarge the fringe and round the body to turn the same shapes into a cute baby highland cow drawing, or shrink the horns for a cartoon highland cow drawing easy enough for a card.'
 detailedVariation: 'For a highland scene, draw your coo standing in a misty glen with purple heather at her hooves, stone walls behind, and soft hills in the distance. Add a second smaller coo grazing nearby and low clouds over the tops, and the single animal becomes a whole storybook page. A scottish highland cow drawing scene like that makes a proud poster for any classroom wall.'
 conclusion: 'Hanging fringe, sweeping horns, shaggy skirt - that is the whole coo, and your drawing of highland cow charm now carries all three. It makes a proud page in any farm sketchbook, and it pairs beautifully with its horned neighbours. Wander onward to a tall [moose drawing](/moose-drawing/), a strong [bull drawing](/bull-drawing/), or a mighty [buffalo drawing](/buffalo-drawing/).'
 commonMistakes:
-  - 'Short straight horns; the horns are long, sweeping, and joined at the poll behind the fringe.'
-  - 'Fringe drawn as a smooth cap; it should hang in long points over the face.'
-  - 'A smooth oval body; the coat hangs as a shaggy skirt all around.'
-  - 'Legs as straight pillars; keep shaggy edges on the legs and hooves flat on one ground line.'
-  - 'Muzzle too small or pointed; the muzzle is broad, with the mouth curve underneath.'
-  - 'Leaving the light guide landmarks in the finished drawing; they fade out and are gone by step four.'
+  - 'Fringe as a smooth cap; it hangs in long points over the face.'
+  - 'Short straight horns; they sweep long and wide from the poll.'
+  - 'Smooth oval body; the coat hangs as a shaggy skirt.'
+  - 'Muzzle small or pointed; it is broad with a mouth curve under.'
+  - 'Pillar legs without shaggy edges or hooves.'
+  - 'Guide landmarks left in the finished picture.'
 tips:
-  - 'Guide landmarks come first and are gone by step four.'
-  - 'Fringe top in step four, hanging points in step five, horns in steps six and seven.'
-  - 'The shaggy skirt is drawn in two halves: rear in step eleven, front in step twelve.'
-  - 'One leg at a time: near front in step thirteen, far front in step fourteen, near hind in step fifteen.'
-  - 'Far hind leg, eye and nostrils finish the picture in step sixteen.'
-  - 'The fringe and horns are the trickiest part: fringe first, then each horn at the poll.'
-  - 'Leave extra room at the top of the page; the horns sweep wide and tall.'
+  - 'Fringe top in step four, hanging points in step five, horns after.'
+  - 'Skirt in two halves: rear in step eleven, front in step twelve.'
+  - 'Leave width at the top of the page for the horn sweep.'
+  - 'A cartoon highland cow drawing easy version rounds the fringe into one bobble.'
+  - 'Colour horns pale cream against the ginger coat.'
 steps:
   - title: Draw the Light Guide Landmarks
     body: 'Draw the back-to-head-top line, a wedge for the face and fringe, two horn landmarks, the skirt-bottom line, four leg landmarks and one long ground line, all in light pencil. These landmarks are the start of your highland cow drawing.'
