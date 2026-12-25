@@ -1,0 +1,302 @@
+---
+import '../../styles/step-player.css';
+
+interface Step {
+  title: string;
+  body: string;
+  tip?: string;
+}
+interface StepImage {
+  src: string;
+  alt: string;
+  title?: string;
+  width: number;
+  height: number;
+}
+interface Props {
+  steps: Step[];
+  images: StepImage[];
+  colorImage?: string;
+  worksheetPdf: string;
+  focusKeyword: string;
+}
+const { steps, images, colorImage, worksheetPdf, focusKeyword } = Astro.props;
+const total = Math.min(steps.length, images.length);
+const playerSteps = steps.slice(0, total).map((step, i) => ({
+  title: step.title,
+  body: step.body,
+  src: images[i].src,
+  alt: images[i].alt,
+}));
+const first = playerSteps[0];
+---
+
+{
+  total > 0 && first && (
+    <section class="step-player" data-step-player tabindex="0" aria-label={`Interactive ${focusKeyword} step player`}>
+      <script type="application/json" data-player-data set:html={JSON.stringify({ steps: playerSteps, colorImage: colorImage || '' })} />
+      <div class="step-player__top">
+        <div class="step-player__stage">
+          <span class="step-player__stage-label">✏️ Your Drawing</span>
+          <button class="step-player__zoom" type="button" data-player-zoom aria-label="Zoom step image">
+            🔍 Zoom
+          </button>
+          <p class="step-player__stage-step" data-player-stage-step>
+            STEP 1
+          </p>
+          <img
+            class="step-player__image"
+            data-player-image
+            src={first.src}
+            alt={first.alt}
+            width="1200"
+            height="1200"
+            loading="eager"
+            decoding="async"
+          />
+          <p class="step-player__legend">
+            <span class="step-player__legend-new" aria-hidden="true" /> New lines
+            <span class="step-player__legend-old" aria-hidden="true" /> Already drawn
+          </p>
+        </div>
+
+        <div class="step-player__panel">
+          <p class="step-player__pill" data-player-pill>
+            Step 1 of {total}
+          </p>
+          <p class="step-player__heading" data-player-heading>
+            Step 1: {first.title}
+          </p>
+          <p class="step-player__body" data-player-body>
+            {first.body}
+          </p>
+          <div class="step-player__markers" data-player-markers aria-hidden="true">
+            {playerSteps.map((_, i) => (
+              <span class:list={['step-player__marker', { 'is-current': i === 0 }]} data-marker={i}>
+                {i + 1}
+              </span>
+            ))}
+          </div>
+          <p class="step-player__progress" data-player-progress>
+            0 done — {total} to go
+          </p>
+          <div class="step-player__nav">
+            <button class="step-player__back" type="button" data-player-back disabled>
+              ← Back
+            </button>
+            <button class="step-player__next" type="button" data-player-next>
+              Next Step →
+            </button>
+          </div>
+          <div class="step-player__tools">
+            <button class="step-player__read" type="button" data-player-read>
+              🔊 Read to Me
+            </button>
+            <label class="step-player__trace">
+              Trace Mode
+              <input type="checkbox" data-player-trace />
+              <span class="step-player__switch" aria-hidden="true" />
+            </label>
+          </div>
+          <p class="step-player__celebration" data-player-celebration hidden>
+            🎉 You did it! Great drawing!
+          </p>
+        </div>
+
+        <div class="step-player__side">
+          <button class="step-player__side-btn" type="button" data-player-colour disabled={!colorImage}>
+            <span aria-hidden="true">🎨</span>
+            Colour It
+          </button>
+          <a class="step-player__side-btn" href={worksheetPdf} download>
+            <span aria-hidden="true">🖨️</span>
+            Print Worksheet
+          </a>
+          <button class="step-player__side-btn step-player__side-btn--done" type="button" data-player-did-it>
+            <span aria-hidden="true">⭐</span>
+            I Did It!
+          </button>
+        </div>
+      </div>
+
+      <div class="step-player__strip-wrap">
+        <p class="step-player__strip-label">
+          All
+          <br />
+          Steps
+        </p>
+        <div class="step-player__strip" data-player-strip>
+          {playerSteps.map((step, i) => (
+            <button
+              class:list={['step-player__thumb', { 'is-current': i === 0 }]}
+              type="button"
+              data-player-thumb={i}
+              aria-label={`Go to step ${i + 1}: ${step.title}`}
+              aria-current={i === 0 ? 'step' : undefined}
+            >
+              <span class="step-player__thumb-badge" data-thumb-badge>{i + 1}</span>
+              <span class="step-player__thumb-here" data-thumb-here hidden={i !== 0}>
+                You are here
+              </span>
+              <img src={step.src} alt="" width="1200" height="1200" loading="lazy" decoding="async" />
+              <span class="step-player__thumb-title">{step.title}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div class="step-player__lightbox" data-player-lightbox hidden role="dialog" aria-modal="true" aria-label="Zoomed step image">
+        <button class="step-player__lightbox-close" type="button" data-player-lightbox-close aria-label="Close zoom">
+          ✕
+        </button>
+        <img data-player-lightbox-image src={first.src} alt={first.alt} width="1200" height="1200" />
+      </div>
+    </section>
+  )
+}
+
+<script>
+  document.querySelectorAll('[data-step-player]').forEach((root) => {
+    const dataEl = root.querySelector('[data-player-data]');
+    if (!dataEl) return;
+    const { steps, colorImage } = JSON.parse(dataEl.textContent || '{"steps":[]}');
+    const total = steps.length;
+    if (!total) return;
+
+    const image = root.querySelector('[data-player-image]');
+    const stageStep = root.querySelector('[data-player-stage-step]');
+    const pill = root.querySelector('[data-player-pill]');
+    const heading = root.querySelector('[data-player-heading]');
+    const body = root.querySelector('[data-player-body]');
+    const progress = root.querySelector('[data-player-progress]');
+    const back = root.querySelector('[data-player-back]');
+    const next = root.querySelector('[data-player-next]');
+    const markers = [...root.querySelectorAll('[data-marker]')];
+    const thumbs = [...root.querySelectorAll('[data-player-thumb]')];
+    const celebration = root.querySelector('[data-player-celebration]');
+    const trace = root.querySelector('[data-player-trace]');
+    const colourBtn = root.querySelector('[data-player-colour]');
+    const lightbox = root.querySelector('[data-player-lightbox]');
+    const lightboxImage = root.querySelector('[data-player-lightbox-image]');
+
+    let current = 0;
+    let colourMode = false;
+    const done = new Set();
+
+    steps.forEach((step) => {
+      const preload = new Image();
+      preload.src = step.src;
+    });
+    if (colorImage) {
+      const preload = new Image();
+      preload.src = colorImage;
+    }
+
+    function render() {
+      const step = steps[current];
+      image.src = colourMode && colorImage ? colorImage : step.src;
+      image.alt = colourMode ? `${step.alt} coloured` : step.alt;
+      image.classList.toggle('is-trace', Boolean(trace.checked));
+      stageStep.textContent = colourMode ? 'COLOUR' : `STEP ${current + 1}`;
+      pill.textContent = colourMode ? 'Colour version' : `Step ${current + 1} of ${total}`;
+      heading.textContent = colourMode ? 'Colour It' : `Step ${current + 1}: ${step.title}`;
+      body.textContent = colourMode
+        ? 'Here is the finished drawing in colour. Use it as your colour guide, or tap Colour It again to go back to the steps.'
+        : step.body;
+      progress.textContent = `${done.size} done — ${total - done.size} to go!`;
+      back.disabled = current === 0;
+      next.textContent = current === total - 1 ? 'Finish ✓' : 'Next Step →';
+      colourBtn.classList.toggle('is-active', colourMode);
+      markers.forEach((marker, i) => {
+        marker.classList.toggle('is-done', done.has(i));
+        marker.classList.toggle('is-current', i === current && !done.has(i));
+        marker.textContent = done.has(i) ? '✓' : String(i + 1);
+      });
+      thumbs.forEach((thumb, i) => {
+        thumb.classList.toggle('is-current', i === current);
+        thumb.classList.toggle('is-done', done.has(i));
+        if (i === current) thumb.setAttribute('aria-current', 'step');
+        else thumb.removeAttribute('aria-current');
+        const badge = thumb.querySelector('[data-thumb-badge]');
+        if (badge) badge.textContent = done.has(i) ? '✓' : String(i + 1);
+        const here = thumb.querySelector('[data-thumb-here]');
+        if (here) here.hidden = i !== current;
+      });
+      const currentThumb = thumbs[current];
+      if (currentThumb) currentThumb.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
+    }
+
+    function go(index, markDone = false) {
+      if (markDone) done.add(current);
+      current = Math.max(0, Math.min(total - 1, index));
+      colourMode = false;
+      celebration.hidden = done.size !== total;
+      render();
+    }
+
+    next.addEventListener('click', () => {
+      if (current === total - 1) {
+        done.add(current);
+        celebration.hidden = false;
+        render();
+      } else {
+        go(current + 1, true);
+      }
+    });
+    back.addEventListener('click', () => go(current - 1));
+    thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => go(i)));
+    trace.addEventListener('change', render);
+    colourBtn.addEventListener('click', () => {
+      if (!colorImage) return;
+      colourMode = !colourMode;
+      render();
+    });
+    root.querySelector('[data-player-did-it]').addEventListener('click', () => {
+      steps.forEach((_, i) => done.add(i));
+      current = total - 1;
+      colourMode = false;
+      celebration.hidden = false;
+      render();
+    });
+    root.querySelector('[data-player-read]').addEventListener('click', () => {
+      if (!('speechSynthesis' in window)) return;
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        return;
+      }
+      const step = steps[current];
+      const utterance = new SpeechSynthesisUtterance(
+        colourMode ? 'Colour version. Use the finished picture as your colour guide.' : `Step ${current + 1}. ${step.title}. ${step.body}`
+      );
+      utterance.rate = 0.95;
+      window.speechSynthesis.speak(utterance);
+    });
+    root.querySelector('[data-player-zoom]').addEventListener('click', () => {
+      lightboxImage.src = image.src;
+      lightboxImage.alt = image.alt;
+      lightbox.hidden = false;
+      root.querySelector('[data-player-lightbox-close]').focus();
+    });
+    const closeLightbox = () => {
+      lightbox.hidden = true;
+      root.focus();
+    };
+    root.querySelector('[data-player-lightbox-close]').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    root.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !lightbox.hidden) closeLightbox();
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        next.click();
+      }
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        back.click();
+      }
+    });
+
+    render();
+  });
+</script>
