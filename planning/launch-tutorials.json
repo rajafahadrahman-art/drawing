@@ -593,5 +593,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 85
+  },
+  {
+    "focus": "buffalo drawing",
+    "slug": "buffalo-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 86
+  },
+  {
+    "focus": "kangaroo drawing",
+    "slug": "kangaroo-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 87
+  },
+  {
+    "focus": "highland cow drawing",
+    "slug": "highland-cow-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 88
+  },
+  {
+    "focus": "black panther drawing",
+    "slug": "black-panther-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 89
+  },
+  {
+    "focus": "arctic fox drawing",
+    "slug": "arctic-fox-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 90
   }
 ]
