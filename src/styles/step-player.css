@@ -1,5 +1,12 @@
 /* Interactive step player, above "Before you start" on tutorial pages.
    Brand: cream #FFF9F0, coral #FF765E, navy #27364B. */
+/* Sidebar starts below the player (offset set by StepPlayer script), so it
+   only appears once the player has been scrolled past, then sticks. */
+@media (min-width: 1100px) {
+  .tutorial-layout .tutorial-sidebar {
+    margin-top: var(--step-player-sidebar-offset, 0px);
+  }
+}
 .step-player {
   --player-coral: #ff765e;
   --player-coral-dark: #e85a44;
@@ -122,12 +129,6 @@
   font-weight: 800;
   line-height: 1.25;
   margin: 0 0 0.5rem;
-}
-.step-player__body {
-  font-size: 0.92rem;
-  line-height: 1.55;
-  color: #44546a;
-  margin: 0 0 0.9rem;
 }
 .step-player__markers {
   display: flex;
