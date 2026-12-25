@@ -1,7 +1,7 @@
 ---
-title: 'Crocodile Drawing: Easy Step-by-Step Tutorial'
-metaTitle: 'Crocodile Drawing: Draw a Real Croc Step by Step Easy'
-description: 'Learn crocodile drawing with easy steps for the long V snout, bumpy scutes, and the famous fourth tooth. Build a real croc and colour it moss green today.'
+title: 'Croc Drawing With the Famous Fourth Tooth'
+metaTitle: 'Crocodile Drawing Easy: V Snout and Scutes Step by Step'
+description: 'Draw a river crocodile with a pointed V snout, the big fourth tooth outside the mouth, and rows of scutes in fifteen steps, then colour him olive green.'
 focusKeyword: crocodile drawing
 secondaryKeywords:
   - nile crocodile drawing
@@ -150,45 +150,55 @@ relatedGuides:
   - line-control
   - proportions
 faqs:
-  - question: What is the easiest way to start a crocodile drawing?
-    answer: 'Start with light guide landmarks: the long low body outline, a pointed snout wedge, an eye circle, leg marks, a tail curve and one ground line. Then draw the snout top over the wedge. The crocodile faces left in full side view, and that simple shape first start makes the whole lesson easy.'
-  - question: How is a crocodile different from an alligator?
-    answer: 'Look at the snout and the teeth. A crocodile has a long narrow V-shaped snout, and its big fourth lower tooth sticks up outside the closed mouth. An alligator has a wide U-shaped snout and hides that tooth. This tutorial draws both crocodile clues: the V snout in step two and the fourth tooth in step four.'
-  - question: Can this become a nile crocodile drawing?
-    answer: 'Yes - the nile crocodile is the classic big river croc, and this side view already matches it. Colour the back a deep olive green, keep the belly band warm cream, and add muddy riverbank tones under the feet. An american crocodile drawing uses the same outline with paler grey-green colours instead.'
-  - question: How do I make a detailed crocodile drawing?
-    answer: 'Keep the same build order, then slow down on the armour: add extra rows of oval scutes, ring lines all the way down the tail, and scale marks on the legs. A realistic easy crocodile drawing keeps the clean outline and simply shades the olive green in soft layers, so master the outline first.'
+  - question: 'Crocodile or alligator: what is the difference?'
+    answer: 'The snout and the tooth. A crocodile has a pointed V snout and the fourth lower tooth shows outside the closed mouth. An alligator has a rounded U snout and hides that tooth. This tutorial draws both crocodile clues in the first four steps.'
+  - question: 'Which crocodile is this?'
+    answer: 'The shape suits a nile crocodile drawing or an american crocodile drawing equally; both share the V snout and visible fourth tooth. Colour decides the species: olive for Nile, greyer for American.'
+  - question: 'Can I draw him in water?'
+    answer: 'Yes. Keep the head, back ridge and tail top above a wavy waterline and hide the legs and belly below it. That easy crocodile in water drawing version is perfect for a river scene.'
+  - question: 'Why do the legs come so late?'
+    answer: 'Because the long body and tail set the proportions first. Short splayed legs added in steps twelve to fourteen tuck under a body that already balances.'
+extraSections:
+  - heading: 'Crocodile Clues Checklist'
+    level: 2
+    position: afterBeforeYouStart
+    body: 'Four clues separate a crocodile from every other long reptile. Tick them off before colouring.'
+    list:
+      - 'Pointed V snout tip'
+      - 'Fourth lower tooth outside the closed mouth'
+      - 'Raised eye bump with vertical pupil'
+      - 'Rows of scutes along back and flank'
+  - heading: 'Riverbank Scene Ideas'
+    level: 3
+    position: afterRefine
+    body: 'Mud bank, reeds, a low sun and birds on his back turn the single crocodile into a story. Keep the background pale so the olive armour stays the darkest shape.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Crocodile: Easy Crocodile Drawing Tutorial'
-intro: 'This armoured river hunter starts with light guide landmarks, then grows a long narrow V-shaped snout, a bumpy scuted back, a heavy low body, and a thick tail tapering to a point. The famous fourth tooth sticks up outside the closed mouth, and that one tooth tells everyone this is a croc. This lesson finishes in olive green with a cream jaw and belly. It is a crocodile drawing easy enough for beginners and kids, and the longest resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'If you have ever wondered how to draw a crocodile that does not turn into an alligator, remember two clues: the long narrow V snout and the fourth tooth outside the mouth. Start with the long low body outline, a pointed wedge for the snout, an eye circle, leg marks, a tail curve and one ground line. The crocodile lies in full side view facing left, low and heavy. Keep your HB pencil light, because the guide landmarks fade and are erased by step four.'
-refine: 'Refine your crocodile drawing by checking the snout: it should stay a long narrow V, never a wide U. Keep the scute bumps attached to the back line, the legs short and bent, and the tail thick at the base tapering to its point. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches. Clean lines are what separate a finished piece from a rough sketch crocodile drawing warm-up.'
+h1: 'Detailed Crocodile Drawing: Teeth, Scutes and Tail Steps'
+intro: 'One tooth gives him away. Even with his mouth closed, the big fourth lower tooth pokes up outside the upper jaw, and that grin is pure crocodile. This croc drawing builds him snout-first: V tip, jaw, teeth, eye bump, then the armoured back and thick tail. He lurks among our [animal drawings](/animal-drawings/) as the oldest-looking resident, and he is far easier than he looks.'
+beforeYouStart: 'Learning how to draw a crocodile? Two shapes carry the whole animal: the pointed V snout and the fourth tooth. That focus is what makes this crocodile drawing easy, even though the armour looks detailed. Get those right in the first four steps and everything after is armour and tail. Guides mark the long low body, snout wedge and eye circle before real lines land. The eye sits on a raised bump in step five, watching over the waterline like a periscope. Legs come late and stay short and splayed.'
+refine: 'Check the snout tip of your crocodile drawing first: sharp V, never rounded. Then the teeth: mouth closed, one big lower tooth outside. Then the tail: thick at the base, tapering to a point, ring lines across it. A realistic easy crocodile drawing is those three checks plus scute ovals kept inside the outline.'
 shading: 'Colour the body olive green, with a cream jaw underside and belly, and a darker olive tail. A soft shadow under the heavy low body grounds all that armour. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the belly band the palest shape so the armour stays the centre of attention.'
 beginnerVariation: 'For a simpler version, draw the V snout, the bumpy back, the low belly and the long tail, then add four short legs and a row of triangle teeth, and skip the scute arcs and scale marks. Younger artists can round the snout a little and enlarge the eye to turn the same shapes into a friendly croc drawing for a first sketchbook page.'
 detailedVariation: 'For a river scene, draw your crocodile half sunk in calm water with only the eyes, nostril bumps and scuted back showing, reeds at the bank, and a heron watching from a log. Add ripples, lily pads, and a low sun, and the single animal becomes a whole storybook page. That easy crocodile in water drawing scene is a favourite for classroom posters.'
 conclusion: 'V snout, bumpy scutes, fourth tooth - that is the whole crocodile, and your crocodile drawing now carries all three clues. It makes a proud page in any river sketchbook, and it pairs beautifully with its scaly neighbours. Wander onward to its wide-snouted cousin the [alligator drawing](/alligator-drawing/), a quick [lizard drawing](/lizard-drawing/), or a giant [t rex drawing](/t-rex-drawing/).'
 commonMistakes:
-  - 'Drawing a wide U-shaped snout; that makes an alligator, so keep the snout a long narrow V.'
-  - 'Hiding all the teeth inside a closed smile; the big fourth lower tooth shows outside the mouth.'
-  - 'Floating teeth off the jaw line; seat every triangle tooth right on the mouth line.'
-  - 'Long straight legs like a dog; crocodile legs are short, bent at the elbow and hock, with flat clawed feet.'
-  - 'Ending the tail short and thin; the tail is thick at the base and tapers to a point.'
-  - 'Scute ovals floating outside the outline; keep every oval inside the back and flank lines.'
-  - 'Leaving the light guide landmarks in the finished drawing; they fade out and are erased by step four.'
+  - 'Snout rounded into a U; that reads as an alligator, not a crocodile.'
+  - 'All lower teeth hidden inside the mouth; the fourth tooth shows outside.'
+  - 'Tail thin like a lizard tail; it is thick and tapering.'
+  - 'Straight pillar legs; legs are short, splayed and jointed.'
+  - 'Scute ovals floating outside the back and flank outline.'
+  - 'Guide landmarks left in the finished picture.'
 tips:
-  - 'Guide landmarks come first in this crocodile drawing and are erased by step four.'
-  - 'Teeth arrive early in step four, with the fourth tooth outside the mouth.'
-  - 'The eye and its raised bump arrive in step five.'
-  - 'One leg at a time: near front in step twelve, far front in step thirteen, near hind in step fourteen.'
-  - 'Claw tips and finishing lines come last in step fifteen.'
-  - 'The snout is the trickiest part: keep it a long narrow V from tip to eyes.'
-  - 'Leave extra room on both sides of the page; snout and tail make this the widest animal in the book.'
-  - 'Practise the fourth tooth on scrap paper first; its tip must show outside the closed mouth.'
+  - 'In this detailed crocodile drawing, draw the V tip in one sharp angle, then soften the top line with bumps.'
+  - 'Teeth sit on the closed mouth line; only the fourth pokes outside.'
+  - 'Scute ridge first, flank ovals second, belly band third.'
+  - 'A sketch crocodile drawing warm-up of just snout and teeth builds confidence.'
+  - 'Colour the belly cream and the back olive for instant depth.'
 steps:
   - title: Draw the Light Guide Landmarks
     body: 'Draw the long low body outline, a pointed wedge for the snout, an eye circle, leg marks and the tail curve, all in light pencil, over one long ground line. These landmarks are the start of your crocodile drawing.'
