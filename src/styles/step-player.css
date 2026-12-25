@@ -497,3 +497,4 @@
   .step-player__finish-card { padding: 0.6rem; border-radius: 16px; }
   .step-player__finish-card figcaption { font-size: 0.88rem; }
 }
+.step-player__thumb--finish { border-color: var(--player-coral); background: #fff7f2; }

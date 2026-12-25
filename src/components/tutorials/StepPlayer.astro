@@ -157,6 +157,20 @@ const first = playerSteps[0];
               <span class="step-player__thumb-title">{step.title}</span>
             </button>
           ))}
+          {finalImage && (
+            <button class="step-player__thumb step-player__thumb--finish" type="button" data-player-finish-thumb="final" aria-label="Show final look">
+              <span class="step-player__thumb-badge" aria-hidden="true">★</span>
+              <img src={finalImage} alt="" width="1200" height="1200" loading="lazy" decoding="async" />
+              <span class="step-player__thumb-title">Final look</span>
+            </button>
+          )}
+          {colorImage && (
+            <button class="step-player__thumb step-player__thumb--finish" type="button" data-player-finish-thumb="color" aria-label="Show coloured version">
+              <span class="step-player__thumb-badge" aria-hidden="true">🎨</span>
+              <img src={colorImage} alt="" width="1200" height="1200" loading="lazy" decoding="async" />
+              <span class="step-player__thumb-title">Coloured version</span>
+            </button>
+          )}
         </div>
       </div>
 
@@ -258,6 +272,22 @@ const first = playerSteps[0];
     });
     back.addEventListener('click', () => go(current - 1));
     thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => go(i)));
+    root.querySelectorAll('[data-player-finish-thumb]').forEach((thumb) => {
+      thumb.addEventListener('click', () => {
+        go(total - 1);
+        if (finish) {
+          finish.hidden = false;
+          finish.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        }
+        const img = thumb.querySelector('img');
+        if (img) {
+          lightboxImage.src = img.src;
+          lightboxImage.alt = thumb.getAttribute('aria-label') || '';
+          lightbox.hidden = false;
+          root.querySelector('[data-player-lightbox-close]').focus();
+        }
+      });
+    });
     trace.addEventListener('change', render);
     colourBtn.addEventListener('click', () => {
       if (!colorImage) return;
