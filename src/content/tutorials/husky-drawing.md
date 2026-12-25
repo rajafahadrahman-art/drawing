@@ -170,6 +170,7 @@ extraSections:
     level: 3
     position: afterRefine
     body: 'Snow hill, pine trees, falling flakes and a sled rope at his chest turn the single husky into a winter story. Keep the snow pale so the dark saddle stands out.'
+publishAt: '2026-12-26T16:00:00+05:00'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false

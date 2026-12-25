@@ -147,6 +147,7 @@ extraSections:
     level: 3
     position: afterRefine
     body: 'A ball of yarn with a loose strand curling toward one paw, paw prints on a rug, and a cushion behind turn the sitting kitten into a story every cat lover recognises.'
+publishAt: '2026-12-26T12:00:00+05:00'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false

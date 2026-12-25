@@ -11,7 +11,7 @@ const d = tutorial.data;
 const categoryName = CATEGORY_META[d.category]?.name?.replace(/ Drawings$/, '') || d.category;
 ---
 
-<article class:list={['tutorial-card', featured && 'tutorial-card--featured']}>
+<article class:list={['tutorial-card', featured && 'tutorial-card--featured']} data-publish-at={d.publishAt ? d.publishAt.toISOString() : undefined}>
   <a class="card-link tutorial-card__media" href={d.permalink} tabindex="-1" aria-hidden="true">
     <img
       src={d.featuredImage}

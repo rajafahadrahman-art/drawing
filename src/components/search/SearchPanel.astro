@@ -48,7 +48,7 @@ const { id = 'site-search', large = false, initialQuery = '' } = Astro.props;
   async function loadIndex() {
     if (window.__drawingingSearchIndex) return window.__drawingingSearchIndex;
     const res = await fetch('/search-index.json');
-    window.__drawingingSearchIndex = await res.json();
+    window.__drawingingSearchIndex = (await res.json()).filter((i) => !i.publishAt || Date.parse(i.publishAt) <= Date.now());
     return window.__drawingingSearchIndex;
   }
 

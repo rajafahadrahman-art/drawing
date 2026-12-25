@@ -52,6 +52,7 @@ const {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="theme-color" content="#0E6B45" />
+    <style>[data-publish-at]{display:none!important}</style>
   </head>
   <body class={bodyClass}>
     <div class="reading-progress" data-reading-progress aria-hidden="true"></div>
@@ -91,6 +92,18 @@ const {
         };
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
+      })();
+    </script>
+    <script is:inline>
+      (() => {
+        const reveal = () => {
+          const now = Date.now();
+          document.querySelectorAll('[data-publish-at]').forEach((el) => {
+            if (Date.parse(el.getAttribute('data-publish-at')) <= now) el.removeAttribute('data-publish-at');
+          });
+        };
+        reveal();
+        setInterval(reveal, 30000);
       })();
     </script>
   </body>

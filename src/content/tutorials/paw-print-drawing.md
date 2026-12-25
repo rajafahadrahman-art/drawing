@@ -116,6 +116,7 @@ extraSections:
     level: 3
     position: afterRefine
     body: 'A trail of prints across a birthday card, one pink print on a notebook, or muddy prints climbing a classroom wall: repeat the shape and it becomes decoration, story and signature at once.'
+publishAt: '2026-12-27T00:00:00+05:00'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false

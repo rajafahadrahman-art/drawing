@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import { SITE } from '../data/site';
 
 export const GET: APIRoute = async () => {
-  const tutorials = await getCollection('tutorials', ({ data }) => !data.draft);
+  const tutorials = await getCollection('tutorials', ({ data }) => !data.draft && (!data.publishAt || data.publishAt.getTime() <= Date.now()));
   const sorted = tutorials.sort((a, b) => b.data.updatedAt.getTime() - a.data.updatedAt.getTime());
   const items = sorted
     .map(

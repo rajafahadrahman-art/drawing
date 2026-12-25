@@ -147,6 +147,7 @@ extraSections:
     level: 3
     position: afterRefine
     body: 'Shallow water, reeds, lily pads, dragonflies and a bird riding on his back turn the single capybara into the internet favourite scene. Keep the water pale so the brown barrel stands out.'
+publishAt: '2026-12-27T04:00:00+05:00'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false

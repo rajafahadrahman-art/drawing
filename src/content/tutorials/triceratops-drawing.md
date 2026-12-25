@@ -164,6 +164,7 @@ extraSections:
     level: 3
     position: afterRefine
     body: 'Palm trees, cracked earth, a distant volcano and ferns at his feet turn the single dinosaur into a lost world. Keep the sky warm and pale so the sage body and cream frill stand out.'
+publishAt: '2026-12-26T20:00:00+05:00'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false

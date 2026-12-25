@@ -23,6 +23,7 @@ const index = files
       tags: data.tags || [],
       permalink: data.permalink,
       slug: data.slug,
+      publishAt: data.publishAt || null,
     };
   })
   .filter(Boolean);
