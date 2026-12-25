@@ -78,6 +78,11 @@ const SLUGS = [
   'highland-cow-drawing',
   'black-panther-drawing',
   'arctic-fox-drawing',
+  'guinea-pig-drawing',
+  'german-shepherd-drawing',
+  'chameleon-drawing',
+  'pug-drawing',
+  'panther-drawing',
 ];
 
 async function stepCountFor(slug) {

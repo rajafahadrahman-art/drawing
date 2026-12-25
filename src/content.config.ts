@@ -66,6 +66,15 @@ const tutorialSchema = z.object({
   commonMistakes: z.array(z.string()),
   tips: z.array(z.string()),
   conclusion: z.string(),
+  extraSections: z.array(
+    z.object({
+      heading: z.string(),
+      level: z.union([z.literal(2), z.literal(3)]).default(2),
+      position: z.enum(['afterBeforeYouStart', 'afterRefine']),
+      body: z.string(),
+      list: z.array(z.string()).optional(),
+    })
+  ).default([]),
   steps: z.array(
     z.object({
       title: z.string(),

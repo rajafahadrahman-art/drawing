@@ -252,6 +252,20 @@ const jsonLd = [
                 <p set:html={linkify(data.beforeYouStart)} />
               </section>
 
+              {(data.extraSections ?? []).filter((s: any) => s.position === 'afterBeforeYouStart').map((s: any) => (
+                <section>
+                  {s.level === 3 ? <h3>{s.heading}</h3> : <h2>{s.heading}</h2>}
+                  <p set:html={linkify(s.body)} />
+                  {s.list && (
+                    <ul>
+                      {s.list.map((item: string) => (
+                        <li set:html={linkify(item)} />
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              ))}
+
               <ShopThisSlider products={productSections.top} id="shop-this-top" />
 
               <section id="steps">
@@ -310,6 +324,21 @@ const jsonLd = [
                 <h2>Refine the drawing</h2>
                 <p set:html={linkify(data.refine)} />
               </section>
+
+
+              {(data.extraSections ?? []).filter((s: any) => s.position === 'afterRefine').map((s: any) => (
+                <section>
+                  {s.level === 3 ? <h3>{s.heading}</h3> : <h2>{s.heading}</h2>}
+                  <p set:html={linkify(s.body)} />
+                  {s.list && (
+                    <ul>
+                      {s.list.map((item: string) => (
+                        <li set:html={linkify(item)} />
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              ))}
 
               {data.shading && (
                 <section id="shading">

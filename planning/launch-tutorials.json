@@ -628,5 +628,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 90
+  },
+  {
+    "focus": "guinea pig drawing",
+    "slug": "guinea-pig-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 91
+  },
+  {
+    "focus": "german shepherd drawing",
+    "slug": "german-shepherd-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 92
+  },
+  {
+    "focus": "chameleon drawing",
+    "slug": "chameleon-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 93
+  },
+  {
+    "focus": "pug drawing",
+    "slug": "pug-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 94
+  },
+  {
+    "focus": "panther drawing",
+    "slug": "panther-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 95
   }
 ]

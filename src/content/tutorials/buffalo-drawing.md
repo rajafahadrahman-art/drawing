@@ -1,7 +1,7 @@
 ---
-title: 'Buffalo Drawing: Easy Step-by-Step Tutorial'
-metaTitle: 'Buffalo Drawing: Draw a Real Bison Step by Step Easy'
-description: 'Learn buffalo drawing with easy steps for the low front-facing head, curved horns, beard, and shaggy cape. Build a mighty bison and colour it brown today.'
+title: 'Bison Drawing: Hump, Horns and Beard'
+metaTitle: 'Easy Buffalo Drawing Tutorial: Draw a Bison Step by Step'
+description: 'Draw a mighty buffalo with a low front-facing head, curved horns, pointed beard and shaggy cape in fourteen steps, then colour the front dark brown today.'
 focusKeyword: buffalo drawing
 secondaryKeywords:
   - easy buffalo drawing
@@ -151,43 +151,55 @@ relatedGuides:
   - line-control
   - proportions
 faqs:
-  - question: What is the easiest way to start a buffalo drawing?
-    answer: 'Start with light guides: one oval for the head, the hump and back outline, leg landmark lines and one ground line. Then draw the low front-facing head over the oval. The body stands in side view while the head looks at you, and that simple shape first start is what makes this buffalo drawing easy for a first try.'
-  - question: Is a buffalo the same as a bison?
-    answer: 'The american buffalo drawing in this tutorial is really the American bison, the shaggy giant of the prairie with the huge shoulder hump and beard. A cape buffalo drawing or african buffalo drawing shows its African cousin instead, with horns that sweep down and up like a helmet. The outline here, with the low head and cape of fur, is the bison.'
-  - question: Why is the head so low?
-    answer: 'A buffalo carries its head low, in front of the great shoulder hump, built for pushing through snow and grass. In this tutorial the head is drawn first and the hump rises behind it in step seven, so the low head and high hump relationship is set from the start.'
-  - question: Can I make a white buffalo drawing?
-    answer: 'Yes - keep the same outline and colour the whole coat pale cream, with slightly darker shading in the cape and beard so the shaggy shapes still show. A white buffalo is rare and special, so the pale version makes a striking page.'
+  - question: 'Buffalo or bison: which is it?'
+    answer: 'The american buffalo drawing on this page is really the American bison, hump, beard, cape and all. A cape buffalo drawing or african buffalo drawing shows the African cousin, whose horns sweep down and up like a helmet.'
+  - question: 'Why is the head so low?'
+    answer: 'Built for pushing through snow and prairie grass, the head hangs in front of the hump, powered by the huge shoulder muscles under the cape. Drawing it first, low, sets the whole silhouette correctly. If the head creeps upward while you work, compare it with the hump peak: the top of the head should sit well below that peak, with the horns reaching up beside the ears rather than above the back.'
+  - question: 'Can I colour him white?'
+    answer: 'Yes. A white buffalo drawing keeps the same outline in pale cream, with slightly darker shading in the cape and beard so the shaggy shapes still show. White calves are rare and celebrated, so the pale version makes a striking page, especially against a deep blue evening sky or dark pine trees behind the prairie grass.'
+  - question: 'How do I make a cute version?'
+    answer: 'Enlarge the eyes, round the hump, shrink the beard, and soften every shaggy edge into gentle waves. That softer version, with a bigger grin and rosy cheeks, suits cards and classroom walls, and it still reads instantly as the same shaggy prairie giant. Keep the horns short and curved even in the cute version, because those little horns are what keep him recognisable.'
+extraSections:
+  - heading: 'The Buffalo Silhouette'
+    level: 2
+    position: afterBeforeYouStart
+    body: 'Cover the details and look only at the outline: low head, high hump, sloping back, rounded rump. That skyline alone says buffalo, which is why the guides draw it before anything else.'
+    list:
+      - 'Head low, in front of the hump'
+      - 'Hump the highest point'
+      - 'Back sloping down to the rump'
+      - 'Beard and cape on the front half only'
+  - heading: 'Prairie Scene Ideas'
+    level: 3
+    position: afterRefine
+    body: 'Tall grass, distant hills and a low sun turn the single buffalo into a prairie story. Keep the sky pale so the dark cape stands out as the strongest shape.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Buffalo: Easy Buffalo Drawing Tutorial Guide'
-intro: 'This mighty prairie giant starts with light guides, then grows a low front-facing head with short curved horns, a pointed beard, a huge shoulder hump, and a shaggy cape of fur over the front half. The back slopes down from the hump to a rounded rump, and four sturdy legs end in cloven hooves. This lesson finishes in dark brown at the front and lighter brown behind, with pale horns. It is an easy tutorial for beginners and kids, and the heaviest resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'If you have ever wondered how to draw a buffalo with that mountain of a hump, remember the order: head first, low and front-facing, then the hump rising behind it. Start with one oval for the head, the hump and back outline, leg landmark lines and one ground line. The body stands in side view while the head turns to look at you, so both horns, both ears and both eyes show. Keep your HB pencil light, because the guides fade and are gone by step four.'
-refine: 'Refine the buffalo by checking the silhouette: head low, hump highest, back sloping down to the rump. Keep the horns short and curved up beside the ears, the beard pointed below the chin, and the cape shaggy down the neck and shoulder. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches. Clean lines are what separate a finished piece from a rough buffalo line drawing warm-up.'
+h1: 'Buffalo Drawing With Big Horns and Beard, Easy Steps'
+intro: 'He looks straight at you, head low, horns curving up beside his ears, beard swinging under his chin. Behind that face rises a mountain: the shoulder hump, then a back sloping down to a rounded rump. This bison drawing builds the head first and the mountain second, which is exactly how the animal is put together. He is the heaviest resident of our [animal drawings](/animal-drawings/). Fourteen steps keep each stage small: face, horns, ears, beard, hump, cape, back, belly, then one leg at a time. That steady pace is what makes this buffalo drawing easy for a first prairie animal, even though the finished beast looks powerful enough to shake the ground.'
+beforeYouStart: 'Silhouette is everything. High hump, low head, sloping back: draw that triangle right and the buffalo appears before any fur. Most failed attempts go wrong right here, with a level back and a head perched on top like a farm cow, so spend your first minute on the skyline alone and the rest of the page becomes decoration. Guides mark the head oval and hump outline first. Both horns, both ears and both eyes show because the face turns toward you while the body stands in profile. Learning how to draw a buffalo is mostly learning that one slope. Keep the pencil light through the guide stage, because the head oval and hump outline are scaffolding, not part of the animal. They fade as the real lines land and are gone by step four, leaving only fur, horn and muscle behind.'
+refine: 'Trace the skyline with your eye: horns, hump peak, long slope down, rounded rump. If the head sits level with the back, lower it. If the cape looks smooth, roughen it with shaggy strokes. A realistic buffalo drawing keeps the front half dark and shaggy, the rear half lighter and smoother, like two animals joined at the ribs. That contrast, dark shaggy front against lighter smooth rear, is the fastest way to make the page read as prairie rather than farmyard, and it costs nothing but a change of brown halfway along the body.'
 shading: 'Colour the head, cape and front legs dark brown, the rear body and hind legs a lighter brown, the horns pale, and the beard and hooves darkest of all. A soft shadow under the heavy body grounds all that muscle. For a buffalo drawing outline finish instead, trace the final outline in a fine dark pen and leave the inside white for colouring in later.'
 beginnerVariation: 'For a simpler version, draw the front-facing head with its horns and beard, the hump, the sloping back and four straight legs, and skip the cape fur lines. Younger artists can enlarge the eyes and round the hump to turn the same shapes into a cute buffalo drawing, or shrink the beard for a cartoon buffalo drawing on a card. That easy buffalo drawing version suits a first sketchbook page.'
 detailedVariation: 'For a prairie scene, draw your buffalo standing in tall grass with distant hills behind, a low sun, and birds circling far above. Add a second smaller buffalo grazing nearby and a dirt path in front, and the single animal becomes a whole storybook page. A realistic buffalo drawing scene like that makes a proud poster for any classroom wall. Leave the sky pale and the grass golden so the dark cape and beard stand out as the strongest shapes on the page, just as they do on the real prairie at sunset.'
 conclusion: 'Low head, curved horns, beard and cape - that is the whole buffalo, and your bison drawing now carries all four clues. It makes a proud page in any prairie sketchbook, and it pairs beautifully with its horned neighbours. Wander onward to a strong [bull drawing](/bull-drawing/), a gentle [goat drawing](/goat-drawing/), or a tall [moose drawing](/moose-drawing/).'
 commonMistakes:
-  - 'Making the body a plain oval on straight pillar legs; the hump, cape and sloping back make the shape.'
-  - 'Placing the head level with the back; the head hangs low, in front of the hump.'
-  - 'Forgetting the beard and shaggy cape; both are buffalo signatures.'
-  - 'Long cow-like horns; buffalo horns are short and curve up beside the ears.'
-  - 'Hooves floating off the ground; all four hooves sit flat on one ground line.'
-  - 'Leaving the light guides in the finished drawing; they fade out and are gone by step four.'
+  - 'Head level with the back; it hangs low, in front of the hump.'
+  - 'Long cow-like horns; buffalo horns are short and curve up.'
+  - 'Beard forgotten; the pointed beard hangs below the chin.'
+  - 'Cape drawn smooth; the front half wears shaggy fur.'
+  - 'Plain oval body on pillar legs; hump and slope make the shape.'
+  - 'Guide landmarks left in the finished picture.'
 tips:
-  - 'Guides come first and are gone by step four.'
-  - 'The head is drawn first, low and front-facing, before the body.'
-  - 'Horns in step four, ears and eyes in step five, beard in step six.'
-  - 'The hump rises behind the head in step seven, the cape follows in step eight.'
-  - 'One leg at a time: near front in step eleven, far front in step twelve, near hind in step thirteen, far hind in step fourteen.'
-  - 'The low head is the trickiest part: keep it in front of the hump, never level with the back.'
-  - 'Practise the buffalo face drawing on scrap paper first; horns, ears, eyes and beard in one cluster.'
+  - 'Head first, hump second, slope third: that order never fails.'
+  - 'Practise the buffalo face drawing alone: horns, ears, eyes, beard in one cluster.'
+  - 'Keep front legs shaggy, hind legs smoother, like the real coat.'
+  - 'A buffalo line drawing in fine pen makes a strong colouring page.'
+  - 'Colour the cape darkest, the rear a warm lighter brown.'
 steps:
   - title: Draw the Light Guides
     body: 'Draw one oval for the head, the hump and back outline, leg landmark lines and one long ground line, all in light pencil. These guides are the start of your buffalo drawing.'
