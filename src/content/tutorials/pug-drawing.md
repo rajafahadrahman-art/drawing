@@ -1,7 +1,7 @@
 ---
-title: 'Pug Drawing: Easy Step-by-Step Tutorial'
-metaTitle: 'Pug Drawing: Draw a Wrinkly Flat Face Step by Step Easy'
-description: 'Learn pug drawing with easy steps for the folded ears, forehead wrinkles, flat muzzle, and curled spiral tail. Build a stocky pug and colour him fawn.'
+title: 'Kawaii Cute Pug Drawing, Spiral Tail'
+metaTitle: 'How to Draw a Pug: Flat Face and Wrinkles Step by Step'
+description: 'Draw a wrinkly pug with folded ears, big round eyes, a wide flat muzzle and a tight spiral tail in eleven steps, then colour him fawn with a black mask.'
 focusKeyword: pug drawing
 secondaryKeywords:
   - how to draw a pug
@@ -131,41 +131,55 @@ relatedGuides:
   - line-control
   - proportions
 faqs:
-  - question: What is the easiest way to start a pug drawing?
-    answer: 'Start with light guides: one oval for the head, a small circle for the curled tail, the body outline guide, four leg-placement lines and one ground line. Then draw the round head with folded ears. His face looks straight at you while his stocky body stands to the left, and that simple guide first start makes the whole lesson easy.'
-  - question: Why is the face so flat and wrinkly?
-    answer: 'A pug face is flat and wide with deep wrinkles, the breed signature. In this pug drawing the forehead wrinkles arrive in step three and the wide flat muzzle in step four, with the small nose sitting between and slightly above the lower line of the eyes. A long or pointed muzzle would make him a different dog.'
-  - question: How do I draw the curled tail?
-    answer: 'Draw the tail as one round curl over the hip first, then add the inner spiral line ending in the small centre swirl, as in step seven. A straight or hanging tail loses the whole pug character, so keep the curl tight and sitting high over the left hip.'
-  - question: How do I make a realistic pug drawing?
-    answer: 'Keep the same build order, then slow down on the folds: layer soft shading in the forehead wrinkles, neck rolls and chest wrinkles, and deepen the black mask. A pug drawing realistic finish also keeps the body stocky with short legs, so master the clean outline first.'
+  - question: 'Why is his face so flat?'
+    answer: 'Centuries of breeding for a short muzzle made the pug face flat and wrinkly, its signature look. Here the forehead wrinkles arrive in step three and the wide flat muzzle in step four, nose sitting high between the eyes.'
+  - question: 'How do I draw the curled tail?'
+    answer: 'One round curl over the hip first, then the inner spiral ending in a centre swirl, as in step seven. Tight and high, never hanging.'
+  - question: 'Can I make a cartoon version?'
+    answer: 'Enlarge the eyes, round the cheeks, deepen the wrinkles. That cartoon cute pug drawing, or an easy cartoon pug drawing with rosy cheeks, suits cards and stickers.'
+  - question: 'What colours make him realistic?'
+    answer: 'Fawn coat, black mask over muzzle and eyes, black folded ears, dark eyes with highlights. That pug drawing realistic finish needs soft shading inside the folds, not flat colour, worked in gentle layers from the top of the page downward so nothing smudges while the mask stays the darkest shape on the whole page, exactly as it should be for this funny little dog.'
+extraSections:
+  - heading: 'Wrinkles, Drawn Softly'
+    level: 2
+    position: afterBeforeYouStart
+    body: 'Pug wrinkles are skin folds, so draw them as soft curved lines with gentle shading beneath, never as sharp stripes. Three places carry them.'
+    list:
+      - 'Forehead: short lines between the eyes'
+      - 'Neck: rolls under the chin'
+      - 'Chest: curved folds down the front'
+      - 'Muzzle: chin fold under the mouth'
+  - heading: 'Cosy Sofa Scene'
+    level: 3
+    position: afterRefine
+    body: 'Round rug, food bowl, sofa behind and a second pug peeking around the arm turn the single dog into a home. Keep the background pale so the fawn coat and black mask pop.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Pug Drawing Tutorial: Easy Steps for Beginners and Kids'
-intro: 'This wrinkly little clown starts with light guides, then grows a round front-facing head with folded ears, big round eyes, forehead wrinkles, and a wide flat muzzle. His stocky body stands to the left with a deep chest, and a tight spiral tail curls over his hip. This lesson finishes in fawn with a black mask and black folded ears. It is a pug drawing simple enough for beginners and kids, and the funniest resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'If you have ever wondered how to draw a pug with that flat wrinkly face, remember the order: round head and folded ears first, eyes and wrinkles second, flat muzzle third, stocky body after. Start with one oval for the head, a small circle for the curled tail, the body outline guide, four leg-placement lines and one ground line. His face looks straight at you while his body stands to the left. Keep your HB pencil light, because the guides fade and are gone by step four.'
-refine: 'Refine the little clown by checking the muzzle: wide and flat, never long or pointed. Keep the ears small and folded beside the cheeks, the body stocky with short legs and a deep chest, the tail a tight spiral over the hip, and every paw flat on the same ground line. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches. Clean lines are what separate a finished piece from a rough pug line drawing warm-up.'
+h1: 'Pug Dog Drawing Tutorial: Stocky Body, Curled Tail Steps'
+intro: 'He looks like he ran into a door and decided he liked it. Flat face, deep wrinkles, eyes like polished buttons, and a tail curled into a cinnamon roll over his hip. Eleven steps build this pug drawing face-first: folded ears, wrinkles, flat muzzle, stocky body, spiral tail, short legs. He snorts among our [animal drawings](/animal-drawings/) as the funniest resident, and beginners adore him because every shape is round and forgiving, and every stage finishes quickly enough to keep young artists smiling from the first guide oval to the final paw.'
+beforeYouStart: 'Face first, body second, tail third. Guides mark the head oval, a small circle for the curled tail, and the body outline before real lines land. His face looks straight at you while his stocky body stands to the left, which is why both eyes and both folded ears show. Learning how to draw a pug is learning wrinkles: forehead lines, neck rolls, chest folds, all soft curves that sit on the face like gentle hills rather than sharp creases.'
+refine: 'Check the flatness: muzzle wide and flat, nose small and high, wrinkles across the forehead. Then the stockiness: deep chest, short legs, straight back. Then the tail: tight spiral over the hip with a centre swirl. A realistic pug drawing is those three checks plus soft shading inside every fold, so the wrinkles look like skin, not stripes.'
 shading: 'Colour the coat fawn, with a black mask over the muzzle and eyes, black folded ears, dark eyes with highlights, and a black nose. A soft shadow under the stocky body grounds the short legs. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the mask the darkest shape so the wrinkly face stays the centre of attention.'
 beginnerVariation: 'For a simpler pug drawing, draw the round head with folded ears and wrinkles, the stocky body, the curled tail and four short legs, and skip the chest wrinkle lines. Younger artists can enlarge the eyes and round the cheeks to turn the same shapes into a kawaii cute pug drawing, or a cartoon cute pug drawing for a first sketchbook page.'
 detailedVariation: 'For a cosy scene, draw your pug sitting on a round rug with a food bowl beside him, a sofa behind, and a window with curtains above. Add a second smaller pug peeking from behind the sofa arm, and the single dog becomes a whole storybook page. That pug dog drawing scene makes a sweet poster for any bedroom wall.'
 conclusion: 'Folded ears, wrinkly forehead, flat muzzle, spiral tail - that is the whole pug, and your easy cartoon pug drawing now carries every clue. It makes a proud page in any dog sketchbook, and it pairs beautifully with his loyal neighbours. Wander onward to a friendly [golden retriever drawing](/golden-retriever-drawing/), a strong [german shepherd drawing](/german-shepherd-drawing/), or a fluffy [dog drawing](/dog-drawing/).'
 commonMistakes:
-  - 'Making the muzzle long or pointed like other dogs; a pug face is flat and wide.'
-  - 'Pointed upright ears instead of small folded ears beside the cheeks.'
-  - 'A straight or hanging tail instead of the tight spiral curl over the hip.'
-  - 'Thin body or long legs; the pug is stocky with short legs and a deep chest.'
-  - 'Forgetting the forehead and neck wrinkle folds.'
-  - 'Leaving the light guides in the finished drawing; they fade out and are gone by step four.'
+  - 'Muzzle long or pointed; a pug face is flat and wide.'
+  - 'Ears pointed upright; they fold small beside the cheeks.'
+  - 'Tail straight or hanging; it curls in a tight spiral over the hip.'
+  - 'Body thin or legs long; stocky body, short legs, deep chest.'
+  - 'Forehead and neck wrinkles forgotten.'
+  - 'Guide landmarks left in the finished picture.'
 tips:
-  - 'Guides come first and are gone by step four.'
   - 'Eyes and forehead wrinkles in step three, flat muzzle in step four.'
-  - 'The curled spiral tail arrives in step seven, before any leg.'
-  - 'One leg at a time: near front in step eight, far front in step nine, near hind in step ten, far hind in step eleven.'
-  - 'The spiral tail and wrinkled flat face are the trickiest parts: round curl first, inner spiral after.'
+  - 'Tail circle in the guides decides where the spiral sits.'
+  - 'Neck rolls and chest wrinkles are soft curves, never sharp lines.'
+  - 'A pug line drawing in fine pen makes a perfect colouring page.'
+  - 'Black mask darkest, fawn coat warm, eyes with bright highlights.'
 steps:
   - title: Draw the Light Guides
     body: 'Draw one oval for the head, a small circle for the curled tail, the body outline guide, four leg-placement lines and one long ground line, all in light pencil. These guides are the start of your pug drawing.'

@@ -1,7 +1,7 @@
 ---
-title: 'Panther Drawing: Easy Step-by-Step Tutorial'
-metaTitle: 'Panther Drawing: Draw a Spotted Big Cat Step by Step'
-description: 'Learn panther drawing with easy steps for the front-facing head, slim body, long tail, and spotted rosette coat. Build a golden cat and colour her tan.'
+title: 'Panther Head Drawing and Spotted Body'
+metaTitle: 'Panther Animal Drawing: Rosettes and Amber Eyes Tutorial'
+description: 'Draw a slim spotted panther with a front-facing head, long hanging tail and rosette coat in thirteen steps, then colour her golden tan with amber eyes.'
 focusKeyword: panther drawing
 secondaryKeywords:
   - full body sketch panther drawing
@@ -139,43 +139,55 @@ relatedGuides:
   - line-control
   - proportions
 faqs:
-  - question: What is the easiest way to start a panther drawing?
-    answer: 'Start with light guide shapes: one oval for the head, the back and belly lines, a tail-curl line, four leg-placement lines and one ground line. Then draw the head outline facing front with both small round ears. The body stands in side view while the head looks at you, and that simple shape first start makes the whole lesson easy.'
-  - question: Why is this panther spotted and not black?
-    answer: 'Panther is a name for big cats with spotted coats, and only the dark form looks solid black. This panther animal drawing shows the natural spotted coat: golden tan with black spots and broken-ring rosettes, cream muzzle and belly, and amber eyes. The plain black version has its own tutorial in our collection.'
-  - question: How do I draw the spots so they look real?
-    answer: 'Keep the spots uneven in size and spacing, never in neat rows. Solid oval spots go on the chest, larger broken-ring rosettes on the torso in step eleven, small spots all over the head in step twelve with none on the muzzle, and spots down the legs and tail last, leaving gaps so the tan coat shows between them.'
-  - question: Can I draw just the head?
-    answer: 'Yes - steps two and three are a complete panther head drawing by themselves: front-facing head, round ears, eyes, nose, mouth and whiskers, finished with the small head spots from step twelve. Enlarge those steps to fill the page and colour the eyes amber.'
+  - question: 'Why is she spotted and not black?'
+    answer: 'Panther names big cats with spotted coats; only the dark form looks solid black. This panther animal drawing shows the natural golden coat with rosettes, cream muzzle and belly, and amber eyes.'
+  - question: 'How do I draw spots that look real?'
+    answer: 'Uneven size and spacing, never rows. Solid ovals on the chest, broken-ring rosettes on the torso in step eleven, small head spots in step twelve, leg and tail spots last, golden gaps everywhere.'
+  - question: 'Can I draw just the head?'
+    answer: 'Yes. Front-facing head, round ears, eyes and whiskers make a complete panther head drawing. Add the small forehead spots from step twelve and colour the eyes amber.'
+  - question: 'What makes a good full body sketch?'
+    answer: 'Silhouette first: slim body, hanging tail, bent legs, front face. That full body sketch panther drawing habit, outline before coat, is exactly how this tutorial is built.'
+extraSections:
+  - heading: 'Spots in Three Passes'
+    level: 2
+    position: afterBeforeYouStart
+    body: 'The coat arrives in three passes so spots follow the body shape instead of fighting it. Each pass has its own spot style.'
+    list:
+      - 'Torso: broken-ring rosettes with centre dots'
+      - 'Chest: solid oval spots'
+      - 'Head: small spots, denser on forehead'
+      - 'Legs and tail: spots shrinking downward'
+  - heading: 'Jungle Scene Ideas'
+    level: 3
+    position: afterRefine
+    body: 'Tall grass, big leaves, mist and light spots on the ground turn the single cat into a story. This drawing of panther grace works best with the background pale and the golden coat darkest.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
 draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Panther Drawing Tutorial: Easy Steps for Beginners Kids'
-intro: 'This slim spotted hunter starts with light guide shapes, then grows a front-facing head with small round ears and whiskers, a long back, and a tail hanging down with its tip curling up. The coat comes last: solid spots on the chest, broken-ring rosettes on the torso, small spots on the head, legs and tail. This lesson finishes in golden tan with a cream muzzle and belly. It is a panther drawing simple enough for beginners and kids, and the most graceful resident of our [animal drawings](/animal-drawings/) collection.'
-beforeYouStart: 'The secret to a panther drawing is the coat order: outline first, spots last, in three passes from torso to head to legs. Start with one oval for the head, the back and belly lines, a tail-curl line, four leg-placement lines and one ground line. She stands in side view with her head facing front, so both eyes, both ears and the whiskers all show. Keep your HB pencil light, because the guide shapes fade and are gone by step four. Leave room on the right for the long hanging tail.'
-refine: 'Refine your panther drawing by checking the spots: uneven in size and spacing, smaller on the head and legs, larger rosettes on the torso, gaps of tan coat showing between them, and none on the muzzle. Keep the body slim, never stocky, the shoulder, thigh and hock bends in the legs, and every paw flat on the same ground line. If a line looks wobbly, redraw it in one confident stroke rather than many small scratches.'
+h1: 'Sketch Panther Drawing: Front Face, Slim Spotted Body'
+intro: 'Amber eyes lock onto yours while the spotted body turns away, tail hanging low with its tip curling up. That front face on a side body is the pose here, and the coat is the reward: spots last, in three passes from torso to head to legs. Thirteen steps build this panther drawing outline-first, so the rosettes wrap a cat that already stands correctly. She prowls among our [animal drawings](/animal-drawings/) as the most graceful hunter.'
+beforeYouStart: 'Outline first, spots last, always. Guides mark the head oval, back and belly lines and tail-curl line before real drawing starts. Her head faces front, both eyes, ears and whiskers showing, while the slim body stands in profile. Leave room on the right for the long hanging tail, and keep the muzzle clean in your mind: no spots ever land there.'
+refine: 'Judge the build before the coat: slim body, deep chest, legs bent at shoulder, thigh and hock, tail long with a curling tip. Then the spots: uneven sizes, broken-ring rosettes on the torso, small spots on the head, gaps of golden coat between everything. Neat rows are the one failure to avoid.'
 shading: 'Colour the coat golden tan with black spots and rosettes, a cream muzzle and belly, amber eyes, and a dark pink nose. A soft shadow under the body grounds the slim stance. Work from the top of the page downward so your hand does not smudge fresh colour, and keep the belly the palest shape so the spotted torso stays the centre of attention. Never colour her solid black; that dark form belongs to a different tutorial.'
 beginnerVariation: 'For a simpler panther drawing, draw the front-facing head, the long back, the hanging tail and four straight legs, then add a few big spots on the torso only. Younger artists can enlarge the eyes and round the cheeks to turn the same shapes into a friendly sketch panther drawing for a first sketchbook page.'
 detailedVariation: 'For a jungle scene, draw your panther standing in tall grass with big leaves behind, mist between the trees, and soft light spots on the ground. Add hanging vines and distant hills, and the single spotted cat becomes a whole storybook page. That full body sketch panther drawing scene, coloured in golden tan, makes a striking poster for any bedroom wall.'
 conclusion: 'Front-facing head, slim body, spotted rosette coat - that is the whole panther, and your drawing of panther grace now carries every clue. It makes a proud page in any jungle sketchbook, and it pairs beautifully with its big cat neighbours. Wander onward to a sleek [black panther drawing](/black-panther-drawing/), a rosetted [jaguar drawing](/jaguar-drawing/), or a speedy [cheetah drawing](/cheetah-drawing/).'
 commonMistakes:
-  - 'Colouring her solid black; this coat is golden tan with spots and rosettes showing.'
-  - 'Making the body stocky; the panther build here is slim and graceful.'
-  - 'Spots in neat rows or all one size; keep them uneven, smaller on head and legs.'
-  - 'Straight pillar legs; keep the shoulder, thigh and hock bends in every leg.'
-  - 'Tail too thin; it hangs long and strong with the tip curling up.'
-  - 'Leaving the light guide shapes in the finished drawing; they fade out and are gone by step four.'
+  - 'Colouring her solid black; this coat is golden with spots showing.'
+  - 'Stocky body; this build is slim and graceful.'
+  - 'Spots in neat rows or all one size.'
+  - 'Straight pillar legs without shoulder, thigh and hock bends.'
+  - 'Tail thin; it hangs long and strong, tip curling up.'
+  - 'Guide landmarks left in the finished picture.'
 tips:
-  - 'Guide shapes come first in this panther drawing and are gone by step four.'
-  - 'Head, ears, eyes and whiskers arrive first, in steps two and three.'
-  - 'The long tail is drawn in step six, before any leg.'
-  - 'One leg at a time: near front in step seven, far front in step eight, near hind in step nine, far hind in step ten.'
-  - 'Spots come last in three passes: torso, head, then legs and tail.'
-  - 'The spots are the trickiest part: uneven sizes, gaps of tan between them.'
-  - 'A traditional panther drawing keeps the muzzle clean, with no spots on it.'
+  - 'Face first, body second, spots in three passes last.'
+  - 'Rosettes: broken ring, centre dot, golden gap around.'
+  - 'Head spots small and dense on the forehead, none on the muzzle.'
+  - 'A traditional panther drawing keeps the belly pale and clean.'
+  - 'Amber eyes last, so they glow against the gold.'
 steps:
   - title: Draw the Light Guide Shapes
     body: 'Draw one oval for the head, the back and belly lines, a tail-curl line, four leg-placement lines and one long ground line, all in light pencil. These guide shapes are the start of your panther drawing.'
