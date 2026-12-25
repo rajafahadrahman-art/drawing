@@ -89,6 +89,12 @@ const SLUGS = [
   'triceratops-drawing',
   'paw-print-drawing',
   'capybara-drawing',
+  // Day 6 (5 new tutorials, exact-outline sets, varied step counts, auto-publish).
+  'panda-drawing-easy',
+  'rooster-drawing',
+  'corgi-drawing',
+  'ferret-drawing',
+  'beaver-drawing',
 ];
 
 async function stepCountFor(slug) {
