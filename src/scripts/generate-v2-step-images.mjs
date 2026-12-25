@@ -66,6 +66,12 @@ const SLUGS = [
   'hedgehog-drawing',
   'koala-drawing',
   't-rex-drawing',
+  // Batch 4 Day 2 (5 new tutorials, exact-outline 15-step sets).
+  'moose-drawing',
+  'golden-retriever-drawing',
+  'jaguar-drawing',
+  'donkey-drawing',
+  'crocodile-drawing',
 ];
 
 async function stepCountFor(slug) {
