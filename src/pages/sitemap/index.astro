@@ -34,7 +34,7 @@ const guides = await getCollection('guides', ({ data }) => !data.draft);
       </ul>
       <h2>Tutorials</h2>
       <ul>
-        {tutorials.map((t) => <li><a href={t.data.permalink}>{t.data.title}</a></li>)}
+        {tutorials.map((t) => <li data-publish-at={t.data.publishAt ? t.data.publishAt.toISOString() : undefined}><a href={t.data.permalink}>{t.data.title}</a></li>)}
       </ul>
       <h2>Learn drawing</h2>
       <ul>

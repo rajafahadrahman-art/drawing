@@ -16,7 +16,8 @@ export default defineConfig({
       filter: (page) =>
         !page.includes('/search') &&
         !page.includes('/404') &&
-        !page.includes('/dev/'),
+        !page.includes('/dev/') &&
+        !['kitten-drawing','husky-drawing','triceratops-drawing','paw-print-drawing','capybara-drawing'].some((s) => page.includes('/' + s + '/')),
       changefreq: 'weekly',
       priority: 0.7,
       lastmod: new Date(),

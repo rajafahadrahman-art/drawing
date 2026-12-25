@@ -50,6 +50,7 @@ const tutorialSchema = z.object({
       answer: z.string(),
     })
   ),
+  publishAt: z.coerce.date().optional(),
   publishedAt: z.coerce.date(),
   updatedAt: z.coerce.date(),
   draft: z.boolean().default(false),

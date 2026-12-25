@@ -34,7 +34,7 @@ const tutorials = (await getCollection('tutorials', ({ data }) => !data.draft)).
         {
           tutorials.map((t) => (
             <li
-              class="static-search-item"
+              class="static-search-item" data-publish-at={t.data.publishAt ? t.data.publishAt.toISOString() : undefined}
               data-search-text={[
                 t.data.title,
                 t.data.focusKeyword,

@@ -663,5 +663,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 95
+  },
+  {
+    "focus": "kitten drawing",
+    "slug": "kitten-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 96
+  },
+  {
+    "focus": "husky drawing",
+    "slug": "husky-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 97
+  },
+  {
+    "focus": "triceratops drawing",
+    "slug": "triceratops-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 98
+  },
+  {
+    "focus": "paw print drawing",
+    "slug": "paw-print-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 99
+  },
+  {
+    "focus": "capybara drawing",
+    "slug": "capybara-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 100
   }
 ]

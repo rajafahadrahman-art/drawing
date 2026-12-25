@@ -16,25 +16,30 @@ interface StepImage {
 interface Props {
   steps: Step[];
   images: StepImage[];
+  finalImage?: string;
   colorImage?: string;
   worksheetPdf: string;
   focusKeyword: string;
 }
-const { steps, images, colorImage, worksheetPdf, focusKeyword } = Astro.props;
+const { steps, images, finalImage, colorImage, worksheetPdf, focusKeyword } = Astro.props;
 const total = Math.min(steps.length, images.length);
 const playerSteps = steps.slice(0, total).map((step, i) => ({
   title: step.title,
   body: step.body,
   src: images[i].src,
   alt: images[i].alt,
+  kind: 'step',
 }));
+if (finalImage) playerSteps.push({ title: 'Final look', body: 'This is your finished drawing. Compare it with yours and tidy any lines.', src: finalImage, alt: focusKeyword, kind: 'final' });
+if (colorImage) playerSteps.push({ title: 'Coloured version', body: 'Now colour your drawing. Use this coloured version as your guide.', src: colorImage, alt: `${focusKeyword} coloured`, kind: 'color' });
+const playerTotal = playerSteps.length;
 const first = playerSteps[0];
 ---
 
 {
   total > 0 && first && (
     <section class="step-player" data-step-player tabindex="0" aria-label={`Interactive ${focusKeyword} step player`}>
-      <script type="application/json" data-player-data set:html={JSON.stringify({ steps: playerSteps, colorImage: colorImage || '' })} />
+      <script type="application/json" data-player-data set:html={JSON.stringify({ steps: playerSteps })} />
       <div class="step-player__top">
         <div class="step-player__stage">
           <span class="step-player__stage-label">✏️ Your Drawing</span>
@@ -62,7 +67,7 @@ const first = playerSteps[0];
 
         <div class="step-player__panel">
           <p class="step-player__pill" data-player-pill>
-            Step 1 of {total}
+            Step 1 of {playerTotal}
           </p>
           <p class="step-player__heading" data-player-heading>
             Step 1: {first.title}
@@ -75,7 +80,7 @@ const first = playerSteps[0];
             ))}
           </div>
           <p class="step-player__progress" data-player-progress>
-            0 done — {total} to go
+            0 done — {playerTotal} to go
           </p>
           <div class="step-player__nav">
             <button class="step-player__back" type="button" data-player-back disabled>
@@ -115,6 +120,7 @@ const first = playerSteps[0];
           </button>
         </div>
       </div>
+
 
       <div class="step-player__strip-wrap">
         <p class="step-player__strip-label">
@@ -156,7 +162,7 @@ const first = playerSteps[0];
   document.querySelectorAll('[data-step-player]').forEach((root) => {
     const dataEl = root.querySelector('[data-player-data]');
     if (!dataEl) return;
-    const { steps, colorImage } = JSON.parse(dataEl.textContent || '{"steps":[]}');
+    const { steps } = JSON.parse(dataEl.textContent || '{"steps":[]}');
     const total = steps.length;
     if (!total) return;
 
@@ -176,30 +182,25 @@ const first = playerSteps[0];
     const lightboxImage = root.querySelector('[data-player-lightbox-image]');
 
     let current = 0;
-    let colourMode = false;
     const done = new Set();
 
     steps.forEach((step) => {
       const preload = new Image();
       preload.src = step.src;
     });
-    if (colorImage) {
-      const preload = new Image();
-      preload.src = colorImage;
-    }
 
     function render() {
       const step = steps[current];
-      image.src = colourMode && colorImage ? colorImage : step.src;
-      image.alt = colourMode ? `${step.alt} coloured` : step.alt;
+      image.src = step.src;
+      image.alt = step.alt;
       image.classList.toggle('is-trace', Boolean(trace.checked));
-      stageStep.textContent = colourMode ? 'COLOUR' : `STEP ${current + 1}`;
-      pill.textContent = colourMode ? 'Colour version' : `Step ${current + 1} of ${total}`;
-      heading.textContent = colourMode ? 'Colour It' : `Step ${current + 1}: ${step.title}`;
+      stageStep.textContent = step.kind === 'final' ? 'FINAL LOOK' : step.kind === 'color' ? 'COLOURED' : `STEP ${current + 1}`;
+      pill.textContent = `Step ${current + 1} of ${total}`;
+      heading.textContent = `Step ${current + 1}: ${step.title}`;
       progress.textContent = `${done.size} done — ${total - done.size} to go!`;
       back.disabled = current === 0;
       next.textContent = current === total - 1 ? 'Finish ✓' : 'Next Step →';
-      colourBtn.classList.toggle('is-active', colourMode);
+      colourBtn.classList.toggle('is-active', step.kind === 'color');
       markers.forEach((marker, i) => {
         marker.classList.toggle('is-done', done.has(i));
         marker.classList.toggle('is-current', i === current && !done.has(i));
@@ -222,7 +223,6 @@ const first = playerSteps[0];
     function go(index, markDone = false) {
       if (markDone) done.add(current);
       current = Math.max(0, Math.min(total - 1, index));
-      colourMode = false;
       celebration.hidden = done.size !== total;
       render();
     }
@@ -240,14 +240,12 @@ const first = playerSteps[0];
     thumbs.forEach((thumb, i) => thumb.addEventListener('click', () => go(i)));
     trace.addEventListener('change', render);
     colourBtn.addEventListener('click', () => {
-      if (!colorImage) return;
-      colourMode = !colourMode;
-      render();
+      const idx = steps.findIndex((s) => s.kind === 'color');
+      if (idx >= 0) go(idx);
     });
     root.querySelector('[data-player-did-it]').addEventListener('click', () => {
       steps.forEach((_, i) => done.add(i));
       current = total - 1;
-      colourMode = false;
       celebration.hidden = false;
       render();
     });
@@ -259,7 +257,7 @@ const first = playerSteps[0];
       }
       const step = steps[current];
       const utterance = new SpeechSynthesisUtterance(
-        colourMode ? 'Colour version. Use the finished picture as your colour guide.' : `Step ${current + 1}. ${step.title}. ${step.body}`
+        `Step ${current + 1}. ${step.title}. ${step.body}`
       );
       utterance.rate = 0.95;
       window.speechSynthesis.speak(utterance);

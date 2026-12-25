@@ -1,0 +1,35 @@
+// Auto-publish gate: Day 5 tutorials return 404 until their publish time (PKT = UTC+5).
+const SCHEDULE = {
+  'kitten-drawing': '2026-12-26T07:00:00Z',
+  'husky-drawing': '2026-12-26T11:00:00Z',
+  'triceratops-drawing': '2026-12-26T15:00:00Z',
+  'paw-print-drawing': '2026-12-26T19:00:00Z',
+  'capybara-drawing': '2026-12-26T23:00:00Z',
+};
+export default function middleware(request) {
+  const { pathname } = new URL(request.url);
+  for (const [slug, when] of Object.entries(SCHEDULE)) {
+    const gated =
+      pathname === `/${slug}` ||
+      pathname.startsWith(`/${slug}/`) ||
+      pathname.startsWith(`/images/tutorials/${slug}/`) ||
+      pathname.startsWith(`/worksheets/${slug}-worksheet`) ||
+      pathname.startsWith(`/worksheets/previews/${slug}-worksheet`);
+    if (gated && Date.now() < Date.parse(when)) {
+      return new Response('Not found', {
+        status: 404,
+        headers: { 'content-type': 'text/plain', 'x-robots-tag': 'noindex', 'cache-control': 'no-store' },
+      });
+    }
+  }
+}
+export const config = {
+  matcher: [
+    '/kitten-drawing/:path*', '/husky-drawing/:path*', '/triceratops-drawing/:path*',
+    '/paw-print-drawing/:path*', '/capybara-drawing/:path*',
+    '/images/tutorials/kitten-drawing/:path*', '/images/tutorials/husky-drawing/:path*',
+    '/images/tutorials/triceratops-drawing/:path*', '/images/tutorials/paw-print-drawing/:path*',
+    '/images/tutorials/capybara-drawing/:path*',
+    '/worksheets/:path*',
+  ],
+};
