@@ -160,21 +160,6 @@ const first = playerSteps[0];
     const total = steps.length;
     if (!total) return;
 
-    // Sidebar appears only after the player: offset the sticky sidebar so
-    // its natural position starts below the player's bottom edge. It then
-    // sticks as usual once scrolled to. Desktop only (CSS media query).
-    const layout = root.closest('.tutorial-layout');
-    if (layout) {
-      const setSidebarOffset = () => {
-        const offset = root.getBoundingClientRect().bottom - layout.getBoundingClientRect().top;
-        layout.style.setProperty('--step-player-sidebar-offset', `${Math.max(0, Math.round(offset))}px`);
-      };
-      setSidebarOffset();
-      window.addEventListener('resize', setSidebarOffset);
-      if ('ResizeObserver' in window) new ResizeObserver(setSidebarOffset).observe(root);
-      window.addEventListener('load', setSidebarOffset);
-    }
-
     const image = root.querySelector('[data-player-image]');
     const stageStep = root.querySelector('[data-player-stage-step]');
     const pill = root.querySelector('[data-player-pill]');

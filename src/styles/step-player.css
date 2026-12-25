@@ -1,12 +1,5 @@
 /* Interactive step player, above "Before you start" on tutorial pages.
    Brand: cream #FFF9F0, coral #FF765E, navy #27364B. */
-/* Sidebar starts below the player (offset set by StepPlayer script), so it
-   only appears once the player has been scrolled past, then sticks. */
-@media (min-width: 1100px) {
-  .tutorial-layout .tutorial-sidebar {
-    margin-top: var(--step-player-sidebar-offset, 0px);
-  }
-}
 .step-player {
   --player-coral: #ff765e;
   --player-coral-dark: #e85a44;
