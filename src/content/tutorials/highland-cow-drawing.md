@@ -1,6 +1,6 @@
 ---
 title: 'Scottish Highland Cow Drawing With Fringe'
-metaTitle: 'Highland Cow Face Drawing: Fringe and Horns Step by Step'
+metaTitle: 'Highland Cow Drawing Tutorial: Shaggy Cow Step by Step'
 description: 'Draw a shaggy highland cow with a fringe over her eyes, sweeping horns and a skirt of ginger hair in sixteen steps, then colour her warm ginger brown.'
 focusKeyword: highland cow drawing
 secondaryKeywords:
@@ -180,7 +180,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Cute Baby Highland Cow Drawing: Shaggy Skirt Tutorial'
+h1: 'Cute Highland Cow Drawing With Fringe and Horns, Easy'
 intro: 'She cannot quite see you, and she does not mind. A curtain of ginger fringe hangs over her eyes, horns sweep wide on both sides, and hair skirts her whole body like a winter coat she never takes off. Sixteen steps build muzzle, fringe, horns, then the shaggy body in two skirt halves. She grazes among our [animal drawings](/animal-drawings/) as the hairiest resident by far.'
 beforeYouStart: 'Learning how to draw a highland cow? Hair order matters. Muzzle first, fringe top second, hanging fringe points third, then each horn joined at the poll behind the fringe. Guides mark the face wedge, two horn landmarks and the skirt-bottom line before real lines land. The eye waits until the final step, peeking out from under the hair, so the face looks blank for a long while. Trust the fringe.'
 refine: 'Run your eye along the skirt bottom: shaggy points all the way around, never a smooth oval edge. Then the fringe: hanging points, not a cap. Then the horns: long, sweeping, tips up. A realistic highland cow drawing is mostly those three hair checks plus a broad muzzle.'

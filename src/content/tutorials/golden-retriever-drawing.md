@@ -1,6 +1,6 @@
 ---
 title: 'Golden Retriever Puppy Drawing in 15 Steps'
-metaTitle: 'Cute Golden Retriever Drawing: Floppy Ear Tutorial Easy'
+metaTitle: 'Golden Retriever Drawing: Easy Puppy Steps for Beginners'
 description: 'Draw a smiling golden retriever with a floppy ear, feathered chest and plume tail in fifteen gentle steps, then colour the coat warm honey gold today.'
 focusKeyword: golden retriever drawing
 secondaryKeywords:
@@ -178,7 +178,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Golden Retriever Drawing Simple Steps With Feathered Coat'
+h1: 'Cute Golden Retriever Drawing With Floppy Ears, Easy'
 intro: 'Some dogs smile with their whole face, and the golden retriever is the champion. This cute golden retriever drawing catches that smile in profile: floppy ear, feathered chest, and a tail like a waving plume. Fifteen unhurried steps build her from forehead to toe lines, one leg at a time. It is a golden retriever drawing simple enough for a first dog portrait. She sits proudly among our [animal drawings](/animal-drawings/), ready for any dog lover sketchbook.'
 beforeYouStart: 'Feathers are the whole game here. A golden coat is not smooth; it fringes at the chest, belly, legs and tail, and those wavy edges are drawn as part of the outline, not added later. Plan your page so the tail plume has room to sweep. The eye arrives late, in step fourteen, so do not panic at the blank face; the smile is saved for near the end, like a reveal.'
 refine: 'Check the fringe before anything else: chest feathers, belly curve, leg feathering and tail plume should all wave in the same direction, like grass in a breeze. Then the ear: long, floppy, reaching the jaw. A golden retriever drawing realistic finish comes from those two checks plus soft shading, not from extra detail lines.'

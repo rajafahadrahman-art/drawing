@@ -1,6 +1,6 @@
 ---
 title: 'Funny Donkey Drawing With Long Ears'
-metaTitle: 'Donkey Drawing Easy: Long Ears and Shoulder Stripe Steps'
+metaTitle: 'Donkey Drawing Easy Tutorial: How to Draw a Donkey Now'
 description: 'Sketch a gentle donkey with ears as long as his head, a bristly mane and a dark shoulder stripe in fifteen steps, then colour him soft stone grey today.'
 focusKeyword: donkey drawing
 secondaryKeywords:
@@ -179,7 +179,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Donkey: Realistic Donkey Drawing Tutorial'
+h1: 'Funny Donkey Drawing With Very Long Ears, Easy Steps'
 intro: 'Ears first, because a donkey is mostly ears. Each one is as long as his head, swivelling to catch every sound in the farmyard. This funny donkey drawing builds him face-first: muzzle, near ear, far ear, bristly mane, then the level back and rope tail. Among donkey drawings for beginners, this patient side view is the one that always works, and he stands among our [animal drawings](/animal-drawings/) as the gentlest worker.'
 beforeYouStart: 'Learning how to draw a donkey? Leave headroom. The ears are the tallest part of the animal, and beginners always run out of page. That one habit makes this donkey drawing easy from the very first guide line, because nothing gets squeezed at the top. Guides mark the back line, face wedge and ear landmark before any real line lands. Near ear in step four, far ear behind it in step five, bases joined under the forelock. The eye and shoulder stripe wait until the final step, so the face stays plain for a long while. That is normal.'
 refine: 'Compare the ears to the head: same length, upright, joined at the poll. Then the mane: bristly spikes on the crest, never a smooth stripe. Then the tail: thin rope, tuft only at the tip. A realistic donkey drawing is really those three checks plus hooves flat on one ground line.'

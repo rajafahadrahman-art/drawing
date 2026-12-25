@@ -1,6 +1,6 @@
 ---
 title: 'Kangaroo and Joey Drawing in 13 Steps'
-metaTitle: 'Kangaroo Drawing Easy: Mother and Joey in the Pouch Guide'
+metaTitle: 'Kangaroo Drawing Easy: How to Draw a Kangaroo and Joey'
 description: 'Draw a mother kangaroo with a joey peeking from her pouch, huge thigh, very long feet and a tripod tail in thirteen steps, then colour her warm tan today.'
 focusKeyword: kangaroo drawing
 secondaryKeywords:
@@ -166,7 +166,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Kangaroo: Huge Thigh and Tripod Tail Steps'
+h1: 'Kangaroo Drawing With a Baby Joey in the Pouch, Easy'
 intro: 'A small head pops out of the pouch, ears up, watching you draw. That joey is the heart of this page: mother in profile, baby tucked in front, both facing left. Thirteen steps build tall ears, tiny forearms, the pouch, a huge thigh and feet so long they look like skis. Learning how to draw a kangaroo starts with that tripod balance, and this kangaroo drawing easy version keeps every stage small. She bounces among our [animal drawings](/animal-drawings/) as the only marsupial mother in the collection.'
 beforeYouStart: 'Balance first in this kangaroo drawing. A standing kangaroo is a tripod: two very long feet flat on the ground and the thick tail touching down behind them. Guides mark the thigh oval biggest, the pouch oval smaller, plus shin, foot and tail lines. The joey arrives in step seven, before the thigh, so the pouch lands in exactly the right place on the belly.'
 refine: 'Check the three sizes in your kangaroo drawing: tiny forearms, huge thigh, very long feet. A quick sketch kangaroo drawing warm-up of just thigh, feet and tail makes the full page feel simple. If the thigh is not the biggest shape on the page, the proportions are off. Then the tripod: feet flat, tail tip on the ground. A kangaroo body drawing lives on those contrasts, so fix sizes before adding fur marks or eyes.'

@@ -1,6 +1,6 @@
 ---
 title: 'How to Draw a Jaguar Face and Body'
-metaTitle: 'Jaguar Drawing Easy: Rosette Spots and Green Eyes Guide'
+metaTitle: 'How to Draw a Jaguar: Jaguar Drawing Step by Step Guide'
 description: 'Build a jaguar with a broad front-facing head, dotted rosettes and a curving tail in fifteen steps, then colour the coat golden with black rosettes today.'
 focusKeyword: jaguar drawing
 secondaryKeywords:
@@ -175,7 +175,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Jaguar Drawing for Kids: Front Face, Spotted Body Steps'
+h1: 'Jaguar Drawing With Spots: Easy Steps for Kids Today'
 intro: 'Two green eyes stare straight at you while the spotted body turns away. That front-facing head on a side body is the jaguar pose on this page, and it is easier than it looks: face first, body second, rosettes last. If you are learning how to draw a jaguar, this is the version that keeps the famous spots simple. It is a jaguar drawing easy enough for a first big cat, and he prowls among our [animal drawings](/animal-drawings/) as the stockiest of them.'
 beforeYouStart: 'In this jaguar drawing, spots are the reward at the end, not the start. First the broad head with round ears, then neck, back, rump and curving tail, then one leg at a time. Only when the whole cat stands do the rosettes arrive, dotted rings in step fourteen and finishing spots in step fifteen. Leave the face clean around the muzzle so the eyes stay the focus.'
 refine: 'Judge the build of your jaguar drawing before the spots: broad head, deep chest, stocky legs, tail curving with bands near the tip. Then check the rosettes: broken rings with a dot or two inside, uneven, with golden gaps between them. Neat rows of identical rings are the one thing that makes a jaguar look printed instead of alive.'

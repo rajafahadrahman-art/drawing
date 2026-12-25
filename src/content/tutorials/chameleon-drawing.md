@@ -1,6 +1,6 @@
 ---
 title: 'Veiled Chameleon Drawing on a Branch'
-metaTitle: 'How to Draw a Chameleon: Casque, Spikes, Spiral Tail'
+metaTitle: 'Easy Chameleon Drawing Tutorial: How to Draw a Chameleon'
 description: 'Draw a chameleon with a tall casque, big round eye turret, triangular back spikes and a spiral tail in twelve steps, then colour him green and yellow.'
 focusKeyword: chameleon drawing
 secondaryKeywords:
@@ -165,7 +165,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Chameleon Drawing Realistic Steps: Eye Turret and Bands'
+h1: 'Chameleon Drawing on a Branch With Spiral Tail, Easy'
 intro: 'He wears a helmet, watches with a turret eye, and curls his tail into a perfect spiral. Twelve steps build this slow branch climber head-first: snout, casque, eye, spiky arched back, side bands, branch, gripping feet, then the tail curl in two passes. He changes colour among our [animal drawings](/animal-drawings/) as the most patient resident, in no hurry at all and perfectly happy to wait while you draw him one careful shape at a time, which is exactly how chameleons prefer everything to happen, slowly and with great dignity, one leaf at a time, all afternoon long, without ever rushing a single step.'
 beforeYouStart: 'Helmet first. The tall casque leaning back over the eye is the signature, so guides mark its line before real drawing starts, along with head oval, arched back, branch line and a circle for the tail coil. Learning how to draw a chameleon is learning three shapes: helmet, turret eye, spiral. Everything else connects them, from the long mouth smile to the gripping toes wrapped around the branch.'
 refine: 'Check the three shapes: casque tall and helmet-like, eye turret big and round, tail a tight spiral with the inner line winding to the centre. Then spikes: triangular, never rounded bumps. Then feet: toes gripping over and under the branch. A realistic chameleon drawing is those checks plus layered greens.'

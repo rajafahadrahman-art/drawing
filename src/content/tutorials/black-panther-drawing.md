@@ -1,6 +1,6 @@
 ---
 title: 'Cool Black Panther Drawing, Full Body'
-metaTitle: 'Black Panther Animal Drawing: Sleek Shadow Cat Tutorial'
+metaTitle: 'Easy Black Panther Drawing Full Body, Step by Step Guide'
 description: 'Draw a sleek black panther with rounded ears, green eyes and a long curling tail in twelve smooth steps, then colour the plain coat deep charcoal black.'
 focusKeyword: black panther drawing
 secondaryKeywords:
@@ -164,7 +164,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Black Panther Drawing Easy Full Body: Curling Tail Steps'
+h1: 'Black Panther Drawing: Sleek Cat With Green Eyes, Easy'
 intro: 'No spots, no stripes, just shadow with green eyes. The black panther is the simplest big cat to colour and the hardest to make look alive, because everything rides on the silhouette: rounded ears, long back, tail curling up at the tip. Twelve smooth steps build her head-first, tail before legs. It is a black panther drawing easy enough for a first big cat, because the plain coat forgives beginners. She slips among our [animal drawings](/animal-drawings/) as the quietest resident.'
 beforeYouStart: 'Smoothness is the whole technique in this black panther drawing. One flowing back line, one S-curve tail, no spots anywhere. Guides mark the head oval, back and belly lines and leg placements first. Her head turns toward you while the body stands in profile, so both eyes and whiskers show. Keep every curve confident; scratchy lines break the sleek spell.'
 refine: 'Read the silhouette of your black panther drawing like a shadow puppet: ears round, back unbroken, tail one even S-curve with the tip curling up, legs bent at shoulder, thigh and hock. If any line kinks, redraw that single sweep. A black panther drawing full body page succeeds on those curves alone, before colour even lands.'

@@ -1,6 +1,6 @@
 ---
 title: 'Arctic Fox Cute Drawing, Huge Tail'
-metaTitle: 'How to Draw an Arctic Fox: Snow Fox Step by Step Guide'
+metaTitle: 'Cute Arctic Fox Drawing Tutorial for Kids and Beginners'
 description: 'Draw a snow fox with a short blunt muzzle, small rounded ears, thick neck ruff and a huge bushy tail in eleven steps, then colour her white and grey today.'
 focusKeyword: arctic fox drawing
 secondaryKeywords:
@@ -157,7 +157,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Arctic Fox Drawing for Kids: Blunt Muzzle, Bushy Tail'
+h1: 'Arctic Fox Drawing With a Big Bushy Tail, Easy Steps'
 intro: 'Her tail is a blanket, a scarf and a flag all at once, almost as long as her body. That tail is why this arctic fox drawing is a winter favourite. That enormous tail is the first thing to plan and the step everyone remembers. Many readers search how to draw a arctic fox in exactly this pose. Eleven steps build a short blunt muzzle, small rounded ears, a thick ruff, then the great tail sweep before any leg. She trots among our [animal drawings](/animal-drawings/) as the fluffiest winter resident.'
 beforeYouStart: 'Learning how to draw an arctic fox? Tail room first. Leave the right half of the page generous, because the tail sweep spreads wide and low. Guides mark head points, back line and the huge tail curve before real lines land. The muzzle stays short and blunt, ears small and rounded, legs short under the coat: those three proportions separate her from a red fox at a glance.'
 refine: 'Compare muzzle to tail in your arctic fox drawing: one short and blunt, the other enormous. Then ears: small, rounded, tucked into fur. Then legs: short, half-hidden by the coat. An arctic fox realistic drawing is those contrasts plus pale grey-blue shading in the ruff and tail, with the dark nose and eye as the only strong accents.'

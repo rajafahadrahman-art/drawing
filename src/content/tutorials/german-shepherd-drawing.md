@@ -1,6 +1,6 @@
 ---
 title: 'German Shepherd Puppy Drawing and Adult'
-metaTitle: 'How to Draw a German Shepherd: Sloping Back Step Guide'
+metaTitle: 'German Shepherd Drawing Easy: How to Draw One Step by Step'
 description: 'Draw a loyal german shepherd with tall pointed ears, tongue hanging out, a sloping back and bushy tail in fourteen steps, then colour the black saddle.'
 focusKeyword: german shepherd drawing
 secondaryKeywords:
@@ -183,7 +183,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'German Shepherd Drawing Full Body: Tongue Out, Ears Tall'
+h1: 'German Shepherd Drawing With Tongue Out, Full Body, Easy'
 intro: 'Ears up, tongue out, tail low and bushy: he is ready for work and delighted about it, as shepherds usually are, morning, noon and night. This german shepherd drawing full body page builds him head-first, cheek ruff and tall ears, then deep chest, sloping back and one leg at a time. Fourteen steps keep the famous silhouette honest. He guards our [animal drawings](/animal-drawings/) as the most loyal resident, the dog most beginners ask for by name and the one whose silhouette everyone recognises from across the park.'
 beforeYouStart: 'The slope is the signature. Shoulders high, hips lower, one long gentle line between them. Guides mark the head oval and sloping body outline before real lines land, so the slope is decided early, before ears, tongue or fur can distract from the big shape underneath. His head turns toward you, tongue centred in an open grin, while the body stands in profile. Learning how to draw a german shepherd is mostly learning that slope plus tall ears.'
 refine: 'Trace the skyline: ear tips, high shoulders, long slope, rounded rump, bushy tail curving down. If the back looks level, he becomes a different dog, so fix the slope before fur strokes. A realistic german shepherd drawing also needs the deep chest and black saddle, coloured after the outline is right, in calm layers from the top of the page downward.'

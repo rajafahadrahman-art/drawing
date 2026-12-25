@@ -1,6 +1,6 @@
 ---
 title: 'Bison Drawing: Hump, Horns and Beard'
-metaTitle: 'Buffalo Drawing Easy: American Buffalo Step by Step Guide'
+metaTitle: 'Easy Buffalo Drawing Tutorial: Draw a Bison Step by Step'
 description: 'Draw a mighty buffalo with a low front-facing head, curved horns, pointed beard and shaggy cape in fourteen steps, then colour the front dark brown today.'
 focusKeyword: buffalo drawing
 secondaryKeywords:
@@ -179,7 +179,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Buffalo: Front Face, Sloping Back Tutorial'
+h1: 'Buffalo Drawing With Big Horns and Beard, Easy Steps'
 intro: 'He looks straight at you, head low, horns curving up beside his ears, beard swinging under his chin. Behind that face rises a mountain: the shoulder hump, then a back sloping down to a rounded rump. This bison drawing builds the head first and the mountain second, which is exactly how the animal is put together. He is the heaviest resident of our [animal drawings](/animal-drawings/). Fourteen steps keep each stage small: face, horns, ears, beard, hump, cape, back, belly, then one leg at a time. That steady pace is what makes this buffalo drawing easy for a first prairie animal, even though the finished beast looks powerful enough to shake the ground.'
 beforeYouStart: 'Silhouette is everything. High hump, low head, sloping back: draw that triangle right and the buffalo appears before any fur. Most failed attempts go wrong right here, with a level back and a head perched on top like a farm cow, so spend your first minute on the skyline alone and the rest of the page becomes decoration. Guides mark the head oval and hump outline first. Both horns, both ears and both eyes show because the face turns toward you while the body stands in profile. Learning how to draw a buffalo is mostly learning that one slope. Keep the pencil light through the guide stage, because the head oval and hump outline are scaffolding, not part of the animal. They fade as the real lines land and are gone by step four, leaving only fur, horn and muscle behind.'
 refine: 'Trace the skyline with your eye: horns, hump peak, long slope down, rounded rump. If the head sits level with the back, lower it. If the cape looks smooth, roughen it with shaggy strokes. A realistic buffalo drawing keeps the front half dark and shaggy, the rear half lighter and smoother, like two animals joined at the ribs. That contrast, dark shaggy front against lighter smooth rear, is the fastest way to make the page read as prairie rather than farmyard, and it costs nothing but a change of brown halfway along the body.'

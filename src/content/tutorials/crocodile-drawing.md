@@ -1,6 +1,6 @@
 ---
 title: 'Croc Drawing With the Famous Fourth Tooth'
-metaTitle: 'Crocodile Drawing Easy: V Snout and Scutes Step by Step'
+metaTitle: 'How to Draw a Crocodile: Crocodile Drawing Easy Guide'
 description: 'Draw a river crocodile with a pointed V snout, the big fourth tooth outside the mouth, and rows of scutes in fifteen steps, then colour him olive green.'
 focusKeyword: crocodile drawing
 secondaryKeywords:
@@ -178,7 +178,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Detailed Crocodile Drawing: Teeth, Scutes and Tail Steps'
+h1: 'Crocodile Drawing With Sharp Teeth in 15 Easy Steps!'
 intro: 'One tooth gives him away. Even with his mouth closed, the big fourth lower tooth pokes up outside the upper jaw, and that grin is pure crocodile. This croc drawing builds him snout-first: V tip, jaw, teeth, eye bump, then the armoured back and thick tail. He lurks among our [animal drawings](/animal-drawings/) as the oldest-looking resident, and he is far easier than he looks.'
 beforeYouStart: 'Learning how to draw a crocodile? Two shapes carry the whole animal: the pointed V snout and the fourth tooth. That focus is what makes this crocodile drawing easy, even though the armour looks detailed. Get those right in the first four steps and everything after is armour and tail. Guides mark the long low body, snout wedge and eye circle before real lines land. The eye sits on a raised bump in step five, watching over the waterline like a periscope. Legs come late and stay short and splayed.'
 refine: 'Check the snout tip of your crocodile drawing first: sharp V, never rounded. Then the teeth: mouth closed, one big lower tooth outside. Then the tail: thick at the base, tapering to a point, ring lines across it. A realistic easy crocodile drawing is those three checks plus scute ovals kept inside the outline.'

@@ -1,6 +1,6 @@
 ---
 title: 'Draw a Moose in 15 Easy Steps'
-metaTitle: 'How to Draw a Moose Easy: Bull Moose Drawing Tutorial'
+metaTitle: 'Moose Drawing Tutorial: How to Draw a Moose Step by Step'
 description: 'Try this moose drawing and build the wide palmate antlers, long muzzle, and bell under the chin in fifteen calm steps, then colour the coat deep brown.'
 focusKeyword: moose drawing
 secondaryKeywords:
@@ -185,7 +185,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Easy Moose Drawing for Beginners: Antlers Step by Step'
+h1: 'Easy Moose Drawing With Big Antlers in 15 Simple Steps'
 intro: 'Picture a bull moose stepping out of a misty lake at dawn, water dripping from antlers wider than a doorway. That bull moose drawing is the animal on this page, drawn in profile facing left. If you are learning how to draw a moose, this is the friendliest place to start. Fifteen small steps build him piece by piece, one leg at a time, so nothing feels rushed. Among moose drawings online, this calm side view is the one beginners finish with confidence, and he joins our [animal drawings](/animal-drawings/) as the tallest resident of the forest.'
 beforeYouStart: 'Wondering how to draw a moose easy? Antlers first in your mind, pencil second. The palmate antlers are the widest shape on the page, so leave generous room at the top and left. You will sketch light guide landmarks, then the head, muzzle and bell, then each antler, then the heavy body. A moose pencil drawing works best with a soft HB for guides and a 2B for the final dark lines. Erase the guides once the head is set; they fade by step four.'
 refine: 'Step back and squint. Does the head hang low and heavy, with the bell swinging under the chin? Do the antlers spread wider than the shoulders? Are all four hooves planted on one ground line? Fix the silhouette before adding fur strokes, because a realistic moose drawing lives or dies on those big shapes, not on detail. Drawing moose well is mostly drawing those silhouettes honestly, and a quick moose sketch warm-up of just antlers, muzzle and bell makes the full page feel easy.'

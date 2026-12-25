@@ -1,6 +1,6 @@
 ---
 title: 'Chibi Guinea Pig Drawing, Round and Cute'
-metaTitle: 'Guinea Pig Drawing Easy: Blunt Muzzle and Folded Ears'
+metaTitle: 'Guinea Pig Drawing Easy: How to Draw a Guinea Pig Now'
 description: 'Draw a plump guinea pig with folded ears, a blunt muzzle, long whiskers and no tail at all in nine easy steps, then colour her brown, white and tan today.'
 focusKeyword: guinea pig drawing
 secondaryKeywords:
@@ -148,7 +148,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'How to Draw a Guinea Pig: Plump Body, No Tail Tutorial'
+h1: 'Cute Guinea Pig Drawing: Round Body, No Tail, Easy Steps'
 intro: 'She is basically a potato with whiskers, and she knows it, sitting proud in the middle of the page, ready for hay, lettuce and admiration in equal measure. Head blended into a plump body, ears folded flat, no neck, no tail, just roundness and a Y-shaped nose. Nine steps build this guinea pig drawing easy enough for a first pet portrait, face first and haunches last. Each stage adds one small thing at a time, ears, eyes, whiskers, rump, paws, so younger artists never face a blank page wondering what comes next. She squeaks among our [animal drawings](/animal-drawings/) as the roundest resident, and she is often the first pet children ask to draw because every shape is a friendly curve and every stage finishes quickly.'
 beforeYouStart: 'Two ovals run the whole show: one big head oval, one plump body oval, overlapping like a snowman lying down. Learning how to draw a guinea pig is learning that blend, head flowing into body with no neck line anywhere. Ears fold flat on top, muzzle stays blunt and rounded, paws tuck short underneath. Guides fade by step four, leaving only the soft outline behind. Work slowly around the cheek ruff and whiskers, because those fine lines carry most of the expression on such a round and simple face.'
 refine: 'Squint at the silhouette: one smooth plump curve from forehead to rump, ears flat, rear round with nothing behind it. If any corner looks sharp, soften it, because roundness is the whole personality of this little animal. Then the face: big eye with highlight, Y-shaped nose, whiskers sweeping back. A realistic guinea pig drawing is that roundness plus soft cheek-ruff strokes, nothing more. Colour in gentle layers so the white body stays bright against the brown patch and tan face.'

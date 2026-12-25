@@ -1,6 +1,6 @@
 ---
 title: 'Panther Head Drawing and Spotted Body'
-metaTitle: 'Panther Animal Drawing: Rosettes and Amber Eyes Tutorial'
+metaTitle: 'Easy Panther Drawing Tutorial: How to Draw a Panther'
 description: 'Draw a slim spotted panther with a front-facing head, long hanging tail and rosette coat in thirteen steps, then colour her golden tan with amber eyes.'
 focusKeyword: panther drawing
 secondaryKeywords:
@@ -167,7 +167,7 @@ draft: false
 noindex: false
 schemaType: HowTo
 author: Drawinging Editorial
-h1: 'Sketch Panther Drawing: Front Face, Slim Spotted Body'
+h1: 'Panther Drawing With Spots and a Long Tail, Easy Steps'
 intro: 'Amber eyes lock onto yours while the spotted body turns away, tail hanging low with its tip curling up. That front face on a side body is the pose here, and the coat is the reward: spots last, in three passes from torso to head to legs. Thirteen steps build this panther drawing outline-first, so the rosettes wrap a cat that already stands correctly. She prowls among our [animal drawings](/animal-drawings/) as the most graceful hunter.'
 beforeYouStart: 'Outline first, spots last, always. Guides mark the head oval, back and belly lines and tail-curl line before real drawing starts. Her head faces front, both eyes, ears and whiskers showing, while the slim body stands in profile. Leave room on the right for the long hanging tail, and keep the muzzle clean in your mind: no spots ever land there.'
 refine: 'Judge the build before the coat: slim body, deep chest, legs bent at shoulder, thigh and hock, tail long with a curling tip. Then the spots: uneven sizes, broken-ring rosettes on the torso, small spots on the head, gaps of golden coat between everything. Neat rows are the one failure to avoid.'
