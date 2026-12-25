@@ -16,11 +16,12 @@ interface StepImage {
 interface Props {
   steps: Step[];
   images: StepImage[];
+  finalImage?: string;
   colorImage?: string;
   worksheetPdf: string;
   focusKeyword: string;
 }
-const { steps, images, colorImage, worksheetPdf, focusKeyword } = Astro.props;
+const { steps, images, finalImage, colorImage, worksheetPdf, focusKeyword } = Astro.props;
 const total = Math.min(steps.length, images.length);
 const playerSteps = steps.slice(0, total).map((step, i) => ({
   title: step.title,
@@ -116,6 +117,23 @@ const first = playerSteps[0];
         </div>
       </div>
 
+      {(finalImage || colorImage) && (
+        <div class="step-player__finish" data-player-finish hidden>
+          {finalImage && (
+            <figure class="step-player__finish-card">
+              <figcaption>Final look</figcaption>
+              <img src={finalImage} alt={focusKeyword} width="1200" height="1200" loading="lazy" decoding="async" />
+            </figure>
+          )}
+          {colorImage && (
+            <figure class="step-player__finish-card">
+              <figcaption>Coloured version</figcaption>
+              <img src={colorImage} alt={`${focusKeyword} coloured`} width="1200" height="1200" loading="lazy" decoding="async" />
+            </figure>
+          )}
+        </div>
+      )}
+
       <div class="step-player__strip-wrap">
         <p class="step-player__strip-label">
           All
@@ -170,6 +188,7 @@ const first = playerSteps[0];
     const markers = [...root.querySelectorAll('[data-marker]')];
     const thumbs = [...root.querySelectorAll('[data-player-thumb]')];
     const celebration = root.querySelector('[data-player-celebration]');
+    const finish = root.querySelector('[data-player-finish]');
     const trace = root.querySelector('[data-player-trace]');
     const colourBtn = root.querySelector('[data-player-colour]');
     const lightbox = root.querySelector('[data-player-lightbox]');
@@ -197,6 +216,7 @@ const first = playerSteps[0];
       pill.textContent = colourMode ? 'Colour version' : `Step ${current + 1} of ${total}`;
       heading.textContent = colourMode ? 'Colour It' : `Step ${current + 1}: ${step.title}`;
       progress.textContent = `${done.size} done — ${total - done.size} to go!`;
+      if (finish) finish.hidden = !(current === total - 1 || done.size === total);
       back.disabled = current === 0;
       next.textContent = current === total - 1 ? 'Finish ✓' : 'Next Step →';
       colourBtn.classList.toggle('is-active', colourMode);
