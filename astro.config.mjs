@@ -17,7 +17,7 @@ export default defineConfig({
         !page.includes('/search') &&
         !page.includes('/404') &&
         !page.includes('/dev/') &&
-        !['kitten-drawing','husky-drawing','triceratops-drawing','paw-print-drawing','capybara-drawing'].some((s) => page.includes('/' + s + '/')),
+        !['kitten-drawing','husky-drawing','triceratops-drawing','paw-print-drawing','capybara-drawing','panda-drawing-easy','rooster-drawing','corgi-drawing','ferret-drawing','beaver-drawing'].some((s) => page.includes('/' + s + '/')),
       changefreq: 'weekly',
       priority: 0.7,
       lastmod: new Date(),
