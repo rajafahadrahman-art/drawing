@@ -455,3 +455,5 @@
   min-width: 0;
   max-width: 100%;
 }
+
+.section-banner{margin:1rem 0;border:2px solid var(--border);border-radius:var(--radius-md);overflow:hidden;background:#fffdf6;padding:.6rem}.section-banner img{width:100%;height:auto;display:block;border-radius:.65rem}

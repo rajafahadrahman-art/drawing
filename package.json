@@ -26,12 +26,13 @@
     "validate:images": "node src/scripts/validate-images.mjs",
     "validate:density": "node src/scripts/validate-density.mjs",
     "validate:cannibalization": "node src/scripts/detect-cannibalization.mjs",
-    "prebuild": "npm run generate:worksheets && npm run generate:images && npm run generate:step-images && npm run generate:v2-step-images && npm run generate:guide-worksheets && npm run generate:search-index && npm run generate:hand-steps && npm run generate:category-banners && npm run generate:affiliate-images",
+    "prebuild": "npm run generate:worksheets && npm run generate:images && npm run generate:step-images && npm run generate:v2-step-images && npm run generate:guide-worksheets && npm run generate:search-index && npm run generate:hand-steps && npm run generate:category-banners && npm run generate:affiliate-images && npm run generate:section-banners",
     "generate:step-images": "node src/scripts/generate-step-images.mjs",
     "generate:v2-step-images": "node src/scripts/generate-v2-step-images.mjs",
     "generate:hand-steps": "node src/scripts/generate-hand-steps.mjs",
     "generate:category-banners": "node src/scripts/generate-category-banners.mjs",
-    "generate:affiliate-images": "node src/scripts/generate-affiliate-images.mjs"
+    "generate:affiliate-images": "node src/scripts/generate-affiliate-images.mjs",
+    "generate:section-banners": "node src/scripts/generate-section-banners.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.0",
