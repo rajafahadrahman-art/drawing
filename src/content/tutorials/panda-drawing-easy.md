@@ -133,6 +133,8 @@ extraSections:
   - heading: 'Black and White, Placed Right'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/panda-drawing-easy/panda-drawing-easy-black-and-white-placed-right-banner.webp
+    imageAlt: 'panda drawing easy black and white placed right banner for beginners'
     body: 'A panda is a colour map as much as a shape. Place the black pieces correctly and the animal appears before shading even starts.'
     list:
       - 'Black: ears, eye patches, arms, legs'
@@ -142,6 +144,8 @@ extraSections:
   - heading: 'Bamboo Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/panda-drawing-easy/panda-drawing-easy-bamboo-scene-ideas-banner.webp
+    imageAlt: 'panda drawing easy bamboo scene ideas banner for beginners'
     body: 'Tall bamboo, round leaves, a shoot in his paws and soft green hills behind turn the sitting panda into a story. Keep the background light so the black ears and patches pop.'
 publishAt: '2026-12-27T12:00:00+05:00'
 publishedAt: '2026-12-27'
