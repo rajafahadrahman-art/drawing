@@ -150,6 +150,8 @@ extraSections:
   - heading: 'The Tripod Pose'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/kangaroo-drawing/kangaroo-drawing-the-tripod-pose-banner.webp
+    imageAlt: 'kangaroo drawing the tripod pose banner for beginners'
     body: 'Standing kangaroos balance on three points: two long feet and the thick tail. Draw those three ground contacts first in your mind and the whole pose steadies.'
     list:
       - 'Near foot flat, toes forward'
@@ -159,6 +161,8 @@ extraSections:
   - heading: 'Outback Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/kangaroo-drawing/kangaroo-drawing-outback-scene-ideas-banner.webp
+    imageAlt: 'kangaroo drawing outback scene ideas banner for beginners'
     body: 'Red dirt, gum trees, a low sun and a second kangaroo grazing far behind turn mother and joey into a story. Keep the background pale so the tan pair stands out.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

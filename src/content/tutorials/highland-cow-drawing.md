@@ -164,6 +164,8 @@ extraSections:
   - heading: 'Hair, Hair, Everywhere'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/highland-cow-drawing/highland-cow-drawing-hair-hair-everywhere-banner.webp
+    imageAlt: 'highland cow drawing hair, hair, everywhere banner for beginners'
     body: 'Almost every line on this animal is a hair edge: fringe points, jaw shag, neck mane, skirt bottom, shaggy legs. Draw hair as points and waves, never as smooth curves, and the coo appears.'
     list:
       - 'Fringe: long hanging points'
@@ -173,6 +175,8 @@ extraSections:
   - heading: 'Highland Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/highland-cow-drawing/highland-cow-drawing-highland-scene-ideas-banner.webp
+    imageAlt: 'highland cow drawing highland scene ideas banner for beginners'
     body: 'Stone wall, purple heather, misty hills and a second smaller coo grazing behind turn the single animal into a glen. Keep the background soft so the ginger coat glows.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

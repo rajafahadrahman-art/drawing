@@ -137,6 +137,8 @@ extraSections:
   - heading: 'Kitten Proportions'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/kitten-drawing/kitten-drawing-kitten-proportions-banner.webp
+    imageAlt: 'kitten drawing kitten proportions banner for beginners'
     body: 'A kitten is a big head on a small sitting body. Draw those proportions honestly and cuteness follows without any tricks.'
     list:
       - 'Head: big and round, wider than the chest'
@@ -146,6 +148,8 @@ extraSections:
   - heading: 'Yarn Ball Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/kitten-drawing/kitten-drawing-yarn-ball-scene-banner.webp
+    imageAlt: 'kitten drawing yarn ball scene banner for beginners'
     body: 'A ball of yarn with a loose strand curling toward one paw, paw prints on a rug, and a cushion behind turn the sitting kitten into a story every cat lover recognises.'
 publishAt: '2026-12-26T12:00:00+05:00'
 publishedAt: '2026-12-26'

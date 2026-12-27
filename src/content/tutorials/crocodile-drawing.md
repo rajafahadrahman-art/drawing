@@ -162,6 +162,8 @@ extraSections:
   - heading: 'Crocodile Clues Checklist'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/crocodile-drawing/crocodile-drawing-crocodile-clues-checklist-banner.webp
+    imageAlt: 'crocodile drawing crocodile clues checklist banner for beginners'
     body: 'Four clues separate a crocodile from every other long reptile. Tick them off before colouring.'
     list:
       - 'Pointed V snout tip'
@@ -171,6 +173,8 @@ extraSections:
   - heading: 'Riverbank Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/crocodile-drawing/crocodile-drawing-riverbank-scene-ideas-banner.webp
+    imageAlt: 'crocodile drawing riverbank scene ideas banner for beginners'
     body: 'Mud bank, reeds, a low sun and birds on his back turn the single crocodile into a story. Keep the background pale so the olive armour stays the darkest shape.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

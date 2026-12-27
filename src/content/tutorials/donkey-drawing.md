@@ -163,6 +163,8 @@ extraSections:
   - heading: 'Donkey Details That Matter'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/donkey-drawing/donkey-drawing-donkey-details-that-matter-banner.webp
+    imageAlt: 'donkey drawing donkey details that matter banner for beginners'
     body: 'Four small details separate a donkey from a small grey horse. Check them before colouring and the animal is unmistakable.'
     list:
       - 'Ears as long as the head, upright'
@@ -172,6 +174,8 @@ extraSections:
   - heading: 'From Outline to Farmyard Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/donkey-drawing/donkey-drawing-from-outline-to-farmyard-scene-banner.webp
+    imageAlt: 'donkey drawing from outline to farmyard scene banner for beginners'
     body: 'Add a fence, a hay net and a dirt path behind the same outline and the single donkey becomes a farmyard story. Keep the background pale so the grey coat stays the focus.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

@@ -148,6 +148,8 @@ extraSections:
   - heading: 'Drawing a Shadow'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/black-panther-drawing/black-panther-drawing-drawing-a-shadow-banner.webp
+    imageAlt: 'black panther drawing drawing a shadow banner for beginners'
     body: 'With no spots to hide behind, every curve must be right. Think of the outline as a shadow puppet: if the silhouette reads in pure black, the drawing works.'
     list:
       - 'Rounded ears, never pointed'
@@ -157,6 +159,8 @@ extraSections:
   - heading: 'Jungle Night Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/black-panther-drawing/black-panther-drawing-jungle-night-scene-banner.webp
+    imageAlt: 'black panther drawing jungle night scene banner for beginners'
     body: 'A fallen log, big leaves, mist and fireflies around the tail tip turn the single shadow cat into a night story. Keep her the darkest shape on the page.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

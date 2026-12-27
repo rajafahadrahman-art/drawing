@@ -159,6 +159,8 @@ extraSections:
   - heading: 'Rosettes, Step by Step'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/jaguar-drawing/jaguar-drawing-rosettes-step-by-step-banner.webp
+    imageAlt: 'jaguar drawing rosettes, step by step banner for beginners'
     body: 'A rosette is not a dot. It is a broken ring of dark patches with golden fur and often a small dot in the middle. Three habits make them look real.'
     list:
       - 'Break every ring; never close the circle'
@@ -168,6 +170,8 @@ extraSections:
   - heading: 'Jaguar or Leopard?'
     level: 3
     position: afterRefine
+    image: /images/tutorials/jaguar-drawing/jaguar-drawing-jaguar-or-leopard-banner.webp
+    imageAlt: 'jaguar drawing jaguar or leopard? banner for beginners'
     body: 'Jaguars are heavier, broader-headed, and their rosettes carry centre dots. Leopards are slimmer with plain rosettes. Drawing both cats side by side teaches the difference faster than any label.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

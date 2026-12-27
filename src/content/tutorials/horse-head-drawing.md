@@ -152,6 +152,8 @@ extraSections:
   - heading: 'Profile Proportions'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/horse-head-drawing/horse-head-drawing-profile-proportions-banner.webp
+    imageAlt: 'horse head drawing profile proportions banner for beginners'
     body: 'Long face, high eye, round cheek, tall ears, flowing mane, neck off the edge. Hold those proportions and the portrait cannot be mistaken for any other animal.'
     list:
       - 'Forehead to muzzle: one long slope'
@@ -161,6 +163,8 @@ extraSections:
   - heading: 'Portrait Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/horse-head-drawing/horse-head-drawing-portrait-scene-ideas-banner.webp
+    imageAlt: 'horse head drawing portrait scene ideas banner for beginners'
     body: 'Bridle and reins, stable door, soft light on the face and a plain background turn the profile into a framed portrait. Keep the background quiet so mane and face carry the page.'
 publishedAt: '2026-12-28'
 publishAt: '2026-12-28T16:00:00+05:00'

@@ -141,6 +141,8 @@ extraSections:
   - heading: 'Built for Snow'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/arctic-fox-drawing/arctic-fox-drawing-built-for-snow-banner.webp
+    imageAlt: 'arctic fox drawing built for snow banner for beginners'
     body: 'Every proportion on this animal is winter equipment: small ears lose less heat, short legs stay under the coat, and the tail doubles as a blanket. Drawing those proportions honestly is what makes her arctic.'
     list:
       - 'Short blunt muzzle'
@@ -150,6 +152,8 @@ extraSections:
   - heading: 'Winter Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/arctic-fox-drawing/arctic-fox-drawing-winter-scene-ideas-banner.webp
+    imageAlt: 'arctic fox drawing winter scene ideas banner for beginners'
     body: 'Snow hill, falling flakes, pine trees and paw prints trailing behind her turn the single fox into a winter card. Readers who search artic fox drawing print this scene most.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

@@ -137,6 +137,8 @@ extraSections:
   - heading: 'Calm by Design'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/capybara-drawing/capybara-drawing-calm-by-design-banner.webp
+    imageAlt: 'capybara drawing calm by design banner for beginners'
     body: 'Everything about the shape says relaxed: boxy muzzle, tiny high eye, barrel body, short legs. Draw those proportions honestly and the famous calm appears by itself.'
     list:
       - 'Long square blunt muzzle'
@@ -146,6 +148,8 @@ extraSections:
   - heading: 'Riverside Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/capybara-drawing/capybara-drawing-riverside-scene-ideas-banner.webp
+    imageAlt: 'capybara drawing riverside scene ideas banner for beginners'
     body: 'Shallow water, reeds, lily pads, dragonflies and a bird riding on his back turn the single capybara into the internet favourite scene. Keep the water pale so the brown barrel stands out.'
 publishAt: '2026-12-27T04:00:00+05:00'
 publishedAt: '2026-12-26'

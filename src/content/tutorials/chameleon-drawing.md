@@ -149,6 +149,8 @@ extraSections:
   - heading: 'Three Shapes to Master'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/chameleon-drawing/chameleon-drawing-three-shapes-to-master-banner.webp
+    imageAlt: 'chameleon drawing three shapes to master banner for beginners'
     body: 'Helmet, turret, spiral. Practise those three shapes on scrap paper and the rest of the animal is connecting lines.'
     list:
       - 'Casque: tall helmet leaning back'
@@ -158,6 +160,8 @@ extraSections:
   - heading: 'Rainforest Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/chameleon-drawing/chameleon-drawing-rainforest-scene-ideas-banner.webp
+    imageAlt: 'chameleon drawing rainforest scene ideas banner for beginners'
     body: 'Big leaves, hanging vines, a butterfly near the snout and light spots through the canopy turn the climber into a story. A pencil chameleon drawing scene coloured in layered greens makes a proud poster.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'

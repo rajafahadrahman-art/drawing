@@ -106,6 +106,8 @@ extraSections:
   - heading: 'Anatomy of a Print'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/paw-print-drawing/paw-print-drawing-anatomy-of-a-print-banner.webp
+    imageAlt: 'paw print drawing anatomy of a print banner for beginners'
     body: 'Five shapes, nothing more: one main pad carrying the weight, four toe beans arcing above it, clear gaps between everything. That simplicity is why prints work as symbols everywhere.'
     list:
       - 'Main pad: wide, wavy bottom edge'
@@ -116,7 +118,7 @@ extraSections:
     level: 3
     position: afterRefine
     image: /images/tutorials/paw-print-drawing/paw-print-trail-card-banner.webp
-    imageAlt: 'paw print drawing trail across a birthday card and notebook'
+    imageAlt: 'paw print drawing trail and card ideas banner for beginners'
     body: 'A trail of prints across a birthday card, one pink print on a notebook, or muddy prints climbing a classroom wall: repeat the shape and it becomes decoration, story and signature at once.'
 sectionBanners:
   shading:

@@ -104,6 +104,8 @@ extraSections:
   - heading: 'Anatomy of a Wave'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/cat-paw-drawing/cat-paw-drawing-anatomy-of-a-wave-banner.webp
+    imageAlt: 'cat paw drawing anatomy of a wave banner for beginners'
     body: 'Four toes at two heights, beans inside toes, one lobed main pad below, claw tips above, furry forearm beneath. That stack is a cat paw from underneath, nothing more needed.'
     list:
       - 'Middle toes tall, side toes lower'
@@ -113,6 +115,8 @@ extraSections:
   - heading: 'Card and Sticker Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/cat-paw-drawing/cat-paw-drawing-card-and-sticker-ideas-banner.webp
+    imageAlt: 'cat paw drawing card and sticker ideas banner for beginners'
     body: 'One waving paw on a birthday card, two paws on a notebook, pink beans as a sticker: repeat the shape and it becomes greeting, decoration and signature at once.'
 publishedAt: '2026-12-28'
 publishAt: '2026-12-28T12:00:00+05:00'
