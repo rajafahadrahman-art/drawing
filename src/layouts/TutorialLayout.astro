@@ -256,6 +256,7 @@ const jsonLd = [
               {(data.extraSections ?? []).filter((s: any) => s.position === 'afterBeforeYouStart').map((s: any) => (
                 <section>
                   {s.level === 3 ? <h3>{s.heading}</h3> : <h2>{s.heading}</h2>}
+                  {s.image && (<figure class="section-banner"><img src={s.image} alt={s.imageAlt ?? s.heading} width={1600} height={704} loading="lazy" decoding="async" /></figure>)}
                   <p set:html={linkify(s.body)} />
                   {s.list && (
                     <ul>
@@ -330,6 +331,7 @@ const jsonLd = [
               {(data.extraSections ?? []).filter((s: any) => s.position === 'afterRefine').map((s: any) => (
                 <section>
                   {s.level === 3 ? <h3>{s.heading}</h3> : <h2>{s.heading}</h2>}
+                  {s.image && (<figure class="section-banner"><img src={s.image} alt={s.imageAlt ?? s.heading} width={1600} height={704} loading="lazy" decoding="async" /></figure>)}
                   <p set:html={linkify(s.body)} />
                   {s.list && (
                     <ul>
@@ -344,18 +346,21 @@ const jsonLd = [
               {data.shading && (
                 <section id="shading">
                   <h2>Shading or coloring</h2>
+                  {data.sectionBanners?.shading && (<figure class="section-banner"><img src={data.sectionBanners.shading.src} alt={data.sectionBanners.shading.alt} width={1600} height={704} loading="lazy" decoding="async" /></figure>)}
                   <p set:html={linkify(data.shading)} />
                 </section>
               )}
 
               <section id="beginner-variation">
                 <h2>Beginner variation</h2>
+                {data.sectionBanners?.beginnerVariation && (<figure class="section-banner"><img src={data.sectionBanners.beginnerVariation.src} alt={data.sectionBanners.beginnerVariation.alt} width={1600} height={704} loading="lazy" decoding="async" /></figure>)}
                 <p set:html={linkify(data.beginnerVariation)} />
               </section>
 
               {data.detailedVariation && (
                 <section id="detailed-variation">
                   <h2>Detailed variation</h2>
+                  {data.sectionBanners?.detailedVariation && (<figure class="section-banner"><img src={data.sectionBanners.detailedVariation.src} alt={data.sectionBanners.detailedVariation.alt} width={1600} height={704} loading="lazy" decoding="async" /></figure>)}
                   <p set:html={linkify(data.detailedVariation)} />
                 </section>
               )}

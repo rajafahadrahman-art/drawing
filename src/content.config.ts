@@ -74,8 +74,15 @@ const tutorialSchema = z.object({
       position: z.enum(['afterBeforeYouStart', 'afterRefine']),
       body: z.string(),
       list: z.array(z.string()).optional(),
+      image: z.string().optional(),
+      imageAlt: z.string().optional(),
     })
   ).default([]),
+  sectionBanners: z.object({
+    shading: z.object({ src: z.string(), alt: z.string() }).optional(),
+    beginnerVariation: z.object({ src: z.string(), alt: z.string() }).optional(),
+    detailedVariation: z.object({ src: z.string(), alt: z.string() }).optional(),
+  }).optional(),
   steps: z.array(
     z.object({
       title: z.string(),
