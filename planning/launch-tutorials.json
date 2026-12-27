@@ -733,5 +733,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 105
+  },
+  {
+    "focus": "cat paw drawing",
+    "slug": "cat-paw-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 106
+  },
+  {
+    "focus": "horse head drawing",
+    "slug": "horse-head-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 107
+  },
+  {
+    "focus": "snow leopard drawing",
+    "slug": "snow-leopard-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 108
+  },
+  {
+    "focus": "leopard drawing",
+    "slug": "leopard-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 109
+  },
+  {
+    "focus": "lamb drawing",
+    "slug": "lamb-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 110
   }
 ]

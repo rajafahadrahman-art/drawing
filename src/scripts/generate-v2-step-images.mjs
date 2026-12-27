@@ -95,6 +95,12 @@ const SLUGS = [
   'corgi-drawing',
   'ferret-drawing',
   'beaver-drawing',
+  // Day 7 (5 new tutorials, exact-outline sets, varied step counts, auto-publish).
+  'cat-paw-drawing',
+  'horse-head-drawing',
+  'snow-leopard-drawing',
+  'leopard-drawing',
+  'lamb-drawing',
 ];
 
 async function stepCountFor(slug) {

@@ -1,4 +1,4 @@
-// Auto-publish gate: Day 5 and Day 6 tutorials return 404 until their publish time (PKT = UTC+5).
+// Auto-publish gate: Day 5, Day 6 and Day 7 tutorials return 404 until their publish time (PKT = UTC+5).
 const SCHEDULE = {
   'kitten-drawing': '2026-12-26T07:00:00Z',
   'husky-drawing': '2026-12-26T11:00:00Z',
@@ -10,6 +10,11 @@ const SCHEDULE = {
   'corgi-drawing': '2026-12-27T15:00:00Z',
   'ferret-drawing': '2026-12-27T19:00:00Z',
   'beaver-drawing': '2026-12-27T23:00:00Z',
+  'cat-paw-drawing': '2026-12-28T07:00:00Z',
+  'horse-head-drawing': '2026-12-28T11:00:00Z',
+  'snow-leopard-drawing': '2026-12-28T15:00:00Z',
+  'leopard-drawing': '2026-12-28T19:00:00Z',
+  'lamb-drawing': '2026-12-28T23:00:00Z',
 };
 export default function middleware(request) {
   const { pathname } = new URL(request.url);
@@ -33,13 +38,13 @@ export const config = {
     '/kitten-drawing/:path*', '/husky-drawing/:path*', '/triceratops-drawing/:path*',
     '/paw-print-drawing/:path*', '/capybara-drawing/:path*',
     '/panda-drawing-easy/:path*', '/rooster-drawing/:path*', '/corgi-drawing/:path*',
-    '/ferret-drawing/:path*', '/beaver-drawing/:path*',
+    '/ferret-drawing/:path*', '/beaver-drawing/:path*', '/leopard-drawing/:path*', '/lamb-drawing/:path*', '/snow-leopard-drawing/:path*', '/horse-head-drawing/:path*', '/cat-paw-drawing/:path*',
     '/images/tutorials/kitten-drawing/:path*', '/images/tutorials/husky-drawing/:path*',
     '/images/tutorials/triceratops-drawing/:path*', '/images/tutorials/paw-print-drawing/:path*',
     '/images/tutorials/capybara-drawing/:path*',
     '/images/tutorials/panda-drawing-easy/:path*', '/images/tutorials/rooster-drawing/:path*',
     '/images/tutorials/corgi-drawing/:path*', '/images/tutorials/ferret-drawing/:path*',
-    '/images/tutorials/beaver-drawing/:path*',
+    '/images/tutorials/beaver-drawing/:path*', '/images/tutorials/leopard-drawing/:path*', '/images/tutorials/lamb-drawing/:path*', '/images/tutorials/snow-leopard-drawing/:path*', '/images/tutorials/horse-head-drawing/:path*', '/images/tutorials/cat-paw-drawing/:path*',
     '/worksheets/:path*',
   ],
 };
