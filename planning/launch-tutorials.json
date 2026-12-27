@@ -698,5 +698,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 100
+  },
+  {
+    "focus": "panda drawing easy",
+    "slug": "panda-drawing-easy",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 101
+  },
+  {
+    "focus": "rooster drawing",
+    "slug": "rooster-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 102
+  },
+  {
+    "focus": "corgi drawing",
+    "slug": "corgi-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 103
+  },
+  {
+    "focus": "ferret drawing",
+    "slug": "ferret-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 104
+  },
+  {
+    "focus": "beaver drawing",
+    "slug": "beaver-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 105
   }
 ]
