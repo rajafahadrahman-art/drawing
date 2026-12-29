@@ -44,9 +44,9 @@ async function writeFeatured(slug, colorArt, outDir) {
   if (!m || !colorArt) return;
   const common = { subject: shortSubject(m.focus), label: m.focus, art: colorArt };
   await sharp(Buffer.from(featuredCard({ ...common, badge: `${m.difficulty} step-by-step` })))
-    .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}.webp`));
+    .webp({ quality: 88, effort: 1 }).toFile(path.join(outDir, `${slug}.webp`));
   await sharp(Buffer.from(featuredCard({ ...common, badge: 'Drawinging tutorial', og: true })))
-    .webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-og.webp`));
+    .webp({ quality: 88, effort: 1 }).toFile(path.join(outDir, `${slug}-og.webp`));
   written += 2;
 }
 
@@ -75,7 +75,7 @@ for (const slug of slugs) {
   if (slug === 'flower-drawing') {
     for (let i = 1; i <= 9; i++) {
       const svg = await fs.readFile(path.join(artDir, 'flower-cards', `flower-drawing-step-${i}.svg`));
-      await sharp(svg).webp({ quality: 88 }).toFile(path.join(outDir, `flower-drawing-step-${i}.webp`));
+      await sharp(svg).webp({ quality: 88, effort: 1 }).toFile(path.join(outDir, `flower-drawing-step-${i}.webp`));
       written++;
     }
     await writeFeatured(slug, flowerColorArt(), outDir);
@@ -90,7 +90,7 @@ for (const slug of slugs) {
   }
   const cards = buildCards(mod);
   for (let i = 0; i < cards.length; i++) {
-    await sharp(Buffer.from(cards[i])).webp({ quality: 88 }).toFile(path.join(outDir, `${slug}-step-${i + 1}.webp`));
+    await sharp(Buffer.from(cards[i])).webp({ quality: 88, effort: 1 }).toFile(path.join(outDir, `${slug}-step-${i + 1}.webp`));
     written++;
   }
   await writeFeatured(slug, mod.colorArt, outDir);

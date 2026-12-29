@@ -273,7 +273,7 @@ for (const meta of metaList) {
   );
   await sharp(Buffer.from(previewSvg(meta, title, dataUris)))
     .resize(800, 1131)
-    .webp({ quality: 78 })
+    .webp({ quality: 78, effort: 1 })
     .toFile(path.join(previewDir, `${meta.slug}-worksheet.webp`));
   done += 1;
 }

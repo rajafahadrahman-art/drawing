@@ -259,7 +259,7 @@ async function renderPreview(svg, outputPath) {
       fit: 'contain',
       background: '#FFFFFF',
     })
-    .webp({ quality: 76, effort: 5 })
+    .webp({ quality: 76, effort: 1 })
     .toFile(outputPath);
 }
 

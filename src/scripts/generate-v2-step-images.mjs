@@ -123,7 +123,7 @@ async function stepCountFor(slug) {
 }
 
 let written = 0;
-for (const slug of SLUGS) {
+async function processSlug(slug) {
   const mod = (await import(path.join(artDir, `${slug}.mjs`)));
   const steps = await stepCountFor(slug);
   if (mod.LAYERS.length !== steps) {
@@ -143,19 +143,19 @@ for (const slug of SLUGS) {
 
   for (let k = 1; k <= steps; k++) {
     await sharp(Buffer.from(mod.pageWrap(mod.stepInner(k))))
-      .webp({ quality: 92 })
+      .webp({ quality: 92, effort: 1 })
       .toFile(path.join(outDir, `${slug}-step-${k}.webp`));
     written++;
   }
 
   await sharp(Buffer.from(mod.pageWrap(mod.finalInner())))
-    .webp({ quality: 92 })
+    .webp({ quality: 92, effort: 1 })
     .toFile(path.join(outDir, `${slug}-final.webp`));
   written++;
 
   const colorSvg = Buffer.from(mod.pageWrap(mod.colorInner()));
   await sharp(colorSvg)
-    .webp({ quality: 92 })
+    .webp({ quality: 92, effort: 1 })
     .toFile(path.join(outDir, `${slug}-color.webp`));
   written++;
 
@@ -163,14 +163,17 @@ for (const slug of SLUGS) {
   // on the system's own cream so the square art sits seamlessly.
   await sharp(colorSvg)
     .resize(1200, 800, { fit: 'contain', background: mod.CREAM })
-    .webp({ quality: 88 })
+    .webp({ quality: 88, effort: 1 })
     .toFile(path.join(outDir, `${slug}.webp`));
   written++;
   await sharp(colorSvg)
     .resize(1200, 630, { fit: 'contain', background: mod.CREAM })
-    .webp({ quality: 88 })
+    .webp({ quality: 88, effort: 1 })
     .toFile(path.join(outDir, `${slug}-og.webp`));
   written++;
 }
-
+const queue = [...SLUGS];
+await Promise.all(Array.from({ length: 4 }, async () => {
+  while (queue.length) await processSlug(queue.shift());
+}));
 console.log(`v2-step-images: wrote ${written} images for ${SLUGS.length} tutorials`);

@@ -244,7 +244,7 @@ function categorySvg(id, name, focus) {
 async function renderWebp(svg, outputPath, quality = 72) {
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
   await sharp(Buffer.from(svg))
-    .webp({ quality, effort: 5 })
+    .webp({ quality, effort: 1 })
     .toFile(outputPath);
 }
 
