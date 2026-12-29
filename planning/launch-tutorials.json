@@ -768,5 +768,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 110
+  },
+  {
+    "focus": "cow skull drawing",
+    "slug": "cow-skull-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 111
+  },
+  {
+    "focus": "cobra drawing",
+    "slug": "cobra-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 112
+  },
+  {
+    "focus": "deer skull drawing",
+    "slug": "deer-skull-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 113
+  },
+  {
+    "focus": "cartoon dog drawing",
+    "slug": "cartoon-dog-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 114
+  },
+  {
+    "focus": "rhino drawing",
+    "slug": "rhino-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 115
   }
 ]
