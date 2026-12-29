@@ -162,6 +162,8 @@ extraSections:
   - heading: 'The Feathered Coat, Explained'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/golden-retriever-drawing/golden-retriever-drawing-the-feathered-coat-explained-banner.webp
+    imageAlt: 'golden retriever drawing the feathered coat, explained banner for beginners'
     body: 'Goldens wear a double coat with feathering where the fur grows longer. In this tutorial the feathering is part of the outline itself, so the silhouette already looks fluffy before any colour.'
     list:
       - 'Chest: three soft feather lines'
@@ -171,6 +173,8 @@ extraSections:
   - heading: 'From Puppy to Adult'
     level: 3
     position: afterRefine
+    image: /images/tutorials/golden-retriever-drawing/golden-retriever-drawing-from-puppy-to-adult-banner.webp
+    imageAlt: 'golden retriever drawing from puppy to adult banner for beginners'
     body: 'Puppies are rounder, paler and bigger-eyed; adults are deeper gold with a longer muzzle. Drawing both versions side by side makes a charming growth chart page.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

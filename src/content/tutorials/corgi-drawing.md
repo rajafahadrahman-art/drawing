@@ -151,6 +151,8 @@ extraSections:
   - heading: 'Loaf Proportions'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/corgi-drawing/corgi-drawing-loaf-proportions-banner.webp
+    imageAlt: 'corgi drawing loaf proportions banner for beginners'
     body: 'Big ears, long body, short legs: exaggerate all three and the corgi appears. Timid proportions make a generic dog, so be brave with the loaf shape.'
     list:
       - 'Ears: huge and upright'
@@ -160,6 +162,8 @@ extraSections:
   - heading: 'Garden Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/corgi-drawing/corgi-drawing-garden-scene-ideas-banner.webp
+    imageAlt: 'corgi drawing garden scene ideas banner for beginners'
     body: 'Picket fence, flower beds, butterflies and a winding path turn the loaf into a storybook garden guard. A kawaii corgi drawing scene coloured orange and green makes a proud card.'
 publishAt: '2026-12-27T20:00:00+05:00'
 publishedAt: '2026-12-27'

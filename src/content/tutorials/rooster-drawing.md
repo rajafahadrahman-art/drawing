@@ -147,6 +147,8 @@ extraSections:
   - heading: 'Feather Groups, Not Feathers'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/rooster-drawing/rooster-drawing-feather-groups-not-feathers-banner.webp
+    imageAlt: 'rooster drawing feather groups, not feathers banner for beginners'
     body: 'Nobody draws ten thousand feathers. Draw groups: hackle points, breast scallops, wing rows, tail arcs. Groups read as plumage at any size.'
     list:
       - 'Hackle: long points down the neck'
@@ -156,6 +158,8 @@ extraSections:
   - heading: 'Sunrise Farmyard Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/rooster-drawing/rooster-drawing-sunrise-farmyard-scene-banner.webp
+    imageAlt: 'rooster drawing sunrise farmyard scene banner for beginners'
     body: 'Fence post, barn, hens, sun rays and long morning shadows turn the single rooster into the start of the farm day. Keep the sky pale so comb and tail stay the strongest shapes.'
 publishAt: '2026-12-27T16:00:00+05:00'
 publishedAt: '2026-12-27'

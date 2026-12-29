@@ -143,6 +143,8 @@ extraSections:
   - heading: 'Cloud Body, Smooth Face'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/lamb-drawing/lamb-drawing-cloud-body-smooth-face-banner.webp
+    imageAlt: 'lamb drawing cloud body, smooth face banner for beginners'
     body: 'Every lamb proportion serves softness: smooth profile face, woolly body and tail, thin smooth legs, one back-flopped ear. Draw that contrast honestly and she cannot be mistaken for an adult sheep.'
     list:
       - 'Scalloped wool edges, tuft arcs inside'
@@ -152,6 +154,8 @@ extraSections:
   - heading: 'Spring Meadow Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/lamb-drawing/lamb-drawing-spring-meadow-scene-banner.webp
+    imageAlt: 'lamb drawing spring meadow scene banner for beginners'
     body: 'Spring flowers, butterflies, fence and soft hills turn the standing lamb into a meadow portrait. A realistic lamb drawing scene coloured cream and green makes a proud Easter card.'
 publishedAt: '2026-12-29'
 publishAt: '2026-12-29T04:00:00+05:00'

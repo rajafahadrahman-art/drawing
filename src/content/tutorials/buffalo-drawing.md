@@ -163,6 +163,8 @@ extraSections:
   - heading: 'The Buffalo Silhouette'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/buffalo-drawing/buffalo-drawing-the-buffalo-silhouette-banner.webp
+    imageAlt: 'buffalo drawing the buffalo silhouette banner for beginners'
     body: 'Cover the details and look only at the outline: low head, high hump, sloping back, rounded rump. That skyline alone says buffalo, which is why the guides draw it before anything else.'
     list:
       - 'Head low, in front of the hump'
@@ -172,6 +174,8 @@ extraSections:
   - heading: 'Prairie Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/buffalo-drawing/buffalo-drawing-prairie-scene-ideas-banner.webp
+    imageAlt: 'buffalo drawing prairie scene ideas banner for beginners'
     body: 'Tall grass, distant hills and a low sun turn the single buffalo into a prairie story. Keep the sky pale so the dark cape stands out as the strongest shape.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

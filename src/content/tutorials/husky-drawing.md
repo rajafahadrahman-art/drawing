@@ -160,6 +160,8 @@ extraSections:
   - heading: 'The Husky Mask'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/husky-drawing/husky-drawing-the-husky-mask-banner.webp
+    imageAlt: 'husky drawing the husky mask banner for beginners'
     body: 'The dark cap and centre mask line frame the white face like a hood. Draw that frame early and the expression follows.'
     list:
       - 'Pointed upright ears'
@@ -169,6 +171,8 @@ extraSections:
   - heading: 'Snow Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/husky-drawing/husky-drawing-snow-scene-ideas-banner.webp
+    imageAlt: 'husky drawing snow scene ideas banner for beginners'
     body: 'Snow hill, pine trees, falling flakes and a sled rope at his chest turn the single husky into a winter story. Keep the snow pale so the dark saddle stands out.'
 publishAt: '2026-12-26T16:00:00+05:00'
 publishedAt: '2026-12-26'

@@ -146,6 +146,8 @@ extraSections:
   - heading: 'Long and Low'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/ferret-drawing/ferret-drawing-long-and-low-banner.webp
+    imageAlt: 'ferret drawing long and low banner for beginners'
     body: 'Every ferret proportion serves the wriggle: long spine, short legs, low belly, bushy tail for balance. Draw that honestly and she cannot be mistaken for any other animal.'
     list:
       - 'Mask patch around the eyes'
@@ -155,6 +157,8 @@ extraSections:
   - heading: 'Meadow Bounce Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/ferret-drawing/ferret-drawing-meadow-bounce-scene-banner.webp
+    imageAlt: 'ferret drawing meadow bounce scene banner for beginners'
     body: 'Tall grass, leaves, stones and motion ticks around the arched back show the famous ferret bounce. Keep the grass pale so the cream body and brown mask stand out.'
 publishAt: '2026-12-28T00:00:00+05:00'
 publishedAt: '2026-12-28'

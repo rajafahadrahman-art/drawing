@@ -169,6 +169,8 @@ extraSections:
   - heading: 'Moose Anatomy at a Glance'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/moose-drawing/moose-drawing-moose-anatomy-at-a-glance-banner.webp
+    imageAlt: 'moose drawing moose anatomy at a glance banner for beginners'
     body: 'Three shapes make a moose unmistakable: palmate antlers like open hands, a long droopy muzzle, and the bell under the chin. Spot those three in any moose sketch and the animal reads instantly, even before colour.'
     list:
       - 'Antlers: broad flat palms with short tines'
@@ -178,6 +180,8 @@ extraSections:
   - heading: 'Colour Variants to Try'
     level: 3
     position: afterRefine
+    image: /images/tutorials/moose-drawing/moose-drawing-colour-variants-to-try-banner.webp
+    imageAlt: 'moose drawing colour variants to try banner for beginners'
     body: 'Deep brown is classic, but a grey-brown winter coat, a near-black bull in shadow, or a pale calf beside its mother all work on the same outline. Drawing moose in different seasons is a lovely sketchbook series.'
 publishedAt: '2026-12-25'
 updatedAt: '2026-12-25'

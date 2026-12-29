@@ -143,6 +143,8 @@ extraSections:
   - heading: 'Wrinkles, Drawn Softly'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/pug-drawing/pug-drawing-wrinkles-drawn-softly-banner.webp
+    imageAlt: 'pug drawing wrinkles, drawn softly banner for beginners'
     body: 'Pug wrinkles are skin folds, so draw them as soft curved lines with gentle shading beneath, never as sharp stripes. Three places carry them.'
     list:
       - 'Forehead: short lines between the eyes'
@@ -152,6 +154,8 @@ extraSections:
   - heading: 'Cosy Sofa Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/pug-drawing/pug-drawing-cosy-sofa-scene-banner.webp
+    imageAlt: 'pug drawing cosy sofa scene banner for beginners'
     body: 'Round rug, food bowl, sofa behind and a second pug peeking around the arm turn the single dog into a home. Keep the background pale so the fawn coat and black mask pop.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'

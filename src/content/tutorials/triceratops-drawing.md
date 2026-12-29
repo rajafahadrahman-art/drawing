@@ -154,6 +154,8 @@ extraSections:
   - heading: 'Three Horns, One Shield'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/triceratops-drawing/triceratops-drawing-three-horns-one-shield-banner.webp
+    imageAlt: 'triceratops drawing three horns, one shield banner for beginners'
     body: 'Count and check before colouring: the head carries every signature shape, and the body is mostly a sturdy platform under it.'
     list:
       - 'Two long brow horns, separate'
@@ -163,6 +165,8 @@ extraSections:
   - heading: 'Prehistoric Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/triceratops-drawing/triceratops-drawing-prehistoric-scene-ideas-banner.webp
+    imageAlt: 'triceratops drawing prehistoric scene ideas banner for beginners'
     body: 'Palm trees, cracked earth, a distant volcano and ferns at his feet turn the single dinosaur into a lost world. Keep the sky warm and pale so the sage body and cream frill stand out.'
 publishAt: '2026-12-26T20:00:00+05:00'
 publishedAt: '2026-12-26'

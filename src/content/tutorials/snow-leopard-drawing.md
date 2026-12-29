@@ -156,6 +156,8 @@ extraSections:
   - heading: 'Ghost of the Mountains'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/snow-leopard-drawing/snow-leopard-drawing-ghost-of-the-mountains-banner.webp
+    imageAlt: 'snow leopard drawing ghost of the mountains banner for beginners'
     body: 'Pale coat, broken rings, scarf tail: every feature serves cold mountains and camouflage. Draw those honestly and she cannot be mistaken for any other big cat.'
     list:
       - 'Pale grey coat, white chest'
@@ -165,6 +167,8 @@ extraSections:
   - heading: 'Snowy Peak Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/snow-leopard-drawing/snow-leopard-drawing-snowy-peak-scene-banner.webp
+    imageAlt: 'snow leopard drawing snowy peak scene banner for beginners'
     body: 'Rock ledge, snowy peaks, pine trees and falling snow turn the sitting cat into a mountain ghost. Keep the background pale so rosettes and tail carry the page.'
 publishedAt: '2026-12-28'
 publishAt: '2026-12-28T20:00:00+05:00'

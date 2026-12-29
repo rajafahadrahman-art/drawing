@@ -167,6 +167,8 @@ extraSections:
   - heading: 'The Shepherd Silhouette'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/german-shepherd-drawing/german-shepherd-drawing-the-shepherd-silhouette-banner.webp
+    imageAlt: 'german shepherd drawing the shepherd silhouette banner for beginners'
     body: 'Tall ears, deep chest, sloping back, bushy low tail: four shapes name the breed before colour. Check them in the guides and the dog is already there.'
     list:
       - 'Ears tall and pointed'
@@ -176,6 +178,8 @@ extraSections:
   - heading: 'Cartoon and Puppy Variants'
     level: 3
     position: afterRefine
+    image: /images/tutorials/german-shepherd-drawing/german-shepherd-drawing-cartoon-and-puppy-variants-banner.webp
+    imageAlt: 'german shepherd drawing cartoon and puppy variants banner for beginners'
     body: 'Bigger eyes, shorter muzzle and a wider grin turn the same outline into an easy cartoon german shepherd drawing. A german shepherd cartoon drawing version with rosy cheeks suits birthday cards, and a pencil german shepherd drawing study of just the head builds confidence fast.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'

@@ -154,6 +154,8 @@ extraSections:
   - heading: 'Spots With Golden Gaps'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/leopard-drawing/leopard-drawing-spots-with-golden-gaps-banner.webp
+    imageAlt: 'leopard drawing spots with golden gaps banner for beginners'
     body: 'A real coat is uneven: spots cluster, thin out, change size from head to body. Draw that honesty and he stops looking like wallpaper.'
     list:
       - 'Round spots, varied sizes'
@@ -163,6 +165,8 @@ extraSections:
   - heading: 'Savanna Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/leopard-drawing/leopard-drawing-savanna-scene-ideas-banner.webp
+    imageAlt: 'leopard drawing savanna scene ideas banner for beginners'
     body: 'Tall grass, acacia tree, distant hills and birds turn the standing cat into a savanna portrait. Keep grass pale gold so black spots stay the strongest marks on the page.'
 publishedAt: '2026-12-29'
 publishAt: '2026-12-29T00:00:00+05:00'

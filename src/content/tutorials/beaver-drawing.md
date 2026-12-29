@@ -153,6 +153,8 @@ extraSections:
   - heading: 'Teeth and Paddle'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/beaver-drawing/beaver-drawing-teeth-and-paddle-banner.webp
+    imageAlt: 'beaver drawing teeth and paddle banner for beginners'
     body: 'Two signatures carry the whole animal: big square orange teeth for gnawing, wide flat crosshatched tail for swimming and slapping warnings on the water.'
     list:
       - 'Big square front teeth, centre line'
@@ -162,6 +164,8 @@ extraSections:
   - heading: 'Dam Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/beaver-drawing/beaver-drawing-dam-scene-ideas-banner.webp
+    imageAlt: 'beaver drawing dam scene ideas banner for beginners'
     body: 'Stick dam, pond, pine trees, gnawed log with wood chips and ripples around the paddle tail turn the sitting beaver into an engineer at work. Keep the water pale so the brown body stands out.'
 publishAt: '2026-12-28T04:00:00+05:00'
 publishedAt: '2026-12-28'

@@ -151,6 +151,8 @@ extraSections:
   - heading: 'Spots in Three Passes'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/panther-drawing/panther-drawing-spots-in-three-passes-banner.webp
+    imageAlt: 'panther drawing spots in three passes banner for beginners'
     body: 'The coat arrives in three passes so spots follow the body shape instead of fighting it. Each pass has its own spot style.'
     list:
       - 'Torso: broken-ring rosettes with centre dots'
@@ -160,6 +162,8 @@ extraSections:
   - heading: 'Jungle Scene Ideas'
     level: 3
     position: afterRefine
+    image: /images/tutorials/panther-drawing/panther-drawing-jungle-scene-ideas-banner.webp
+    imageAlt: 'panther drawing jungle scene ideas banner for beginners'
     body: 'Tall grass, big leaves, mist and light spots on the ground turn the single cat into a story. This drawing of panther grace works best with the background pale and the golden coat darkest.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'

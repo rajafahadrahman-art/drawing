@@ -132,6 +132,8 @@ extraSections:
   - heading: 'Roundness Is the Technique'
     level: 2
     position: afterBeforeYouStart
+    image: /images/tutorials/guinea-pig-drawing/guinea-pig-drawing-roundness-is-the-technique-banner.webp
+    imageAlt: 'guinea pig drawing roundness is the technique banner for beginners'
     body: 'Every shape on this animal is a curve: head, body, ears, muzzle, haunches. Sharp angles belong to other animals. If a line looks pointy, round it off.'
     list:
       - 'Head and body: two overlapping ovals'
@@ -141,6 +143,8 @@ extraSections:
   - heading: 'Cosy Cage Scene'
     level: 3
     position: afterRefine
+    image: /images/tutorials/guinea-pig-drawing/guinea-pig-drawing-cosy-cage-scene-banner.webp
+    imageAlt: 'guinea pig drawing cosy cage scene banner for beginners'
     body: 'Hay pile, carrot, wooden hide house and lettuce leaves turn the single pig into a home. A second smaller pig peeking from the house doubles the charm.'
 publishedAt: '2026-12-26'
 updatedAt: '2026-12-26'
