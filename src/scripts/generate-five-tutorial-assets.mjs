@@ -496,7 +496,7 @@ async function renderWebp(svg, outputPath, width, height, quality = 82) {
   await fs.mkdir(path.dirname(outputPath), { recursive: true });
   await sharp(Buffer.from(svg))
     .resize(width, height, { fit: 'cover', position: 'center', background: COLORS.paper })
-    .webp({ quality, effort: 5 })
+    .webp({ quality, effort: 1 })
     .toFile(outputPath);
 }
 

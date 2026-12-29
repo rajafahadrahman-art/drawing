@@ -293,7 +293,7 @@ async function renderWebp(svg, outputPath, width, height, quality = 82) {
       position: 'center',
       background: COLORS.paper,
     })
-    .webp({ quality, effort: 5 })
+    .webp({ quality, effort: 1 })
     .toFile(outputPath);
 }
 
@@ -526,7 +526,7 @@ async function renderWorksheetPreview(svg, outputPath) {
       fit: 'contain',
       background: '#FFFFFF',
     })
-    .webp({ quality: 78, effort: 5 })
+    .webp({ quality: 78, effort: 1 })
     .toFile(outputPath);
 }
 

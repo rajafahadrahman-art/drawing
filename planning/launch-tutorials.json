@@ -803,5 +803,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 115
+  },
+  {
+    "focus": "elk drawing",
+    "slug": "elk-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 116
+  },
+  {
+    "focus": "grizzly bear drawing",
+    "slug": "grizzly-bear-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 117
+  },
+  {
+    "focus": "bobcat drawing",
+    "slug": "bobcat-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 118
+  },
+  {
+    "focus": "bearded dragon drawing",
+    "slug": "bearded-dragon-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 119
+  },
+  {
+    "focus": "pitbull drawing",
+    "slug": "pitbull-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 120
   }
 ]
