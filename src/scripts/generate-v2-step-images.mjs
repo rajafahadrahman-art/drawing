@@ -107,6 +107,12 @@ const SLUGS = [
   'deer-skull-drawing',
   'cartoon-dog-drawing',
   'rhino-drawing',
+  // Day 9 (5 new tutorials, exact-outline sets, varied step counts, auto-publish).
+  'elk-drawing',
+  'grizzly-bear-drawing',
+  'bobcat-drawing',
+  'bearded-dragon-drawing',
+  'pitbull-drawing',
 ];
 
 async function stepCountFor(slug) {
