@@ -57,8 +57,8 @@ export const config = {
     '/images/tutorials/beaver-drawing/:path*', '/images/tutorials/leopard-drawing/:path*', '/images/tutorials/lamb-drawing/:path*', '/images/tutorials/snow-leopard-drawing/:path*', '/images/tutorials/horse-head-drawing/:path*', '/images/tutorials/cat-paw-drawing/:path*',
     '/cow-skull-drawing/:path*', '/cobra-drawing/:path*', '/deer-skull-drawing/:path*', '/cartoon-dog-drawing/:path*', '/rhino-drawing/:path*',
     '/images/tutorials/cow-skull-drawing/:path*', '/images/tutorials/cobra-drawing/:path*', '/images/tutorials/deer-skull-drawing/:path*', '/images/tutorials/cartoon-dog-drawing/:path*', '/images/tutorials/rhino-drawing/:path*',
-    '/elk-drawing/:path*', '/grizzly-bear-drawing/:path*', '/bobcat-drawing/:path*', '/bearded-dragon-drawing/:path*', '/pitbull-drawing/:path*',
-    '/images/tutorials/elk-drawing/:path*', '/images/tutorials/grizzly-bear-drawing/:path*', '/images/tutorials/bobcat-drawing/:path*', '/images/tutorials/bearded-dragon-drawing/:path*', '/images/tutorials/pitbull-drawing/:path*',
+    '/(elk|grizzly-bear|bobcat|bearded-dragon|pitbull)-drawing/:path*',
+    '/images/tutorials/(elk|grizzly-bear|bobcat|bearded-dragon|pitbull)-drawing/:path*',
     '/worksheets/:path*',
   ],
 };
