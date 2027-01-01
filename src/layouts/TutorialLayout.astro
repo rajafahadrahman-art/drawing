@@ -5,12 +5,13 @@ import Breadcrumbs from '../components/common/Breadcrumbs.astro';
 import TutorialSummary from '../components/tutorials/TutorialSummary.astro';
 import TutorialSteps from '../components/tutorials/TutorialSteps.astro';
 import StepPlayer from '../components/tutorials/StepPlayer.astro';
+import MaterialsCard from '../components/tutorials/MaterialsCard.astro';
 import WorksheetBlock from '../components/worksheets/WorksheetBlock.astro';
 import RelatedTutorials from '../components/tutorials/RelatedTutorials.astro';
 import FaqSection from '../components/common/FaqSection.astro';
 import AffiliateProducts from '../components/tutorials/AffiliateProducts.astro';
 import ShopThisSlider from '../components/tutorials/ShopThisSlider.astro';
-import { productsForTutorial, affiliateUrl, productForMaterial } from '../data/affiliate-products';
+import { productsForTutorial } from '../data/affiliate-products';
 import { SITE, CATEGORY_META } from '../data/site';
 import { getCollection } from 'astro:content';
 import '../styles/tutorials.css';
@@ -60,6 +61,67 @@ const bodyToc = headings
   .map((heading: any) => ({ href: `#${heading.slug}`, label: heading.text }));
 
 const activeToc = useBody ? bodyToc : tocItems;
+
+// Old-format tutorials (useArticleBody) render their markdown body instead of
+// the structured sections below, which bypassed the Draw Now player, the
+// header intro/hero and the materials card that newer tutorials have.
+// Split the rendered body HTML at its existing section headings and render
+// the same content in the newer arrangement: intro in the header, Overview,
+// materials card, Draw Now, Before You Start, Shop This, steps (Shop This
+// mid-steps), then the rest of the body unchanged. Nothing is dropped: the
+// body's material descriptions move inside the materials card, and the
+// featured image inside Overview is removed only because the header hero
+// now shows that same image. If the body does not match this shape, fall
+// back to the previous body rendering with the player placed before it.
+const arrangeBody = (html: string) => {
+  const h2At = (text: string) => {
+    const match = html.match(new RegExp(`<h2[^>]*>\\s*${text}\\s*</h2>`, 'i'));
+    return match?.index ?? -1;
+  };
+  const firstH2 = html.search(/<h2[\s>]/);
+  const materialsAt = h2At('Materials Needed');
+  const beforeAt = h2At('Before You Start');
+  if (firstH2 <= 0 || materialsAt <= firstH2 || beforeAt <= materialsAt) return null;
+
+  const beforeHtml = html.slice(beforeAt);
+  const beforeHeadingEnd = beforeHtml.indexOf('</h2>') + '</h2>'.length;
+  const nextH2 = beforeHtml.slice(beforeHeadingEnd).search(/<h2[\s>]/);
+  if (nextH2 < 0) return null;
+  const restAt = beforeAt + beforeHeadingEnd + nextH2;
+  const rest = html.slice(restAt);
+
+  const restHeadingEnd = rest.indexOf('</h2>') + '</h2>'.length;
+  const afterStepsRel = rest.slice(restHeadingEnd).search(/<h2[\s>]/);
+  const stepsHtml = afterStepsRel < 0 ? rest : rest.slice(0, restHeadingEnd + afterStepsRel);
+  const afterStepsHtml = afterStepsRel < 0 ? '' : rest.slice(restHeadingEnd + afterStepsRel);
+
+  // Shop This sits mid-steps on newer tutorials: after the first half.
+  const shopBeforeStep = Math.ceil(data.steps.length / 2) + 1;
+  let stepsBeforeShopHtml = stepsHtml;
+  let stepsAfterShopHtml = '';
+  for (const match of stepsHtml.matchAll(/<h3[^>]*>\s*Step (\d+)[:\s]/gi)) {
+    if (Number(match[1]) === shopBeforeStep && match.index !== undefined) {
+      stepsBeforeShopHtml = stepsHtml.slice(0, match.index);
+      stepsAfterShopHtml = stepsHtml.slice(match.index);
+      break;
+    }
+  }
+
+  const featured = data.featuredImage.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return {
+    introHtml: html.slice(0, firstH2),
+    overviewHtml: html
+      .slice(firstH2, materialsAt)
+      .replace(new RegExp(`<p>\\s*<img[^>]*src="${featured}"[^>]*>\\s*</p>`), '')
+      .replace(new RegExp(`<img[^>]*src="${featured}"[^>]*>`), ''),
+    materialsHtml: html.slice(materialsAt, beforeAt).replace(/^<h2[^>]*>[\s\S]*?<\/h2>/, ''),
+    beforeHtml: html.slice(beforeAt, restAt),
+    stepsBeforeShopHtml,
+    stepsAfterShopHtml,
+    afterStepsHtml,
+  };
+};
+const arranged = useBody ? arrangeBody(tutorial.rendered?.html ?? '') : null;
 
 const jsonLd = [
   {
@@ -147,7 +209,11 @@ const jsonLd = [
         <header class="tutorial-hero">
           <span class="category-badge">{category?.name}</span>
           <h1>{data.h1}</h1>
-          {!useBody && <p set:html={linkify(data.intro)} />}
+          {arranged ? (
+            <div set:html={arranged.introHtml} />
+          ) : (
+            !useBody && <p set:html={linkify(data.intro)} />
+          )}
           <p class="editorial-meta">
             <span>By {data.author}</span>
             <span aria-hidden="true">·</span>
@@ -164,7 +230,7 @@ const jsonLd = [
             hasWorksheet={true}
           />
           {
-            !useBody && (
+            (!useBody || arranged) && (
               <figure class="step__media">
                 <img
                   src={data.featuredImage}
@@ -195,48 +261,64 @@ const jsonLd = [
 
         {
           useBody ? (
-            <div class="prose">
-              <ShopThisSlider products={productSections.top} id="shop-this-top" />
-              <div class="article-body">
-                <Content />
+            arranged ? (
+              <div class="prose">
+                <div class="article-body" set:html={arranged.overviewHtml} />
+                <MaterialsCard
+                  materials={data.materials}
+                  shownIds={productSections.shownIds}
+                  sectionId="materials-needed"
+                  descriptionsHtml={arranged.materialsHtml}
+                />
+                <h2>Draw Now</h2>
+                <StepPlayer
+                  steps={data.steps}
+                  images={data.stepImages}
+                  finalImage={data.finalImage}
+                  colorImage={data.colorImage}
+                  worksheetPdf={data.worksheet.pdf}
+                  focusKeyword={data.focusKeyword}
+                />
+                <div class="article-body" set:html={arranged.beforeHtml} />
+                <ShopThisSlider products={productSections.top} id="shop-this-top" />
+                <div class="article-body" set:html={arranged.stepsBeforeShopHtml} />
+                <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
+                {arranged.stepsAfterShopHtml && (
+                  <div class="article-body" set:html={arranged.stepsAfterShopHtml} />
+                )}
+                <AffiliateProducts
+                  products={productSections.afterSteps}
+                  heading="Make your drawing pop with colour"
+                  variant="mid"
+                />
+                <div class="article-body" set:html={arranged.afterStepsHtml} />
               </div>
-              <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
-              <AffiliateProducts
-                products={productSections.afterSteps}
-                heading="Make your drawing pop with colour"
-                variant="mid"
-              />
-            </div>
+            ) : (
+              <div class="prose">
+                <h2>Draw Now</h2>
+                <StepPlayer
+                  steps={data.steps}
+                  images={data.stepImages}
+                  finalImage={data.finalImage}
+                  colorImage={data.colorImage}
+                  worksheetPdf={data.worksheet.pdf}
+                  focusKeyword={data.focusKeyword}
+                />
+                <ShopThisSlider products={productSections.top} id="shop-this-top" />
+                <div class="article-body">
+                  <Content />
+                </div>
+                <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
+                <AffiliateProducts
+                  products={productSections.afterSteps}
+                  heading="Make your drawing pop with colour"
+                  variant="mid"
+                />
+              </div>
+            )
           ) : (
             <div class="prose">
-              <section id="materials" class="materials-card">
-                <h2>Materials needed</h2>
-                <ul>
-                  {data.materials.map((item: string) => {
-                    const product = productForMaterial(item, productSections.shownIds);
-                    return (
-                      <li>
-                        {item}
-                        {product && (
-                          <a
-                            class="material-cta"
-                            href={affiliateUrl(product.asin)}
-                            target="_blank"
-                            rel="sponsored nofollow noopener"
-                            aria-label={`Buy ${product.name} on Amazon`}
-                          >
-                            Get it on Amazon
-                          </a>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-                <p class="affiliate-disclosure">
-                  As an Amazon Associate, Drawinging earns from qualifying purchases made through these links, at
-                  no extra cost to you.
-                </p>
-              </section>
+              <MaterialsCard materials={data.materials} shownIds={productSections.shownIds} />
 
               <h2>Draw Now</h2>
               <StepPlayer
@@ -294,33 +376,6 @@ const jsonLd = [
                 variant="mid"
               />
 
-              {data.finalImage && (
-                <section id="final-drawing">
-                  <h2>Your final drawing</h2>
-                  <figure class="step__media">
-                    <img
-                      src={data.finalImage}
-                      alt={data.focusKeyword}
-                      width={1200}
-                      height={1200}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  {data.colorImage && (
-                    <figure class="step__media">
-                      <img
-                        src={data.colorImage}
-                        alt={`${data.focusKeyword} coloured`}
-                        width={1200}
-                        height={1200}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </figure>
-                  )}
-                </section>
-              )}
 
               <section id="refine">
                 <h2>Refine the drawing</h2>

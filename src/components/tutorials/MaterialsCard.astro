@@ -1,0 +1,42 @@
+---
+import { affiliateUrl, productForMaterial } from '../../data/affiliate-products';
+
+interface Props {
+  materials: string[];
+  shownIds: Set<string>;
+  sectionId?: string;
+  descriptionsHtml?: string;
+}
+
+const { materials, shownIds, sectionId = 'materials', descriptionsHtml } = Astro.props;
+---
+
+<section id={sectionId} class="materials-card">
+  <h2>Materials needed</h2>
+  <ul>
+    {materials.map((item: string) => {
+      const product = productForMaterial(item, shownIds);
+      return (
+        <li>
+          {item}
+          {product && (
+            <a
+              class="material-cta"
+              href={affiliateUrl(product.asin)}
+              target="_blank"
+              rel="sponsored nofollow noopener"
+              aria-label={`Buy ${product.name} on Amazon`}
+            >
+              Get it on Amazon
+            </a>
+          )}
+        </li>
+      );
+    })}
+  </ul>
+  <p class="affiliate-disclosure">
+    As an Amazon Associate, Drawinging earns from qualifying purchases made through these links, at
+    no extra cost to you.
+  </p>
+  {descriptionsHtml && <div class="article-body" set:html={descriptionsHtml} />}
+</section>
