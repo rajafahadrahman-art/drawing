@@ -106,7 +106,7 @@ const first = playerSteps[0];
         </div>
 
         <div class="step-player__side">
-          <button class="step-player__side-btn" type="button" data-player-colour disabled={!colorImage}>
+          <button class="step-player__side-btn" type="button" data-player-colour>
             <span aria-hidden="true">🎨</span>
             Colour It
           </button>
@@ -200,7 +200,7 @@ const first = playerSteps[0];
       progress.textContent = `${done.size} done — ${total - done.size} to go!`;
       back.disabled = current === 0;
       next.textContent = current === total - 1 ? 'Finish ✓' : 'Next Step →';
-      colourBtn.classList.toggle('is-active', step.kind === 'color');
+      colourBtn.classList.toggle('is-active', step.kind === 'color' || (!steps.some((s) => s.kind === 'color') && current === total - 1));
       markers.forEach((marker, i) => {
         marker.classList.toggle('is-done', done.has(i));
         marker.classList.toggle('is-current', i === current && !done.has(i));
@@ -241,7 +241,9 @@ const first = playerSteps[0];
     trace.addEventListener('change', render);
     colourBtn.addEventListener('click', () => {
       const idx = steps.findIndex((s) => s.kind === 'color');
-      if (idx >= 0) go(idx);
+      // Older tutorials have no separate coloured image: their final
+      // step is the coloured finish, so jump there instead.
+      go(idx >= 0 ? idx : total - 1);
     });
     root.querySelector('[data-player-did-it]').addEventListener('click', () => {
       steps.forEach((_, i) => done.add(i));
