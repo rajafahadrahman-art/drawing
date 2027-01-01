@@ -39,12 +39,14 @@ import { BANNERS as b36 } from './section-banner-data/grizzly-bear-drawing.mjs';
 import { BANNERS as b37 } from './section-banner-data/bobcat-drawing.mjs';
 import { BANNERS as b38 } from './section-banner-data/bearded-dragon-drawing.mjs';
 import { BANNERS as b39 } from './section-banner-data/pitbull-drawing.mjs';
+import { BANNERS as b40 } from './section-banner-data/bull-drawing.mjs';
+import { BANNERS as b41 } from './section-banner-data/cat-drawing.mjs';
 import { BANNER as pawTrail } from './section-banner-data/paw-print-trail-card.mjs';
 import { BANNER as pawShading } from './section-banner-data/paw-print-shading.mjs';
 import { BANNER as pawBeginner } from './section-banner-data/paw-print-beginner-variation.mjs';
 import { BANNER as pawDetailed } from './section-banner-data/paw-print-detailed-variation.mjs';
 
-const ALL = [...b0, ...b1, ...b2, ...b3, ...b4, ...b5, ...b6, ...b7, ...b8, ...b9, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28, ...b29, ...b30, ...b31, ...b32, ...b33, ...b34, ...b35, ...b36, ...b37, ...b38, ...b39, pawTrail, pawShading, pawBeginner, pawDetailed];
+const ALL = [...b0, ...b1, ...b2, ...b3, ...b4, ...b5, ...b6, ...b7, ...b8, ...b9, ...b10, ...b11, ...b12, ...b13, ...b14, ...b15, ...b16, ...b17, ...b18, ...b19, ...b20, ...b21, ...b22, ...b23, ...b24, ...b25, ...b26, ...b27, ...b28, ...b29, ...b30, ...b31, ...b32, ...b33, ...b34, ...b35, ...b36, ...b37, ...b38, ...b39, ...b40, ...b41, pawTrail, pawShading, pawBeginner, pawDetailed];
 for (const { slug, name, b64 } of ALL) {
   const dir = new URL(`../../public/images/tutorials/${slug}/`, import.meta.url);
   await mkdir(dir, { recursive: true });
