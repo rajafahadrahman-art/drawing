@@ -5,10 +5,9 @@ interface Props {
   materials: string[];
   shownIds: Set<string>;
   sectionId?: string;
-  descriptionsHtml?: string;
 }
 
-const { materials, shownIds, sectionId = 'materials', descriptionsHtml } = Astro.props;
+const { materials, shownIds, sectionId = 'materials' } = Astro.props;
 ---
 
 <section id={sectionId} class="materials-card">
@@ -38,5 +37,4 @@ const { materials, shownIds, sectionId = 'materials', descriptionsHtml } = Astro
     As an Amazon Associate, Drawinging earns from qualifying purchases made through these links, at
     no extra cost to you.
   </p>
-  {descriptionsHtml && <div class="article-body" set:html={descriptionsHtml} />}
 </section>

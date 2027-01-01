@@ -68,8 +68,9 @@ const activeToc = useBody ? bodyToc : tocItems;
 // Split the rendered body HTML at its existing section headings and render
 // the same content in the newer arrangement: intro in the header, Overview,
 // materials card, Draw Now, Before You Start, Shop This, steps (Shop This
-// mid-steps), then the rest of the body unchanged. Nothing is dropped: the
-// body's material descriptions move inside the materials card, and the
+// mid-steps), then the rest of the body unchanged. The body's per-material
+// description cards are dropped: they repeat the compact materials list
+// above them, which newer tutorials show on its own. The
 // featured image inside Overview is removed only because the header hero
 // now shows that same image. If the body does not match this shape, fall
 // back to the previous body rendering with the player placed before it.
@@ -114,7 +115,6 @@ const arrangeBody = (html: string) => {
       .slice(firstH2, materialsAt)
       .replace(new RegExp(`<p>\\s*<img[^>]*src="${featured}"[^>]*>\\s*</p>`), '')
       .replace(new RegExp(`<img[^>]*src="${featured}"[^>]*>`), ''),
-    materialsHtml: html.slice(materialsAt, beforeAt).replace(/^<h2[^>]*>[\s\S]*?<\/h2>/, ''),
     beforeHtml: html.slice(beforeAt, restAt),
     stepsBeforeShopHtml,
     stepsAfterShopHtml,
@@ -268,7 +268,6 @@ const jsonLd = [
                   materials={data.materials}
                   shownIds={productSections.shownIds}
                   sectionId="materials-needed"
-                  descriptionsHtml={arranged.materialsHtml}
                 />
                 <h2>Draw Now</h2>
                 <StepPlayer
