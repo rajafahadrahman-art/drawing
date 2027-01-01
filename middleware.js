@@ -1,4 +1,4 @@
-// Auto-publish gate: Day 5 to Day 9 tutorials return 404 until their publish time (PKT = UTC+5).
+// Auto-publish gate: Day 5 to Day 10 tutorials return 404 until their publish time (PKT = UTC+5).
 const SCHEDULE = {
   'kitten-drawing': '2026-12-26T07:00:00Z',
   'husky-drawing': '2026-12-26T11:00:00Z',
@@ -25,6 +25,11 @@ const SCHEDULE = {
   'bobcat-drawing': '2026-12-30T15:00:00Z',
   'bearded-dragon-drawing': '2026-12-30T19:00:00Z',
   'pitbull-drawing': '2026-12-30T23:00:00Z',
+  'spinosaurus-drawing': '2027-01-01T07:00:00Z',
+  'chihuahua-drawing': '2027-01-01T11:00:00Z',
+  'french-bulldog-drawing': '2027-01-01T15:00:00Z',
+  'armadillo-drawing': '2027-01-01T19:00:00Z',
+  'llama-drawing': '2027-01-01T23:00:00Z',
 };
 export default function middleware(request) {
   const { pathname } = new URL(request.url);
@@ -59,8 +64,10 @@ export const config = {
     '/images/tutorials/cow-skull-drawing/:path*', '/images/tutorials/cobra-drawing/:path*', '/images/tutorials/deer-skull-drawing/:path*', '/images/tutorials/cartoon-dog-drawing/:path*', '/images/tutorials/rhino-drawing/:path*',
     '/(elk|grizzly-bear|bobcat|bearded-dragon|pitbull)-drawing/:path*',
     '/images/tutorials/(elk|grizzly-bear|bobcat|bearded-dragon|pitbull)-drawing/:path*',
+    '/(spinosaurus|chihuahua|french-bulldog|armadillo|llama)-drawing/:path*',
+    '/images/tutorials/(spinosaurus|chihuahua|french-bulldog|armadillo|llama)-drawing/:path*',
     '/worksheets/:path*',
   ],
 };
 
-// Day 9 redeploy.
+// Day 10 redeploy.

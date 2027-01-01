@@ -838,5 +838,40 @@
     "category": "animal-drawings",
     "difficulty": "beginner",
     "priority": 120
+  },
+  {
+    "focus": "spinosaurus drawing",
+    "slug": "spinosaurus-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 121
+  },
+  {
+    "focus": "chihuahua drawing",
+    "slug": "chihuahua-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 122
+  },
+  {
+    "focus": "french bulldog drawing",
+    "slug": "french-bulldog-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 123
+  },
+  {
+    "focus": "armadillo drawing",
+    "slug": "armadillo-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 124
+  },
+  {
+    "focus": "llama drawing",
+    "slug": "llama-drawing",
+    "category": "animal-drawings",
+    "difficulty": "beginner",
+    "priority": 125
   }
 ]
