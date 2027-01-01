@@ -172,6 +172,25 @@ const arrangeBody = (html: string) => {
     }
     return `${section.slice(0, headingEnd)}<div class="faq-list">${items}</div>`;
   };
+  // Flower easy-ideas: one intent-matched banner under each idea heading,
+  // same section-banner design newer tutorials use. Text stays as authored.
+  const flowerIdeaBanners: Record<string, { src: string; alt: string }> = {
+    'Single daisy-style flower': { src: '/images/tutorials/flower-drawing/flower-drawing-single-daisy-style-flower-banner.webp', alt: 'single daisy-style flower drawing idea' },
+    'Three-flower bouquet': { src: '/images/tutorials/flower-drawing/flower-drawing-three-flower-bouquet-banner.webp', alt: 'three-flower bouquet drawing idea' },
+    'Flower in a pot': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-in-a-pot-banner.webp', alt: 'flower in a pot drawing idea' },
+    'Floral border': { src: '/images/tutorials/flower-drawing/flower-drawing-floral-border-banner.webp', alt: 'floral border drawing idea' },
+    'Wildflower cluster': { src: '/images/tutorials/flower-drawing/flower-drawing-wildflower-cluster-banner.webp', alt: 'wildflower cluster drawing idea' },
+    'Flower with a butterfly': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-with-a-butterfly-banner.webp', alt: 'flower with a butterfly drawing idea' },
+    'Flower wreath': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-wreath-banner.webp', alt: 'flower wreath drawing idea' },
+    'Floral bookmark': { src: '/images/tutorials/flower-drawing/flower-drawing-floral-bookmark-banner.webp', alt: 'floral bookmark drawing idea' },
+  };
+  const addFlowerIdeaBanners = (section: string) =>
+    section.replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, (match, inner) => {
+      const banner = flowerIdeaBanners[inner.replace(/<[^>]+>/g, '').trim()];
+      return banner
+        ? `${match}<figure class="section-banner"><img src="${banner.src}" alt="${banner.alt}" width="1600" height="704" loading="lazy" decoding="async" /></figure>`
+        : match;
+    });
   let middleHtml = '';
   let worksheetHtml = '';
   let relatedHtml = '';
@@ -194,6 +213,8 @@ const arrangeBody = (html: string) => {
         : section;
     } else if (/frequently asked questions|faqs/i.test(heading)) {
       tailHtml += faqify(section);
+    } else if (data.slug === 'flower-drawing' && /easy flower drawing ideas/i.test(heading)) {
+      middleHtml += addFlowerIdeaBanners(section);
     } else if (/mistakes/i.test(heading)) {
       middleHtml += `<section class="mistakes-card">${section}</section>`;
     } else if (worksheetHtml || relatedHtml || tailHtml) {
