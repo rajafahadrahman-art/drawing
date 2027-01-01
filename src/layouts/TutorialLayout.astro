@@ -57,7 +57,7 @@ const tocItems = [
 ];
 
 const bodyToc = headings
-  .filter((heading: any) => heading.depth === 2)
+  .filter((heading: any) => heading.depth === 2 && !/tutorial overview/i.test(heading.text))
   .map((heading: any) => ({ href: `#${heading.slug}`, label: heading.text }));
 
 const activeToc = useBody ? bodyToc : tocItems;
@@ -66,13 +66,13 @@ const activeToc = useBody ? bodyToc : tocItems;
 // the structured sections below, which bypassed the Draw Now player, the
 // header intro/hero and the materials card that newer tutorials have.
 // Split the rendered body HTML at its existing section headings and render
-// the same content in the newer arrangement: intro in the header, Overview,
+// the same content in the newer arrangement: intro in the header,
 // materials card, Draw Now, Before You Start, Shop This, steps (Shop This
 // mid-steps), then the rest of the body unchanged. The body's per-material
 // description cards are dropped: they repeat the compact materials list
 // above them, which newer tutorials show on its own. The
-// featured image inside Overview is removed only because the header hero
-// now shows that same image. If the body does not match this shape, fall
+// "Tutorial Overview" section is removed (Fateh, 2027-01-02); the
+// following "What You Will Learn" section stays. If the body does not match this shape, fall
 // back to the previous body rendering with the player placed before it.
 const arrangeBody = (html: string) => {
   const h2At = (text: string) => {
@@ -225,10 +225,21 @@ const arrangeBody = (html: string) => {
   }
 
   const featured = data.featuredImage.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // Drop the "Tutorial Overview" section (heading, meta list and its
+  // featured image) up to the next H2, keeping "What You Will Learn".
+  let overviewStart = firstH2;
+  const firstHeading = html.slice(firstH2).match(/<h2[^>]*>([\s\S]*?)<\/h2>/i);
+  if (firstHeading && /tutorial overview/i.test(firstHeading[1].replace(/<[^>]+>/g, ''))) {
+    const afterFirst = firstH2 + (firstHeading.index ?? 0) + firstHeading[0].length;
+    const nextH2Rel = html.slice(afterFirst).search(/<h2[\s>]/);
+    if (nextH2Rel >= 0 && afterFirst + nextH2Rel < materialsAt) {
+      overviewStart = afterFirst + nextH2Rel;
+    }
+  }
   return {
     introHtml: html.slice(0, firstH2),
     overviewHtml: html
-      .slice(firstH2, materialsAt)
+      .slice(overviewStart, materialsAt)
       .replace(new RegExp(`<p>\\s*<img[^>]*src="${featured}"[^>]*>\\s*</p>`), '')
       .replace(new RegExp(`<img[^>]*src="${featured}"[^>]*>`), ''),
     beforeHtml: html.slice(beforeAt, restAt),
