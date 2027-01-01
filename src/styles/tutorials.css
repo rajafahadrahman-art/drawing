@@ -343,14 +343,11 @@
   margin-top: 0.25rem;
 }
 
-/* Article-body tutorials (flower, rose, cat...): steps live in the prose.
-   Give their headings and images the same picture-book treatment. */
+/* Article-body tutorials (flower, rose, cat...): their sections render
+   in the same design as newer tutorials, so sub-headings are plain
+   prose headings like everywhere else, not green bars. */
 .article-body h3 {
-  background: var(--green-soft);
-  border: 2px solid var(--border);
-  border-radius: var(--radius-md);
-  padding: 0.85rem 1.1rem;
-  font-size: 1.3rem;
+  font-size: var(--text-xl);
 }
 
 .article-body img {

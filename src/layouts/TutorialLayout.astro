@@ -5,12 +5,13 @@ import Breadcrumbs from '../components/common/Breadcrumbs.astro';
 import TutorialSummary from '../components/tutorials/TutorialSummary.astro';
 import TutorialSteps from '../components/tutorials/TutorialSteps.astro';
 import StepPlayer from '../components/tutorials/StepPlayer.astro';
+import MaterialsCard from '../components/tutorials/MaterialsCard.astro';
 import WorksheetBlock from '../components/worksheets/WorksheetBlock.astro';
 import RelatedTutorials from '../components/tutorials/RelatedTutorials.astro';
 import FaqSection from '../components/common/FaqSection.astro';
 import AffiliateProducts from '../components/tutorials/AffiliateProducts.astro';
 import ShopThisSlider from '../components/tutorials/ShopThisSlider.astro';
-import { productsForTutorial, affiliateUrl, productForMaterial } from '../data/affiliate-products';
+import { productsForTutorial } from '../data/affiliate-products';
 import { SITE, CATEGORY_META } from '../data/site';
 import { getCollection } from 'astro:content';
 import '../styles/tutorials.css';
@@ -56,10 +57,201 @@ const tocItems = [
 ];
 
 const bodyToc = headings
-  .filter((heading: any) => heading.depth === 2)
+  .filter((heading: any) => heading.depth === 2 && !/tutorial overview/i.test(heading.text))
   .map((heading: any) => ({ href: `#${heading.slug}`, label: heading.text }));
 
 const activeToc = useBody ? bodyToc : tocItems;
+
+// Old-format tutorials (useArticleBody) render their markdown body instead of
+// the structured sections below, which bypassed the Draw Now player, the
+// header intro/hero and the materials card that newer tutorials have.
+// Split the rendered body HTML at its existing section headings and render
+// the same content in the newer arrangement: intro in the header,
+// materials card, Draw Now, Before You Start, Shop This, steps (Shop This
+// mid-steps), then the rest of the body unchanged. The body's per-material
+// description cards are dropped: they repeat the compact materials list
+// above them, which newer tutorials show on its own. The
+// "Tutorial Overview" section is removed (Fateh, 2027-01-02); the
+// following "What You Will Learn" section stays. If the body does not match this shape, fall
+// back to the previous body rendering with the player placed before it.
+const arrangeBody = (html: string) => {
+  const h2At = (text: string) => {
+    const match = html.match(new RegExp(`<h2[^>]*>\\s*${text}\\s*</h2>`, 'i'));
+    return match?.index ?? -1;
+  };
+  const firstH2 = html.search(/<h2[\s>]/);
+  const materialsAt = h2At('Materials Needed');
+  const beforeAt = h2At('Before You Start');
+  if (firstH2 <= 0 || materialsAt <= firstH2 || beforeAt <= materialsAt) return null;
+
+  const beforeHtml = html.slice(beforeAt);
+  const beforeHeadingEnd = beforeHtml.indexOf('</h2>') + '</h2>'.length;
+  const nextH2 = beforeHtml.slice(beforeHeadingEnd).search(/<h2[\s>]/);
+  if (nextH2 < 0) return null;
+  const restAt = beforeAt + beforeHeadingEnd + nextH2;
+  const rest = html.slice(restAt);
+
+  const restHeadingEnd = rest.indexOf('</h2>') + '</h2>'.length;
+  const afterStepsRel = rest.slice(restHeadingEnd).search(/<h2[\s>]/);
+  const stepsHtml = afterStepsRel < 0 ? rest : rest.slice(0, restHeadingEnd + afterStepsRel);
+  const afterStepsHtml = afterStepsRel < 0 ? '' : rest.slice(restHeadingEnd + afterStepsRel);
+
+  // Render each old-format step in the same card design newer tutorials
+  // use (number badge, Step x of N pill, framed image, tip callout,
+  // prev/next nav). Step text and images are kept exactly as authored.
+  const cardifySteps = (html: string) => {
+    const total = data.steps.length;
+    const parts = html.split(/(<h3[^>]*>\s*Step \d+[:\s][\s\S]*?<\/h3>)/gi);
+    if (parts.length < 3) return html;
+    let out = parts[0];
+    for (let i = 1; i < parts.length; i += 2) {
+      const heading = parts[i];
+      const num = Number(heading.match(/Step (\d+)/i)?.[1] ?? 0);
+      const title = heading.replace(/<[^>]+>/g, '').trim();
+      let body = parts[i + 1] ?? '';
+      body = body
+        .replace(/<p>\s*(<img[^>]*>)\s*<\/p>/gi, '<figure class="step__media">$1</figure>')
+        .replace(/<p>(\s*<strong>Tip:<\/strong>)/gi, '<p class="step__tip">$1');
+      const prev = num > 1 ? `<a class="btn btn--ghost btn--sm" href="#step-${num - 1}">Previous step</a>` : '<span />';
+      const next = num < total
+        ? `<a class="btn btn--primary btn--sm" href="#step-${num + 1}">Next step \u2192</a>`
+        : '<a class="btn btn--primary btn--sm" href="#worksheet">Finish \u2014 get the worksheet \u{1F389}</a>';
+      out += `<section class="step" id="step-${num}"><div class="step__head"><span class="step-badge" aria-hidden="true">${num}</span><h3>${title}</h3><span class="step__count">Step ${num} of ${total}</span></div>${body}<div class="step-nav">${prev}${next}</div></section>`;
+    }
+    return out;
+  };
+  const cardStepsHtml = cardifySteps(stepsHtml);
+
+  // Shop This sits mid-steps on newer tutorials: after the first half.
+  const shopBeforeStep = Math.ceil(data.steps.length / 2) + 1;
+  let stepsBeforeShopHtml = cardStepsHtml;
+  let stepsAfterShopHtml = '';
+  for (const match of cardStepsHtml.matchAll(/<section class="step" id="step-(\d+)">/gi)) {
+    if (Number(match[1]) === shopBeforeStep && match.index !== undefined) {
+      stepsBeforeShopHtml = cardStepsHtml.slice(0, match.index);
+      stepsAfterShopHtml = cardStepsHtml.slice(match.index);
+      break;
+    }
+  }
+  // Wrap each half in .steps-list so badge colours cycle like newer pages.
+  const wrapSteps = (html: string) => {
+    const at = html.indexOf('<section class="step"');
+    return at < 0 ? html : `${html.slice(0, at)}<div class="steps-list">${html.slice(at)}</div>`;
+  };
+  stepsBeforeShopHtml = wrapSteps(stepsBeforeShopHtml);
+  stepsAfterShopHtml = wrapSteps(stepsAfterShopHtml);
+
+  // Every section after the steps gets the same design newer tutorials
+  // use, with the authored text, links and images kept exactly:
+  // mistakes in the yellow mistakes card, worksheet as the worksheet
+  // panel (rendered by the template after worksheetHtml), related links
+  // as tutorial image cards, FAQs as the details accordion. Variation,
+  // refine, shading, tips and final-thoughts sections are plain
+  // heading + prose on newer tutorials too, so they pass through.
+  const esc = (text: string) =>
+    text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const relatedCard = (href: string, text: string) => {
+    const slug = href.replace(/^\/|\/$/g, '');
+    const target = all.find((t: any) => t.data.slug === slug);
+    if (!target) {
+      const cat = CATEGORY_META[slug];
+      return `<article class="tutorial-card"><div class="tutorial-card__body"><div class="meta-row"><span class="category-badge">${esc(cat?.name?.replace(/ Drawings$/, '') || 'Tutorials')}</span></div><h3 style="font-size:1.05rem;font-weight:700;margin:0;font-family:var(--font-display)"><a class="card-link" href="${href}" style="text-decoration:none;color:inherit">${text}</a></h3>${cat ? `<p style="font-size:0.92rem;margin:0">${esc(cat.description)}</p>` : ''}<a class="btn btn--primary btn--block card-start" href="${href}">Start Drawing \u2192</a></div></article>`;
+    }
+    const d = target.data;
+    const catName = CATEGORY_META[d.category]?.name?.replace(/ Drawings$/, '') || d.category;
+    return `<article class="tutorial-card"><a class="card-link tutorial-card__media" href="${href}" tabindex="-1" aria-hidden="true"><img src="${d.featuredImage}" alt="" width="${d.featuredImageWidth}" height="${d.featuredImageHeight}" loading="lazy" decoding="async" /></a><div class="tutorial-card__body"><div class="meta-row"><span class="category-badge">${esc(catName)}</span><span class="pill">${esc(d.difficulty)}</span></div><h3 style="font-size:1.05rem;font-weight:700;margin:0;font-family:var(--font-display)"><a class="card-link" href="${href}" style="text-decoration:none;color:inherit">${text}</a></h3><p style="font-size:0.92rem;margin:0">${esc(d.description)}</p><div class="meta-row"><span>${esc(d.estimatedTime)}</span><span aria-hidden="true">\u00b7</span><span>${d.stepCount} steps</span></div><a class="btn btn--primary btn--block card-start" href="${href}">Start Drawing \u2192</a></div></article>`;
+  };
+  const faqify = (section: string) => {
+    const headingEnd = section.indexOf('</h2>') + '</h2>'.length;
+    const parts = section.slice(headingEnd).split(/(<h3[^>]*>[\s\S]*?<\/h3>)/gi);
+    if (parts.length < 3) return section;
+    let items = parts[0];
+    for (let i = 1; i < parts.length; i += 2) {
+      const question = parts[i].replace(/<[^>]+>/g, '').trim();
+      items += `<details><summary>${question}</summary>${parts[i + 1] ?? ''}</details>`;
+    }
+    return `${section.slice(0, headingEnd)}<div class="faq-list">${items}</div>`;
+  };
+  // Flower easy-ideas: one intent-matched banner under each idea heading,
+  // same section-banner design newer tutorials use. Text stays as authored.
+  const flowerIdeaBanners: Record<string, { src: string; alt: string }> = {
+    'Single daisy-style flower': { src: '/images/tutorials/flower-drawing/flower-drawing-single-daisy-style-flower-banner.webp', alt: 'single daisy-style flower drawing idea' },
+    'Three-flower bouquet': { src: '/images/tutorials/flower-drawing/flower-drawing-three-flower-bouquet-banner.webp', alt: 'three-flower bouquet drawing idea' },
+    'Flower in a pot': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-in-a-pot-banner.webp', alt: 'flower in a pot drawing idea' },
+    'Floral border': { src: '/images/tutorials/flower-drawing/flower-drawing-floral-border-banner.webp', alt: 'floral border drawing idea' },
+    'Wildflower cluster': { src: '/images/tutorials/flower-drawing/flower-drawing-wildflower-cluster-banner.webp', alt: 'wildflower cluster drawing idea' },
+    'Flower with a butterfly': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-with-a-butterfly-banner.webp', alt: 'flower with a butterfly drawing idea' },
+    'Flower wreath': { src: '/images/tutorials/flower-drawing/flower-drawing-flower-wreath-banner.webp', alt: 'flower wreath drawing idea' },
+    'Floral bookmark': { src: '/images/tutorials/flower-drawing/flower-drawing-floral-bookmark-banner.webp', alt: 'floral bookmark drawing idea' },
+  };
+  const addFlowerIdeaBanners = (section: string) =>
+    section.replace(/<h3[^>]*>([\s\S]*?)<\/h3>/gi, (match, inner) => {
+      const banner = flowerIdeaBanners[inner.replace(/<[^>]+>/g, '').trim()];
+      return banner
+        ? `${match}<figure class="section-banner"><img src="${banner.src}" alt="${banner.alt}" width="1600" height="704" loading="lazy" decoding="async" /></figure>`
+        : match;
+    });
+  let middleHtml = '';
+  let worksheetHtml = '';
+  let relatedHtml = '';
+  let tailHtml = '';
+  const sections = afterStepsHtml.split(/(?=<h2[\s>])/i).filter(Boolean);
+  for (const section of sections) {
+    const heading = section.match(/<h2[^>]*>([\s\S]*?)<\/h2>/i)?.[1].replace(/<[^>]+>/g, '').trim() ?? '';
+    if (/worksheet/i.test(heading)) {
+      // Heading, intro and includes list stay; the plain download links
+      // and full-size preview image are replaced by the worksheet panel
+      // the template renders right after this HTML.
+      worksheetHtml = section
+        .replace(/<p>\s*<a[^>]*href="\/worksheets\/[^"]*"[^>]*>[\s\S]*?<\/a>\s*<\/p>/gi, '')
+        .replace(/<p>\s*<img[^>]*src="\/worksheets\/previews\/[^"]*"[^>]*>\s*<\/p>/gi, '');
+    } else if (/related/i.test(heading)) {
+      const links = [...section.matchAll(/<li>\s*<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>\s*<\/li>/gi)];
+      const intro = section.replace(/<ul>[\s\S]*?<\/ul>/i, '');
+      relatedHtml = links.length
+        ? `${intro}<div class="related-grid">${links.map((m) => relatedCard(m[1], m[2].trim())).join('')}</div>`
+        : section;
+    } else if (/frequently asked questions|faqs/i.test(heading)) {
+      tailHtml += faqify(section);
+    } else if (data.slug === 'flower-drawing' && /easy flower drawing ideas/i.test(heading)) {
+      middleHtml += addFlowerIdeaBanners(section);
+    } else if (/mistakes/i.test(heading)) {
+      middleHtml += `<section class="mistakes-card">${section}</section>`;
+    } else if (worksheetHtml || relatedHtml || tailHtml) {
+      tailHtml += section;
+    } else {
+      middleHtml += section;
+    }
+  }
+
+  const featured = data.featuredImage.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  // Drop the "Tutorial Overview" section (heading, meta list and its
+  // featured image) up to the next H2, keeping "What You Will Learn".
+  let overviewStart = firstH2;
+  const firstHeading = html.slice(firstH2).match(/<h2[^>]*>([\s\S]*?)<\/h2>/i);
+  if (firstHeading && /tutorial overview/i.test(firstHeading[1].replace(/<[^>]+>/g, ''))) {
+    const afterFirst = firstH2 + (firstHeading.index ?? 0) + firstHeading[0].length;
+    const nextH2Rel = html.slice(afterFirst).search(/<h2[\s>]/);
+    if (nextH2Rel >= 0 && afterFirst + nextH2Rel < materialsAt) {
+      overviewStart = afterFirst + nextH2Rel;
+    }
+  }
+  return {
+    introHtml: html.slice(0, firstH2),
+    overviewHtml: html
+      .slice(overviewStart, materialsAt)
+      .replace(new RegExp(`<p>\\s*<img[^>]*src="${featured}"[^>]*>\\s*</p>`), '')
+      .replace(new RegExp(`<img[^>]*src="${featured}"[^>]*>`), ''),
+    beforeHtml: html.slice(beforeAt, restAt),
+    stepsBeforeShopHtml,
+    stepsAfterShopHtml,
+    middleHtml,
+    worksheetHtml,
+    relatedHtml,
+    tailHtml,
+  };
+};
+const arranged = useBody ? arrangeBody(tutorial.rendered?.html ?? '') : null;
 
 const jsonLd = [
   {
@@ -147,7 +339,11 @@ const jsonLd = [
         <header class="tutorial-hero">
           <span class="category-badge">{category?.name}</span>
           <h1>{data.h1}</h1>
-          {!useBody && <p set:html={linkify(data.intro)} />}
+          {arranged ? (
+            <div set:html={arranged.introHtml} />
+          ) : (
+            !useBody && <p set:html={linkify(data.intro)} />
+          )}
           <p class="editorial-meta">
             <span>By {data.author}</span>
             <span aria-hidden="true">·</span>
@@ -164,7 +360,7 @@ const jsonLd = [
             hasWorksheet={true}
           />
           {
-            !useBody && (
+            (!useBody || arranged) && (
               <figure class="step__media">
                 <img
                   src={data.featuredImage}
@@ -195,48 +391,73 @@ const jsonLd = [
 
         {
           useBody ? (
-            <div class="prose">
-              <ShopThisSlider products={productSections.top} id="shop-this-top" />
-              <div class="article-body">
-                <Content />
+            arranged ? (
+              <div class="prose">
+                <div class="article-body" set:html={arranged.overviewHtml} />
+                <MaterialsCard
+                  materials={data.materials}
+                  shownIds={productSections.shownIds}
+                  sectionId="materials-needed"
+                />
+                <h2>Draw Now</h2>
+                <StepPlayer
+                  steps={data.steps}
+                  images={data.stepImages}
+                  finalImage={data.finalImage}
+                  colorImage={data.colorImage}
+                  worksheetPdf={data.worksheet.pdf}
+                  focusKeyword={data.focusKeyword}
+                />
+                <div class="article-body" set:html={arranged.beforeHtml} />
+                <ShopThisSlider products={productSections.top} id="shop-this-top" />
+                <div set:html={arranged.stepsBeforeShopHtml} />
+                <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
+                {arranged.stepsAfterShopHtml && (
+                  <div set:html={arranged.stepsAfterShopHtml} />
+                )}
+                <AffiliateProducts
+                  products={productSections.afterSteps}
+                  heading="Make your drawing pop with colour"
+                  variant="mid"
+                />
+                <div class="article-body" set:html={arranged.middleHtml} />
+                {arranged.worksheetHtml && (
+                  <>
+                    <div class="article-body" set:html={arranged.worksheetHtml} />
+                    <section id="worksheet">
+                      <WorksheetBlock worksheet={data.worksheet} tutorialSlug={data.slug} />
+                    </section>
+                  </>
+                )}
+                {arranged.relatedHtml && <div class="article-body" set:html={arranged.relatedHtml} />}
+                {arranged.tailHtml && <div class="article-body" set:html={arranged.tailHtml} />}
               </div>
-              <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
-              <AffiliateProducts
-                products={productSections.afterSteps}
-                heading="Make your drawing pop with colour"
-                variant="mid"
-              />
-            </div>
+            ) : (
+              <div class="prose">
+                <h2>Draw Now</h2>
+                <StepPlayer
+                  steps={data.steps}
+                  images={data.stepImages}
+                  finalImage={data.finalImage}
+                  colorImage={data.colorImage}
+                  worksheetPdf={data.worksheet.pdf}
+                  focusKeyword={data.focusKeyword}
+                />
+                <ShopThisSlider products={productSections.top} id="shop-this-top" />
+                <div class="article-body">
+                  <Content />
+                </div>
+                <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
+                <AffiliateProducts
+                  products={productSections.afterSteps}
+                  heading="Make your drawing pop with colour"
+                  variant="mid"
+                />
+              </div>
+            )
           ) : (
             <div class="prose">
-              <section id="materials" class="materials-card">
-                <h2>Materials needed</h2>
-                <ul>
-                  {data.materials.map((item: string) => {
-                    const product = productForMaterial(item, productSections.shownIds);
-                    return (
-                      <li>
-                        {item}
-                        {product && (
-                          <a
-                            class="material-cta"
-                            href={affiliateUrl(product.asin)}
-                            target="_blank"
-                            rel="sponsored nofollow noopener"
-                            aria-label={`Buy ${product.name} on Amazon`}
-                          >
-                            Get it on Amazon
-                          </a>
-                        )}
-                      </li>
-                    );
-                  })}
-                </ul>
-                <p class="affiliate-disclosure">
-                  As an Amazon Associate, Drawinging earns from qualifying purchases made through these links, at
-                  no extra cost to you.
-                </p>
-              </section>
+              <MaterialsCard materials={data.materials} shownIds={productSections.shownIds} />
 
               <h2>Draw Now</h2>
               <StepPlayer
@@ -294,33 +515,6 @@ const jsonLd = [
                 variant="mid"
               />
 
-              {data.finalImage && (
-                <section id="final-drawing">
-                  <h2>Your final drawing</h2>
-                  <figure class="step__media">
-                    <img
-                      src={data.finalImage}
-                      alt={data.focusKeyword}
-                      width={1200}
-                      height={1200}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </figure>
-                  {data.colorImage && (
-                    <figure class="step__media">
-                      <img
-                        src={data.colorImage}
-                        alt={`${data.focusKeyword} coloured`}
-                        width={1200}
-                        height={1200}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </figure>
-                  )}
-                </section>
-              )}
 
               <section id="refine">
                 <h2>Refine the drawing</h2>
@@ -413,7 +607,7 @@ const jsonLd = [
         }
 
         {
-          useBody && (
+          useBody && !arranged && (
             <section id="related-cards" style="margin-top:2rem">
               <h2>Keep practising</h2>
               <RelatedTutorials tutorials={related} />
