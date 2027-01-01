@@ -96,17 +96,50 @@ const arrangeBody = (html: string) => {
   const stepsHtml = afterStepsRel < 0 ? rest : rest.slice(0, restHeadingEnd + afterStepsRel);
   const afterStepsHtml = afterStepsRel < 0 ? '' : rest.slice(restHeadingEnd + afterStepsRel);
 
+  // Render each old-format step in the same card design newer tutorials
+  // use (number badge, Step x of N pill, framed image, tip callout,
+  // prev/next nav). Step text and images are kept exactly as authored.
+  const cardifySteps = (html: string) => {
+    const total = data.steps.length;
+    const parts = html.split(/(<h3[^>]*>\s*Step \d+[:\s][\s\S]*?<\/h3>)/gi);
+    if (parts.length < 3) return html;
+    let out = parts[0];
+    for (let i = 1; i < parts.length; i += 2) {
+      const heading = parts[i];
+      const num = Number(heading.match(/Step (\d+)/i)?.[1] ?? 0);
+      const title = heading.replace(/<[^>]+>/g, '').trim();
+      let body = parts[i + 1] ?? '';
+      body = body
+        .replace(/<p>\s*(<img[^>]*>)\s*<\/p>/gi, '<figure class="step__media">$1</figure>')
+        .replace(/<p>(\s*<strong>Tip:<\/strong>)/gi, '<p class="step__tip">$1');
+      const prev = num > 1 ? `<a class="btn btn--ghost btn--sm" href="#step-${num - 1}">Previous step</a>` : '<span />';
+      const next = num < total
+        ? `<a class="btn btn--primary btn--sm" href="#step-${num + 1}">Next step \u2192</a>`
+        : '<a class="btn btn--primary btn--sm" href="#worksheet">Finish \u2014 get the worksheet \u{1F389}</a>';
+      out += `<section class="step" id="step-${num}"><div class="step__head"><span class="step-badge" aria-hidden="true">${num}</span><h3>${title}</h3><span class="step__count">Step ${num} of ${total}</span></div>${body}<div class="step-nav">${prev}${next}</div></section>`;
+    }
+    return out;
+  };
+  const cardStepsHtml = cardifySteps(stepsHtml);
+
   // Shop This sits mid-steps on newer tutorials: after the first half.
   const shopBeforeStep = Math.ceil(data.steps.length / 2) + 1;
-  let stepsBeforeShopHtml = stepsHtml;
+  let stepsBeforeShopHtml = cardStepsHtml;
   let stepsAfterShopHtml = '';
-  for (const match of stepsHtml.matchAll(/<h3[^>]*>\s*Step (\d+)[:\s]/gi)) {
+  for (const match of cardStepsHtml.matchAll(/<section class="step" id="step-(\d+)">/gi)) {
     if (Number(match[1]) === shopBeforeStep && match.index !== undefined) {
-      stepsBeforeShopHtml = stepsHtml.slice(0, match.index);
-      stepsAfterShopHtml = stepsHtml.slice(match.index);
+      stepsBeforeShopHtml = cardStepsHtml.slice(0, match.index);
+      stepsAfterShopHtml = cardStepsHtml.slice(match.index);
       break;
     }
   }
+  // Wrap each half in .steps-list so badge colours cycle like newer pages.
+  const wrapSteps = (html: string) => {
+    const at = html.indexOf('<section class="step"');
+    return at < 0 ? html : `${html.slice(0, at)}<div class="steps-list">${html.slice(at)}</div>`;
+  };
+  stepsBeforeShopHtml = wrapSteps(stepsBeforeShopHtml);
+  stepsAfterShopHtml = wrapSteps(stepsAfterShopHtml);
 
   const featured = data.featuredImage.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   return {
@@ -280,10 +313,10 @@ const jsonLd = [
                 />
                 <div class="article-body" set:html={arranged.beforeHtml} />
                 <ShopThisSlider products={productSections.top} id="shop-this-top" />
-                <div class="article-body" set:html={arranged.stepsBeforeShopHtml} />
+                <div set:html={arranged.stepsBeforeShopHtml} />
                 <ShopThisSlider products={productSections.midStep} id="shop-this-midstep" />
                 {arranged.stepsAfterShopHtml && (
-                  <div class="article-body" set:html={arranged.stepsAfterShopHtml} />
+                  <div set:html={arranged.stepsAfterShopHtml} />
                 )}
                 <AffiliateProducts
                   products={productSections.afterSteps}
